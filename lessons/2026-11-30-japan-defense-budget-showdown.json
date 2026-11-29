@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "series_en": "Politics & Diplomacy 4",
+    "series_ja": "政治・外交 4",
+    "track": "25",
+    "title_en": "Japan's defense number is nearly set, but the bill for three promises has not been paid",
+    "subtitle_en": "Mrs. Takaichi cannot have a stronger military, a food tax cut and a sound budget all at once, and she owes voters an honest choice",
+    "title_ja": "防衛費の数字は固まりつつあるが、3つの約束の請求書はまだ払われていない",
+    "subtitle_ja": "高市首相は、強い防衛力、食料品減税、健全な財政の3つを同時には実現できない。国民に誠実な選択を示す責任がある",
+    "source_en": "Original text based on reports from Japan Times, Bloomberg, Reuters and Nippon.com, Nov. 2026",
+    "date_ja": "2026年11月30日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Japan is entering the most important week of its defense debate in a decade. By the middle of December, Prime Minister Sanae Takaichi's cabinet is expected to approve a rewrite of the three core security documents that guide how the country protects itself. The number written into them will matter for years.",
+          "ja": "日本は、この10年で最も重要な防衛論議の1週間に入る。12月半ばまでに、高市早苗首相の内閣は、国の守り方を定める3つの安全保障関連文書の改定を承認する見通しだ。そこに書き込まれる数字は、今後何年にもわたって重みを持つ。"
+        },
+        {
+          "en": "The figure now under discussion is about fifty-six trillion yen over five years, roughly thirteen trillion more than the current plan. The Defense Ministry had asked for something closer to seventy trillion, and hawks in the Japan Innovation Party want at least that much. Reports say the number could still move.",
+          "ja": "いま議論されている額は5年間で約56兆円で、現行計画より約13兆円多い。防衛省は70兆円に近い額を求めており、日本維新の会の強硬派も少なくともそれだけの額を望んでいる。報道によれば、この数字はなお動く可能性がある。"
+        },
+        {
+          "en": "The reason for the squeeze is simple. Mrs. Takaichi has made three promises at once: a stronger military, public investment to lift growth, and a cut in the consumption tax on food. One estimate says the tax cut alone could reduce annual revenue by about five trillion yen.",
+          "ja": "締めつけの理由は単純である。高市氏は、強い軍事力、成長を押し上げる公共投資、食料品の消費税減税という3つを同時に約束した。ある試算では、減税だけで年間の税収が約5兆円減る可能性がある。"
+        },
+        {
+          "en": "Finance Ministry officials reportedly doubt that all three promises can be kept. Borrowing more is possible, but bond markets are already nervous about Japan's debt. Rising interest rates would make every yen spent on defense more expensive, and every yen of tax relief harder to justify.",
+          "ja": "財務省の幹部は、3つの約束をすべて守れるかどうか疑っていると伝えられる。借金を増やすことは可能だが、債券市場はすでに日本の債務に神経をとがらせている。金利が上がれば、防衛に使う1円はいっそう高くつき、減税の1円はいっそう正当化しにくくなる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "rewrite",
+          "m": "書き換え、改定"
+        },
+        {
+          "w": "core",
+          "m": "中核の"
+        },
+        {
+          "w": "hawk",
+          "m": "タカ派、強硬派"
+        },
+        {
+          "w": "squeeze",
+          "m": "締めつけ、圧迫"
+        },
+        {
+          "w": "lift growth",
+          "m": "成長を押し上げる"
+        },
+        {
+          "w": "revenue",
+          "m": "税収、歳入"
+        },
+        {
+          "w": "bond market",
+          "m": "債券市場"
+        },
+        {
+          "w": "justify",
+          "m": "正当化する"
+        },
+        {
+          "w": "guide",
+          "m": "方針を示す、導く"
+        }
+      ]
+    },
+    {
+      "heading_en": "The Price of Deterrence",
+      "heading_ja": "抑止力の代価",
+      "paragraphs": [
+        {
+          "en": "Nobody in Tokyo denies the security picture has darkened. Relations with Beijing have been poor since Mrs. Takaichi suggested a year ago that Japan could respond militarily if China attacked Taiwan. Last week in Shenzhen she shook hands with President Xi Jinping, but no formal meeting took place.",
+          "ja": "東京で、安全保障環境が悪化していることを否定する者はいない。1年前に高市氏が、中国が台湾を攻撃すれば日本が軍事的に対応しうると示唆して以来、北京との関係は冷え込んでいる。先週、深圳で習近平国家主席と握手は交わしたが、正式な会談は行われなかった。"
+        },
+        {
+          "en": "The meeting that did take place in Shenzhen, among the American, Chinese and Russian presidents, made Japan's planners more anxious still. Mr. Trump praised both men, and the three issued a vague statement on nuclear war. Tokyo cannot assume that Washington will always put Japanese interests first.",
+          "ja": "深圳で実現したのは、米中ロ3首脳の会談であり、日本の防衛計画に携わる人々をいっそう不安にさせた。トランプ氏は2人をたたえ、3者は核戦争について曖昧な声明を出した。東京は、ワシントンが常に日本の利益を最優先するとは考えられない。"
+        },
+        {
+          "en": "That is why the debate is not only about money. Deterrence depends on capability, but also on credibility. A budget that looks ambitious on paper yet cannot be paid for will convince neither allies nor rivals. Adversaries watch Japanese politics closely, and they notice when promises outrun means.",
+          "ja": "だからこそ、この議論は金額だけの問題ではない。抑止力は能力に左右されるが、信頼性にも左右される。紙の上では野心的でも、財源の裏づけのない予算は、同盟国も競争相手も納得させられない。敵対勢力は日本の政治を注意深く見ており、約束が手段を上回っていることに気づく。"
+        },
+        {
+          "en": "There are also practical limits. Shipyards, missile makers and recruiters cannot expand overnight, and the armed forces already struggle to fill their ranks. Reports suggest that some purchases, including fighter jets, may be trimmed. Spending faster than industry can deliver only raises prices, not security.",
+          "ja": "現実的な限界もある。造船所やミサイルメーカー、自衛官の募集は一夜にして拡大できず、自衛隊はすでに定員を満たすのに苦労している。戦闘機を含む一部の調達が削られる可能性も報じられている。産業が供給できる速さを超えて支出しても、上がるのは価格であって安全ではない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "deterrence",
+          "m": "抑止力"
+        },
+        {
+          "w": "credibility",
+          "m": "信頼性"
+        },
+        {
+          "w": "ambitious",
+          "m": "野心的な"
+        },
+        {
+          "w": "on paper",
+          "m": "理論上は、紙の上では"
+        },
+        {
+          "w": "adversary",
+          "m": "敵対勢力"
+        },
+        {
+          "w": "outrun",
+          "m": "上回る、先んじる"
+        },
+        {
+          "w": "means",
+          "m": "資力、手段"
+        },
+        {
+          "w": "recruiter",
+          "m": "募集担当者"
+        },
+        {
+          "w": "fill ranks",
+          "m": "定員を満たす"
+        },
+        {
+          "w": "trim",
+          "m": "削減する"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Quarrel Inside the Coalition",
+      "heading_ja": "連立内の綱引き",
+      "paragraphs": [
+        {
+          "en": "Politics complicates the arithmetic. The opposition has just failed in an attempt to censure the education minister over fundraising parties held in parliamentary buildings. Another cabinet resignation may still come. A government that is busy fighting scandals has less authority to ask voters for sacrifice.",
+          "ja": "政治がこの算術をさらに複雑にしている。野党は、国会内の施設で政治資金パーティーを開いた文部科学相への問責決議案を提出したが、否決された。さらなる閣僚の辞任もなお起こりうる。不祥事の対応に追われる政権は、国民に負担を求める権威が弱まる。"
+        },
+        {
+          "en": "The Liberal Democratic Party itself is divided. Some members want a large, visible increase to show strength to Beijing. Others fear the voters, who have been squeezed by prices and weak wages, and who were promised tax relief. Mrs. Takaichi has been left to make the final judgment alone.",
+          "ja": "自民党自体も割れている。北京に力を示すために、大きく目に見える増額を求める議員がいる。一方で、物価高と低い賃金に苦しみ、減税を約束された有権者を恐れる議員もいる。最終判断は、高市氏が1人で下すことになった。"
+        },
+        {
+          "en": "Washington adds its own pressure. The American defense secretary is expected to visit Tokyo next month, and Japanese officials expect him to ask what the new figure means in practice. Mr. Trump has long demanded that allies pay more, and he is unlikely to be satisfied by promises alone.",
+          "ja": "ワシントンも独自の圧力をかけている。米国防長官は来月東京を訪れる見通しで、日本の当局者は、新しい数字が実際に何を意味するのか問われると予想している。トランプ氏は長年、同盟国にもっと負担するよう求めており、約束だけで満足する可能性は低い。"
+        },
+        {
+          "en": "Japan has so far wisely resisted a target of three and a half percent of economic output, which would require large tax increases. That restraint is sensible. But restraint must not become evasion. If the headline number is low, the government should explain what capabilities are being delayed or dropped.",
+          "ja": "日本はこれまで、大幅な増税を必要とする国内総生産の3.5パーセントという目標を、賢明にも退けてきた。その自制は理にかなっている。だが自制が責任逃れになってはならない。見出しの数字が低いなら、政府はどの能力が先送りまたは断念されるのかを説明すべきだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "censure",
+          "m": "問責する"
+        },
+        {
+          "w": "fundraising",
+          "m": "資金集め"
+        },
+        {
+          "w": "arithmetic",
+          "m": "算術、計算"
+        },
+        {
+          "w": "divided",
+          "m": "分裂した"
+        },
+        {
+          "w": "squeezed",
+          "m": "苦しめられた"
+        },
+        {
+          "w": "tax relief",
+          "m": "減税"
+        },
+        {
+          "w": "in practice",
+          "m": "実際には"
+        },
+        {
+          "w": "restraint",
+          "m": "自制"
+        },
+        {
+          "w": "evasion",
+          "m": "回避、逃げ"
+        },
+        {
+          "w": "headline number",
+          "m": "見出しになる数字"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Tokyo Owes Its Voters",
+      "heading_ja": "国民への責任",
+      "paragraphs": [
+        {
+          "en": "The honest course is to say plainly that Japan cannot have everything. A stronger defense, a lighter tax burden and a healthy budget pull in different directions. Choosing among them is the job of an elected government, and it should be done in the open, not hidden in footnotes.",
+          "ja": "誠実な道は、日本がすべてを手に入れることはできないと率直に語ることである。強い防衛、軽い税負担、健全な財政は、それぞれ別の方向に引っ張り合う。そのどれを選ぶかは選挙で選ばれた政府の仕事であり、脚注に隠さず、公の場で行うべきだ。"
+        },
+        {
+          "en": "The cabinet should also publish a clear plan for paying the bill, and a set of priorities. Missile defense, cyber protection, stockpiles of ammunition and the safety of remote islands deserve first claim. Prestige projects that look impressive but add little to deterrence can wait.",
+          "ja": "内閣は、費用をどう賄うかの明確な計画と、優先順位の一覧も公表すべきである。ミサイル防衛、サイバー防護、弾薬の備蓄、離島の安全が最優先に値する。見栄えはよいが抑止力にほとんど寄与しない目玉事業は、後回しでよい。"
+        },
+        {
+          "en": "Diplomacy deserves a share of the effort as well. A country that spends heavily on arms while leaving every channel to its largest neighbor closed will end up less secure. Dialogue with Beijing, and closer work with Seoul, Canberra and Manila, cost far less than any warship.",
+          "ja": "外交にも努力の一端を割くべきだ。軍備に巨額を投じる一方で、最大の隣国とのあらゆる対話の道を閉ざした国は、結局、安全が損なわれる。北京との対話や、ソウル、キャンベラ、マニラとのより緊密な連携は、どんな軍艦よりもはるかに安くつく。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "pull in different directions",
+          "m": "別々の方向に引っ張る"
+        },
+        {
+          "w": "in the open",
+          "m": "公然と、公の場で"
+        },
+        {
+          "w": "footnote",
+          "m": "脚注"
+        },
+        {
+          "w": "stockpile",
+          "m": "備蓄"
+        },
+        {
+          "w": "remote island",
+          "m": "離島"
+        },
+        {
+          "w": "prestige project",
+          "m": "見栄えのする事業"
+        },
+        {
+          "w": "lay out",
+          "m": "示す"
+        },
+        {
+          "w": "channel",
+          "m": "対話の経路、窓口"
+        },
+        {
+          "w": "claim",
+          "m": "優先権、要求"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan's defense number is nearly set, but the bill for three promises has not been paid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Politics & Diplomacy 4", "series_ja": "政治・外交 4", "track": "25", "title_en": "Japan's defense number is nearly set, but the bill for three promises has not been paid", "subtitle_en": "Mrs. Takaichi cannot have a stronger military, a food tax cut and a sound budget all at once, and she owes voters an honest choice", "title_ja": "防衛費の数字は固まりつつあるが、3つの約束の請求書はまだ払われていない", "subtitle_ja": "高市首相は、強い防衛力、食料品減税、健全な財政の3つを同時には実現できない。国民に誠実な選択を示す責任がある", "source_en": "Original text based on reports from Japan Times, Bloomberg, Reuters and Nippon.com, Nov. 2026", "date_ja": "2026年11月30日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Japan is entering the most important week of its defense debate in a decade. By the middle of December, Prime Minister Sanae Takaichi's cabinet is expected to approve a rewrite of the three core security documents that guide how the country protects itself. The number written into them will matter for years.", "ja": "日本は、この10年で最も重要な防衛論議の1週間に入る。12月半ばまでに、高市早苗首相の内閣は、国の守り方を定める3つの安全保障関連文書の改定を承認する見通しだ。そこに書き込まれる数字は、今後何年にもわたって重みを持つ。"}, {"en": "The figure now under discussion is about fifty-six trillion yen over five years, roughly thirteen trillion more than the current plan. The Defense Ministry had asked for something closer to seventy trillion, and hawks in the Japan Innovation Party want at least that much. Reports say the number could still move.", "ja": "いま議論されている額は5年間で約56兆円で、現行計画より約13兆円多い。防衛省は70兆円に近い額を求めており、日本維新の会の強硬派も少なくともそれだけの額を望んでいる。報道によれば、この数字はなお動く可能性がある。"}, {"en": "The reason for the squeeze is simple. Mrs. Takaichi has made three promises at once: a stronger military, public investment to lift growth, and a cut in the consumption tax on food. One estimate says the tax cut alone could reduce annual revenue by about five trillion yen.", "ja": "締めつけの理由は単純である。高市氏は、強い軍事力、成長を押し上げる公共投資、食料品の消費税減税という3つを同時に約束した。ある試算では、減税だけで年間の税収が約5兆円減る可能性がある。"}, {"en": "Finance Ministry officials reportedly doubt that all three promises can be kept. Borrowing more is possible, but bond markets are already nervous about Japan's debt. Rising interest rates would make every yen spent on defense more expensive, and every yen of tax relief harder to justify.", "ja": "財務省の幹部は、3つの約束をすべて守れるかどうか疑っていると伝えられる。借金を増やすことは可能だが、債券市場はすでに日本の債務に神経をとがらせている。金利が上がれば、防衛に使う1円はいっそう高くつき、減税の1円はいっそう正当化しにくくなる。"}], "vocab": [{"w": "rewrite", "m": "書き換え、改定"}, {"w": "core", "m": "中核の"}, {"w": "hawk", "m": "タカ派、強硬派"}, {"w": "squeeze", "m": "締めつけ、圧迫"}, {"w": "lift growth", "m": "成長を押し上げる"}, {"w": "revenue", "m": "税収、歳入"}, {"w": "bond market", "m": "債券市場"}, {"w": "justify", "m": "正当化する"}, {"w": "guide", "m": "方針を示す、導く"}]}, {"heading_en": "The Price of Deterrence", "heading_ja": "抑止力の代価", "paragraphs": [{"en": "Nobody in Tokyo denies the security picture has darkened. Relations with Beijing have been poor since Mrs. Takaichi suggested a year ago that Japan could respond militarily if China attacked Taiwan. Last week in Shenzhen she shook hands with President Xi Jinping, but no formal meeting took place.", "ja": "東京で、安全保障環境が悪化していることを否定する者はいない。1年前に高市氏が、中国が台湾を攻撃すれば日本が軍事的に対応しうると示唆して以来、北京との関係は冷え込んでいる。先週、深圳で習近平国家主席と握手は交わしたが、正式な会談は行われなかった。"}, {"en": "The meeting that did take place in Shenzhen, among the American, Chinese and Russian presidents, made Japan's planners more anxious still. Mr. Trump praised both men, and the three issued a vague statement on nuclear war. Tokyo cannot assume that Washington will always put Japanese interests first.", "ja": "深圳で実現したのは、米中ロ3首脳の会談であり、日本の防衛計画に携わる人々をいっそう不安にさせた。トランプ氏は2人をたたえ、3者は核戦争について曖昧な声明を出した。東京は、ワシントンが常に日本の利益を最優先するとは考えられない。"}, {"en": "That is why the debate is not only about money. Deterrence depends on capability, but also on credibility. A budget that looks ambitious on paper yet cannot be paid for will convince neither allies nor rivals. Adversaries watch Japanese politics closely, and they notice when promises outrun means.", "ja": "だからこそ、この議論は金額だけの問題ではない。抑止力は能力に左右されるが、信頼性にも左右される。紙の上では野心的でも、財源の裏づけのない予算は、同盟国も競争相手も納得させられない。敵対勢力は日本の政治を注意深く見ており、約束が手段を上回っていることに気づく。"}, {"en": "There are also practical limits. Shipyards, missile makers and recruiters cannot expand overnight, and the armed forces already struggle to fill their ranks. Reports suggest that some purchases, including fighter jets, may be trimmed. Spending faster than industry can deliver only raises prices, not security.", "ja": "現実的な限界もある。造船所やミサイルメーカー、自衛官の募集は一夜にして拡大できず、自衛隊はすでに定員を満たすのに苦労している。戦闘機を含む一部の調達が削られる可能性も報じられている。産業が供給できる速さを超えて支出しても、上がるのは価格であって安全ではない。"}], "vocab": [{"w": "deterrence", "m": "抑止力"}, {"w": "credibility", "m": "信頼性"}, {"w": "ambitious", "m": "野心的な"}, {"w": "on paper", "m": "理論上は、紙の上では"}, {"w": "adversary", "m": "敵対勢力"}, {"w": "outrun", "m": "上回る、先んじる"}, {"w": "means", "m": "資力、手段"}, {"w": "recruiter", "m": "募集担当者"}, {"w": "fill ranks", "m": "定員を満たす"}, {"w": "trim", "m": "削減する"}]}, {"heading_en": "A Quarrel Inside the Coalition", "heading_ja": "連立内の綱引き", "paragraphs": [{"en": "Politics complicates the arithmetic. The opposition has just failed in an attempt to censure the education minister over fundraising parties held in parliamentary buildings. Another cabinet resignation may still come. A government that is busy fighting scandals has less authority to ask voters for sacrifice.", "ja": "政治がこの算術をさらに複雑にしている。野党は、国会内の施設で政治資金パーティーを開いた文部科学相への問責決議案を提出したが、否決された。さらなる閣僚の辞任もなお起こりうる。不祥事の対応に追われる政権は、国民に負担を求める権威が弱まる。"}, {"en": "The Liberal Democratic Party itself is divided. Some members want a large, visible increase to show strength to Beijing. Others fear the voters, who have been squeezed by prices and weak wages, and who were promised tax relief. Mrs. Takaichi has been left to make the final judgment alone.", "ja": "自民党自体も割れている。北京に力を示すために、大きく目に見える増額を求める議員がいる。一方で、物価高と低い賃金に苦しみ、減税を約束された有権者を恐れる議員もいる。最終判断は、高市氏が1人で下すことになった。"}, {"en": "Washington adds its own pressure. The American defense secretary is expected to visit Tokyo next month, and Japanese officials expect him to ask what the new figure means in practice. Mr. Trump has long demanded that allies pay more, and he is unlikely to be satisfied by promises alone.", "ja": "ワシントンも独自の圧力をかけている。米国防長官は来月東京を訪れる見通しで、日本の当局者は、新しい数字が実際に何を意味するのか問われると予想している。トランプ氏は長年、同盟国にもっと負担するよう求めており、約束だけで満足する可能性は低い。"}, {"en": "Japan has so far wisely resisted a target of three and a half percent of economic output, which would require large tax increases. That restraint is sensible. But restraint must not become evasion. If the headline number is low, the government should explain what capabilities are being delayed or dropped.", "ja": "日本はこれまで、大幅な増税を必要とする国内総生産の3.5パーセントという目標を、賢明にも退けてきた。その自制は理にかなっている。だが自制が責任逃れになってはならない。見出しの数字が低いなら、政府はどの能力が先送りまたは断念されるのかを説明すべきだ。"}], "vocab": [{"w": "censure", "m": "問責する"}, {"w": "fundraising", "m": "資金集め"}, {"w": "arithmetic", "m": "算術、計算"}, {"w": "divided", "m": "分裂した"}, {"w": "squeezed", "m": "苦しめられた"}, {"w": "tax relief", "m": "減税"}, {"w": "in practice", "m": "実際には"}, {"w": "restraint", "m": "自制"}, {"w": "evasion", "m": "回避、逃げ"}, {"w": "headline number", "m": "見出しになる数字"}]}, {"heading_en": "What Tokyo Owes Its Voters", "heading_ja": "国民への責任", "paragraphs": [{"en": "The honest course is to say plainly that Japan cannot have everything. A stronger defense, a lighter tax burden and a healthy budget pull in different directions. Choosing among them is the job of an elected government, and it should be done in the open, not hidden in footnotes.", "ja": "誠実な道は、日本がすべてを手に入れることはできないと率直に語ることである。強い防衛、軽い税負担、健全な財政は、それぞれ別の方向に引っ張り合う。そのどれを選ぶかは選挙で選ばれた政府の仕事であり、脚注に隠さず、公の場で行うべきだ。"}, {"en": "The cabinet should also publish a clear plan for paying the bill, and a set of priorities. Missile defense, cyber protection, stockpiles of ammunition and the safety of remote islands deserve first claim. Prestige projects that look impressive but add little to deterrence can wait.", "ja": "内閣は、費用をどう賄うかの明確な計画と、優先順位の一覧も公表すべきである。ミサイル防衛、サイバー防護、弾薬の備蓄、離島の安全が最優先に値する。見栄えはよいが抑止力にほとんど寄与しない目玉事業は、後回しでよい。"}, {"en": "Diplomacy deserves a share of the effort as well. A country that spends heavily on arms while leaving every channel to its largest neighbor closed will end up less secure. Dialogue with Beijing, and closer work with Seoul, Canberra and Manila, cost far less than any warship.", "ja": "外交にも努力の一端を割くべきだ。軍備に巨額を投じる一方で、最大の隣国とのあらゆる対話の道を閉ざした国は、結局、安全が損なわれる。北京との対話や、ソウル、キャンベラ、マニラとのより緊密な連携は、どんな軍艦よりもはるかに安くつく。"}], "vocab": [{"w": "pull in different directions", "m": "別々の方向に引っ張る"}, {"w": "in the open", "m": "公然と、公の場で"}, {"w": "footnote", "m": "脚注"}, {"w": "stockpile", "m": "備蓄"}, {"w": "remote island", "m": "離島"}, {"w": "prestige project", "m": "見栄えのする事業"}, {"w": "lay out", "m": "示す"}, {"w": "channel", "m": "対話の経路、窓口"}, {"w": "claim", "m": "優先権、要求"}]}], "timings": [[0.0, 18.86], [19.86, 38.22], [39.22, 56.79], [57.79, 74.3], [75.3, 94.62], [95.62, 115.98], [116.98, 135.84], [136.84, 155.99], [156.99, 174.99], [175.99, 195.5], [196.5, 212.56], [213.56, 230.96], [231.96, 249.48], [250.48, 268.74], [269.74, 285.94]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
