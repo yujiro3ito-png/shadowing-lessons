@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "series_en": "Economy & Business 4",
+    "series_ja": "経済・ビジネス 4",
+    "track": "26",
+    "title_en": "Governor Ueda all but promises a December rate hike, and a weak yen leaves him little room to wait",
+    "subtitle_en": "The Bank of Japan has reached its inflation goal, but the harder task is keeping prices stable without hurting households",
+    "title_ja": "植田総裁が12月の利上げをほぼ予告、円安で待つ余裕はない",
+    "subtitle_ja": "日銀は物価目標に到達したが、家計を傷めずに物価を安定させる作業はこれからが本番だ",
+    "source_en": "Original text based on reports from Reuters, Bloomberg, Seoul Economic Daily and Disruption Banking, Nov. 2026",
+    "date_ja": "2026年12月1日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "The governor of the Bank of Japan rarely makes headlines with a single sentence, yet on Monday Kazuo Ueda came close. Speaking in Nagoya, he said the central bank would make appropriate decisions at its meeting in December. Markets heard a clear message: a rate increase is coming.",
+          "ja": "日銀総裁が一言で見出しを飾ることはまれだが、月曜日の植田和男氏の発言はそれに近かった。名古屋での講演で、総裁は12月の会合で適切な判断を下すと述べた。市場は明確なメッセージとして受け止めた。利上げが近いということだ。"
+        },
+        {
+          "en": "Investors responded quickly. The chance of a quarter point increase on December eighteenth, as priced by swap markets, climbed to about eighty six percent, up from roughly seventy nine percent only days earlier. The ten year government bond yield rose, and the yen strengthened modestly against the dollar.",
+          "ja": "投資家の反応は素早かった。スワップ市場が織り込む12月18日の0.25ポイント利上げの確率は、数日前の約79%から約86%に上昇した。10年物国債の利回りは上昇し、円はドルに対して小幅に上昇した。"
+        },
+        {
+          "en": "Such a move would lift the policy rate from one point two five percent to one point five percent, the highest in more than three decades. Only a few years ago, that figure would have seemed unimaginable in a country that spent a generation fighting falling prices.",
+          "ja": "利上げが実現すれば、政策金利は1.25%から1.5%へ上がり、30年以上ぶりの高さとなる。わずか数年前なら、物価下落と一世代にわたって闘ってきた国で、この数字は想像もできなかっただろう。"
+        },
+        {
+          "en": "The bank also reached an important milestone in October, when it judged that underlying inflation had hit two percent for the first time since the target was introduced in 2013. Mr. Ueda called that a milestone, but he warned that the real test lies ahead.",
+          "ja": "日銀は10月にも重要な節目に達した。基調的な物価上昇率が、2013年に目標を導入して以来初めて2%に達したと判断したのだ。植田氏はこれを節目と呼んだが、本当の試練はこれからだと警告した。"
+        }
+      ],
+      "vocab": [
+        {"w": "make headlines", "m": "見出しを飾る、大きく報じられる"},
+        {"w": "central bank", "m": "中央銀行"},
+        {"w": "rate increase", "m": "利上げ"},
+        {"w": "priced in", "m": "(市場に)織り込まれた"},
+        {"w": "swap market", "m": "スワップ市場"},
+        {"w": "yield", "m": "利回り"},
+        {"w": "policy rate", "m": "政策金利"},
+        {"w": "unimaginable", "m": "想像もできない"},
+        {"w": "underlying inflation", "m": "基調的なインフレ率"},
+        {"w": "milestone", "m": "節目、画期的な出来事"},
+        {"w": "the real test lies ahead", "m": "本当の試練はこれからだ"}
+      ]
+    },
+    {
+      "heading_en": "Why Tokyo Cannot Wait",
+      "heading_ja": "東京が待てない理由",
+      "paragraphs": [
+        {
+          "en": "Why not pause and celebrate? The answer lies partly in the currency. The yen is trading near one hundred fifty nine to the dollar, just short of the level of one hundred sixty that traders regard as a psychological line. Officials have stepped into the market this year, but the relief did not last.",
+          "ja": "なぜ一息ついて成果を祝わないのか。答えの一部は通貨にある。円は1ドル159円近辺で取引されており、市場参加者が心理的な節目とみる160円の手前にある。当局は今年、市場に介入したが、その効果は長続きしなかった。"
+        },
+        {
+          "en": "Mr. Ueda admitted that the yen has weakened recently because the Federal Reserve has taken a more hawkish stance. With American rates between three point seven five and four percent and Japanese rates far lower, investors keep borrowing yen to buy dollars. That carry trade drags the yen down.",
+          "ja": "植田氏は、米連邦準備制度理事会がよりタカ派的な姿勢を取っていることが、最近の円安の一因だと認めた。米国の金利は3.75%から4%、日本の金利ははるかに低く、投資家は円を借りてドルを買い続けている。このキャリー取引が円を押し下げる。"
+        },
+        {
+          "en": "A weak currency matters more than it once did. As the governor put it, exchange rate movements now affect domestic prices more easily than in the past. Imported fuel, food and raw materials cost more when the yen falls, and firms increasingly pass those costs on to customers.",
+          "ja": "通貨安は、かつてより重い意味を持つ。総裁の言葉を借りれば、為替の動きは過去に比べて国内物価に影響しやすくなっている。円が下がれば輸入燃料、食品、原材料は割高になり、企業はそのコストを顧客に転嫁する傾向を強めている。"
+        },
+        {
+          "en": "Producer prices are rising at about seven percent a year, pushed up by oil, demand linked to artificial intelligence and the weak yen. Mr. Ueda said monthly consumer inflation could exceed three percent toward the end of the fiscal year before easing as energy effects fade.",
+          "ja": "企業物価は年率約7%で上昇しており、原油、人工知能関連の需要、そして円安が押し上げている。植田氏は、月次の消費者物価上昇率が年度末にかけて3%を超え、その後エネルギーの影響が薄れるにつれて鈍化する可能性があると述べた。"
+        }
+      ],
+      "vocab": [
+        {"w": "psychological line", "m": "心理的な節目"},
+        {"w": "step into the market", "m": "市場に介入する"},
+        {"w": "hawkish", "m": "タカ派的な、金融引き締めに積極的な"},
+        {"w": "stance", "m": "姿勢、スタンス"},
+        {"w": "carry trade", "m": "キャリー取引"},
+        {"w": "drag down", "m": "押し下げる"},
+        {"w": "exchange rate", "m": "為替レート"},
+        {"w": "raw materials", "m": "原材料"},
+        {"w": "pass on to", "m": "〜に転嫁する"},
+        {"w": "producer prices", "m": "企業物価、生産者物価"},
+        {"w": "fiscal year", "m": "会計年度"},
+        {"w": "fade", "m": "薄れる、弱まる"}
+      ]
+    },
+    {
+      "heading_en": "The Risks of Moving Too Fast",
+      "heading_ja": "急ぎすぎることの危険",
+      "paragraphs": [
+        {
+          "en": "None of this makes the decision easy. Households have endured years of rising prices, and consumption weakened in the third quarter. The central bank blames one-off factors, but ordinary families may wonder whether higher borrowing costs, especially on variable rate mortgages, are coming at the worst possible time.",
+          "ja": "これで判断が容易になるわけではない。家計は何年も物価上昇に耐えてきたうえ、7〜9月期には消費が弱まった。日銀は一時的な要因のせいだとするが、普通の家庭は、特に変動金利の住宅ローンで借入コストが上がるのは最悪の時期ではないかと思うだろう。"
+        },
+        {
+          "en": "Critics also note that the Bank of Japan has already raised rates twice this year, in June and September. Some economists argue that the economy is only recovering moderately and that further tightening could choke off the progress that wage increases and record corporate profits have finally delivered.",
+          "ja": "批判派は、日銀が今年すでに6月と9月に2度利上げしたことも指摘する。景気の回復はまだ緩やかにすぎず、さらなる引き締めは、賃上げと過去最高の企業収益がようやくもたらした成果を阻みかねないと主張するエコノミストもいる。"
+        },
+        {
+          "en": "Mr. Ueda rejected that argument. He said financial conditions remain accommodative, that companies keep borrowing, and that banks remain willing to lend. In his view, stable prices help firms invest for growth. He also shrugged off recent stock market declines, pointing out that Japanese shares have outperformed many rivals.",
+          "ja": "植田氏はその主張を退けた。金融環境は緩和的であり、企業は借り入れを続け、銀行も貸し出しに前向きだと述べた。総裁の見方では、物価の安定は企業の成長投資を助ける。また、日本株は多くの競合市場を上回ってきたと指摘し、最近の株価下落は意に介さなかった。"
+        },
+        {
+          "en": "The government is the other party in this debate. Prime Minister Takaichi wants relief from high prices, and a stronger yen would help. Yet a larger defense budget and tax cuts will require borrowing, and rising interest rates will make that borrowing more expensive for taxpayers.",
+          "ja": "この議論にはもう一方の当事者、政府がいる。高市首相は物価高からの救済を望んでおり、円高は助けになる。だが、防衛費の増額と減税には借り入れが必要で、金利が上がれば、その借り入れは納税者にとってより高くつくことになる。"
+        }
+      ],
+      "vocab": [
+        {"w": "endure", "m": "耐える"},
+        {"w": "one-off factors", "m": "一時的な要因"},
+        {"w": "borrowing costs", "m": "借入コスト"},
+        {"w": "variable rate mortgage", "m": "変動金利の住宅ローン"},
+        {"w": "tightening", "m": "金融引き締め"},
+        {"w": "choke off", "m": "阻害する、息の根を止める"},
+        {"w": "reject an argument", "m": "主張を退ける"},
+        {"w": "accommodative", "m": "(金融環境が)緩和的な"},
+        {"w": "shrug off", "m": "意に介さない、受け流す"},
+        {"w": "outperform", "m": "〜を上回る成績を上げる"},
+        {"w": "relief", "m": "負担の軽減、救済"}
+      ]
+    },
+    {
+      "heading_en": "What to Watch Next",
+      "heading_ja": "今後の注目点",
+      "paragraphs": [
+        {
+          "en": "The next test will come in the spring wage talks. Mr. Ueda stressed that the cycle of higher wages and higher prices must stay solid through next year. If large companies deliver another strong round of pay raises, the case for continued tightening will grow stronger.",
+          "ja": "次の試金石は春の賃金交渉だ。植田氏は、賃金上昇と物価上昇の好循環が来年も確かなものであり続けなければならないと強調した。大企業が再び力強い賃上げを実現すれば、引き締め継続の根拠はいっそう強まる。"
+        },
+        {
+          "en": "Most analysts expect the policy rate to reach one point seven five percent by the end of March, and many see two percent as the eventual destination. The bank should therefore explain its path clearly, because surprises have often unsettled markets and weakened trust.",
+          "ja": "多くのアナリストは、政策金利が3月末までに1.75%に達すると予想し、最終的な到達点は2%とみる向きも多い。したがって日銀は道筋を明確に説明すべきだ。サプライズは、しばしば市場を動揺させ、信頼を損なってきたからである。"
+        },
+        {
+          "en": "The lesson is simple. A central bank that waits too long lets inflation take root, while one that acts too quickly risks hurting growth. Mr. Ueda has chosen to lean toward caution about prices, and in a world of weak currencies and high oil prices, that choice looks defensible.",
+          "ja": "教訓は単純である。待ちすぎる中央銀行はインフレを根づかせ、急ぎすぎる中央銀行は成長を損なう危険を冒す。植田氏は物価への警戒に傾く道を選んだ。通貨安と原油高が続く世界では、この選択は擁護できるように見える。"
+        }
+      ],
+      "vocab": [
+        {"w": "wage talks", "m": "賃金交渉"},
+        {"w": "stay solid", "m": "堅調さを保つ"},
+        {"w": "deliver", "m": "(成果を)出す、実現する"},
+        {"w": "pay raise", "m": "賃上げ"},
+        {"w": "the case for", "m": "〜の根拠、〜を支持する論拠"},
+        {"w": "destination", "m": "到達点、行き先"},
+        {"w": "unsettle", "m": "動揺させる"},
+        {"w": "take root", "m": "根づく"},
+        {"w": "lean toward", "m": "〜に傾く"},
+        {"w": "defensible", "m": "擁護できる、正当化できる"}
+      ]
+    }
+  ]
+}
