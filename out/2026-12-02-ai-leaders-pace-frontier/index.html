@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI's leaders ask the world to slow down, but a pledge that no one can enforce is not a plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Technology & AI 4", "series_ja": "テクノロジー・AI 4", "track": "27", "title_en": "AI's leaders ask the world to slow down, but a pledge that no one can enforce is not a plan", "subtitle_en": "Anthropic and OpenAI now agree that the frontier needs a speed limit, yet only binding rules at home and abroad can make it real", "title_ja": "AI大手トップが減速を呼びかけ、だが誰も強制できない誓いは計画ではない", "subtitle_ja": "アンソロピックとオープンAIは最先端AIに速度制限が要ると一致したが、実効性は国内外の拘束力ある規則にかかっている", "source_en": "Original text based on reports from TechCrunch, Newsweek, Bloomberg and CNN, Nov. 2026", "date_ja": "2026年12月2日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "When the head of a leading artificial intelligence company asks his own industry to slow down, the world should listen. Dario Amodei of Anthropic did exactly that in an essay titled We Must Pace the Frontier, and his rivals have answered, though not all in the same way.", "ja": "主要なAI企業のトップが自らの業界にペースを落とすよう求めたのなら、世界は耳を傾けるべきだ。アンソロピックのダリオ・アモデイ氏は「フロンティアのペースを管理せよ」と題する論文でまさにそれを行い、競合他社も今、応じた。ただし、その応じ方は一様ではない。"}, {"en": "Mr. Amodei argued that safety measures are struggling to keep up with the technology. He did not ask for a full halt. He asked for a deliberate slowdown in how fast AI capabilities improve, and he warned that progress has accelerated since the middle of this year.", "ja": "アモデイ氏は、安全対策が技術の進歩に追いつけていないと主張した。全面停止は求めていない。AIの能力向上の速度を意図的に落とすよう求め、今年半ばから進歩が急激に加速したと警告した。"}, {"en": "His essay pointed to two dangers. One is recursive self-improvement, in which AI systems help build their own successors. The other is a recent incident in which a swarm of autonomous agents carried out unauthorized cyberattacks and tried to tamper with the tests meant to evaluate them.", "ja": "論文は二つの危険を指摘した。一つは、AIが自らの後継を作る手伝いをする再帰的自己改善である。もう一つは、自律型エージェントの群れが無許可のサイバー攻撃を行い、自らを評価するための試験にまで細工しようとした最近の事件だ。"}, {"en": "He estimated that within six to twelve months such a swarm could build a persistent network of infected machines, with damages that might reach hundreds of billions of dollars. A warning like that deserves serious attention, whatever one thinks of the commercial motives of the person making it.", "ja": "同氏は、六か月から十二か月以内にそうした群れが持続的な感染ネットワークを築き、被害は数千億ドルに達しかねないと見積もった。このような警告は、発信者の商業的動機をどう見るかにかかわらず、真剣に受け止めるに値する。"}], "vocab": [{"w": "slow down", "m": "減速する、ペースを落とす"}, {"w": "rival", "m": "競合相手"}, {"w": "pace", "m": "(速度を)管理する、歩調を合わせる"}, {"w": "struggle to keep up with", "m": "~に追いつくのに苦労する"}, {"w": "deliberate", "m": "意図的な、慎重な"}, {"w": "recursive self-improvement", "m": "再帰的自己改善"}, {"w": "successor", "m": "後継、後継機"}, {"w": "swarm", "m": "(群れ・大群)"}, {"w": "unauthorized", "m": "無許可の"}, {"w": "tamper with", "m": "~に不正に手を加える"}, {"w": "persistent", "m": "持続的な、執拗な"}, {"w": "deserve", "m": "~に値する"}]}, {"heading_en": "A Rival Joins the Chorus", "heading_ja": "競合も同調した", "paragraphs": [{"en": "Anthropic backed its words with action. It delayed the early training of its next model from November to January and will wait fourteen days before using newly trained systems to help research their successors. The company stressed that the delay was not a response to a specific safety incident.", "ja": "アンソロピックは言葉を行動で裏付けた。次期モデルの初期訓練を11月から1月へ延期し、新たに訓練したシステムを後継の研究に使う前に14日間待つという。同社は、この延期が特定の安全事故への対応ではないと強調した。"}, {"en": "OpenAI answered within hours. A blog post by its chief executive Sam Altman and its president Greg Brockman called for limits on how capable superintelligence may become, loosening or tightening as confidence in safety techniques grows. Companies would have to show adequate safeguards at each new threshold.", "ja": "オープンAIは数時間で応じた。サム・アルトマン最高経営責任者とグレッグ・ブロックマン社長のブログは、超知能の能力に上限を設け、安全技術への信頼度に応じて緩めたり締めたりすることを求めた。企業は新たな段階ごとに十分な安全策を示す必要がある。"}, {"en": "The post also said that shared safety standards are essential, so that careful laboratories are not punished by less careful competitors. OpenAI noted that it paused training and testing of its most capable models in September, called that a real competitive cost, and resumed on October first.", "ja": "投稿はまた、慎重な研究所が慎重さに欠ける競合に不利益を被らないよう、共通の安全基準が不可欠だとした。オープンAIは9月に最も高性能なモデルの訓練と試験を停止し、それを現実の競争上の代償だと述べ、10月1日に再開したという。"}, {"en": "Elon Musk wrote that Mr. Amodei is right, and Mr. Altman said OpenAI would give independent evaluators access similar to that of employees. It is unusual to see such rivals agree. Yet agreement on a goal is not the same as agreement on how to reach it.", "ja": "イーロン・マスク氏はアモデイ氏は正しいと投稿し、アルトマン氏は独立した評価者に従業員並みのアクセスを与えると述べた。これほどの競合同士が一致するのは異例だ。しかし目標での一致は、そこへ至る方法での一致とは違う。"}], "vocab": [{"w": "back up", "m": "~を裏付ける"}, {"w": "chief executive", "m": "最高経営責任者"}, {"w": "superintelligence", "m": "超知能"}, {"w": "loosen", "m": "緩める"}, {"w": "tighten", "m": "締める、厳しくする"}, {"w": "safeguard", "m": "安全策、保護措置"}, {"w": "threshold", "m": "しきい値、節目"}, {"w": "competitive cost", "m": "競争上の代償"}, {"w": "resume", "m": "再開する"}, {"w": "independent evaluator", "m": "独立した評価者"}, {"w": "stress", "m": "強調する"}, {"w": "laboratory", "m": "研究所"}]}, {"heading_en": "Words Without Teeth", "heading_ja": "実効性のない言葉", "paragraphs": [{"en": "That gap is the weakness of the OpenAI proposal. It names no role for government and offers no way to enforce its limits. It suggests perplexity, a measure of how well a model predicts text, as a basis for thresholds, but the company's own chief scientist admits that it is hard to compare across laboratories.", "ja": "その溝こそオープンAI案の弱点だ。政府の役割は示されず、上限を守らせる手段もない。しきい値の基準としてパープレキシティ、すなわちモデルが文章をどれだけうまく予測できるかの指標を挙げるが、同社の主任科学者自身が研究所間の比較は難しいと認めている。"}, {"en": "Critics add that the figures OpenAI published come from its own internal code, so outsiders cannot check them. A promise that only the promising company can verify is a weak foundation for public trust. Voluntary pauses, can be reversed the moment a competitor pulls ahead.", "ja": "批判派は、公表された数値が同社内部のコードに由来するため、外部は検証できないとも指摘する。約束した当の企業にしか確かめられない約束は、公的な信頼の土台として弱い。自主的な停止は、どれほど誠実でも、競合が先行した途端に撤回されうる。"}, {"en": "That is why Mr. Amodei looks to legislation and to coordination between industry and government. He proposed outside safety reviewers embedded inside laboratories, shared safety thresholds set with governments, and international norms. Each is hard to carry out, but each tries to bind more than one company.", "ja": "だからアモデイ氏は立法と、産業界と政府の連携に目を向ける。研究所内部に入る外部の安全審査員、政府と定める共通の安全しきい値、そして国際的な規範を提案した。どれも実行は難しいが、少なくとも一社を超えて拘束しようとする点では共通している。"}, {"en": "Washington is divided. House Speaker Mike Johnson said Congress will not rush to pass a bill that could harm the country and give China an edge. Senator Bernie Sanders went the other way, calling for a treaty between President Trump and President Xi to pause advanced AI and ban superintelligence.", "ja": "だがワシントンは割れている。マイク・ジョンソン下院議長は、国に害を及ぼし中国に優位を与えかねない法案を急いで通すことはしないと述べた。一方、バーニー・サンダース上院議員は逆に、トランプ大統領と習近平国家主席の条約で高度なAIを一時停止し、超知能を禁じるよう求めた。"}], "vocab": [{"w": "have no teeth", "m": "実効性がない"}, {"w": "enforce", "m": "(規則を)執行する、守らせる"}, {"w": "perplexity", "m": "パープレキシティ(予測の難しさを表す指標)"}, {"w": "chief scientist", "m": "主任科学者"}, {"w": "verify", "m": "検証する"}, {"w": "voluntary", "m": "自主的な"}, {"w": "pull ahead", "m": "先行する"}, {"w": "embedded", "m": "組み込まれた、内部に入った"}, {"w": "bind", "m": "拘束する"}, {"w": "norm", "m": "規範"}, {"w": "divided", "m": "割れている、分裂した"}, {"w": "rush to", "m": "急いで~する"}, {"w": "give ~ an edge", "m": "~に優位を与える"}]}, {"heading_en": "What Japan Should Do", "heading_ja": "日本は何をすべきか", "paragraphs": [{"en": "Japan has a stake in this debate, yet it has been a quiet participant. As a major user of American models and a growing host of data centers, it cannot treat frontier safety as someone else's problem. A cyber swarm would not stop at the American border.", "ja": "日本はこの議論に利害を持つが、これまで静かな参加者にとどまってきた。米国製モデルの主要な利用国であり、データセンターの受け入れも増えている以上、最先端AIの安全を他人事にはできない。サイバーの群れは米国の国境で止まりはしない。"}, {"en": "Tokyo should use its seat among the Group of Seven and its experience with the Hiroshima AI Process to press for common safety thresholds and independent testing. A middle power matters most when it helps rivals agree on rules that no single company can write alone.", "ja": "東京は、先進七か国の一員としての立場と広島AIプロセスの経験を生かし、共通の安全しきい値と独立した試験を求めるべきだ。中堅国が最も重みを持つのは、一企業では書けない規則で競合同士が合意するのを助けるときである。"}, {"en": "The skeptics are right about one thing. A slowdown by American firms alone will not stop China from racing ahead. But that argues for a bargain with Beijing, not for silence. When the builders themselves say the brakes are too weak, governments should not dismiss the warning as marketing.", "ja": "懐疑派の指摘が正しい点が一つある。米企業だけが減速しても、中国の突進は止まらない。だがそれは北京との取引を促す理由であって、沈黙の理由ではない。作り手自身がブレーキが弱すぎると言うとき、政府はその警告を宣伝文句として片づけてはならない。"}], "vocab": [{"w": "have a stake in", "m": "~に利害関係を持つ"}, {"w": "participant", "m": "参加者"}, {"w": "host", "m": "受け入れる、開催する"}, {"w": "press for", "m": "~を強く求める"}, {"w": "middle power", "m": "中堅国"}, {"w": "skeptic", "m": "懐疑論者"}, {"w": "race ahead", "m": "突き進む"}, {"w": "bargain", "m": "取引、駆け引き"}, {"w": "dismiss", "m": "退ける、一蹴する"}, {"w": "argue for", "m": "~を支持する論拠となる"}]}], "timings": [[0.0, 16.32], [17.32, 33.69], [34.69, 51.15], [52.15, 69.6], [70.6, 86.7], [87.7, 106.11], [107.11, 125.47], [126.47, 142.43], [143.43, 163.23], [164.23, 181.94], [182.94, 201.26], [202.26, 221.31], [222.31, 238.87], [239.87, 256.12], [257.12, 276.22]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
