@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim Jong Un gets a state banquet in Beijing, and Japan cannot afford to watch from the sidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Weekly Focus 9", "series_ja": "今週の焦点 9", "track": "28", "title_en": "Kim Jong Un gets a state banquet in Beijing, and Japan cannot afford to watch from the sidelines", "subtitle_en": "A lavish welcome shows that Pyongyang has found a steadier patron than Moscow, and Tokyo needs allies, pressure on Beijing and patience", "title_ja": "金正恩氏が北京で国賓の歓待を受け、日本は傍観していられない", "subtitle_ja": "盛大な歓迎は、平壌がモスクワより安定した後ろ盾を得たことを示す。東京には同盟国との連携、北京への働きかけ、そして忍耐が要る", "source_en": "Original text based on reports from Korea JoongAng Daily, ITV News, CTV News and SCMP, Dec. 2026", "date_ja": "2026年12月5日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Kim Jong Un has made his first state visit to China, and Beijing rolled out everything it had. On Tuesday, the North Korean leader was greeted at the Great Hall of the People with full ceremony, a state banquet and warm words from President Xi Jinping about stronger economic and trade ties.", "ja": "金正恩氏が初めて中国を国賓として訪れ、北京は持てる限りの歓待で迎えた。火曜日、北朝鮮の指導者は人民大会堂で盛大な式典と国賓晩餐会に迎えられ、習近平国家主席は経済・貿易関係の強化を温かい言葉で語った。"}, {"en": "A state visit is the highest form of diplomatic welcome, and North Korea has not received one in China for forty-four years, since the days of Kim's grandfather. It was also his seventh trip to China since taking power, and he brought his wife, his sister and his foreign minister.", "ja": "国賓訪問は外交上最高の歓迎形式であり、北朝鮮が中国でそれを受けるのは、金氏の祖父の時代以来44年ぶりだ。就任以来7度目の訪中でもあり、夫人、妹、外相を伴った。"}, {"en": "The timing matters. Xi travelled to Pyongyang in June, and this visit repays it. It also comes less than two weeks after Kim failed to appear at a meeting that President Trump had planned in Shenzhen. The empty chair in Shenzhen has now been answered with a full banquet in Beijing.", "ja": "時期が重要だ。習氏は6月に平壌を訪れており、今回はその返礼である。しかも、トランプ大統領が深センで計画した会談に金氏が姿を見せなかった、そのわずか2週間足らず後のことだ。深センの空席に、北京は豪華な晩餐で答えた形になった。"}, {"en": "Neither government has reported a signed agreement, and early reports do not mention denuclearization at all. What they do show is a leader who no longer behaves like an outcast. For Japan, South Korea and the United States, that change deserves a more careful reading than a day of pageantry suggests.", "ja": "両国とも署名された合意を発表しておらず、初期の報道は非核化にまったく触れていない。それでも見えてくるのは、もはや除け者のように振る舞わない指導者の姿だ。日本、韓国、米国にとって、この変化は一日の華やかな儀式が示す以上に慎重な読み解きに値する。"}], "vocab": [{"w": "state visit", "m": "国賓訪問"}, {"w": "roll out", "m": "(歓待などを)繰り出す"}, {"w": "greet", "m": "出迎える"}, {"w": "ceremony", "m": "式典"}, {"w": "state banquet", "m": "国賓晩餐会"}, {"w": "trade ties", "m": "貿易関係"}, {"w": "take power", "m": "権力を握る"}, {"w": "repay", "m": "返礼する、報いる"}, {"w": "sign an agreement", "m": "合意に署名する"}, {"w": "denuclearization", "m": "非核化"}, {"w": "outcast", "m": "除け者、のけ者"}, {"w": "pageantry", "m": "華やかな儀式"}]}, {"heading_en": "Why Pyongyang Is Smiling", "heading_ja": "平壌が笑う理由", "paragraphs": [{"en": "Kim's calculation is not hard to guess. Russia's war has given his government cash, oil and military technology, but that arrangement depends on a conflict that will eventually end. China is a larger, steadier partner, and it already carries most of the North's trade.", "ja": "金氏の計算は想像に難くない。ロシアの戦争は政権に資金、石油、軍事技術をもたらしたが、その取り決めはいずれ終わる紛争に依存している。中国はより大きく安定した相手であり、北朝鮮の貿易の大半をすでに担っている。"}, {"en": "By standing next to Xi, Kim also raises his price for talking to Washington. Analysts say he has little reason to rush. If Beijing offers aid and diplomatic cover, he can demand sanctions relief and recognition as a nuclear state before he gives anything up.", "ja": "習氏の隣に立つことで、金氏は米国と話す際の値も吊り上げた。急ぐ理由はほとんどないと分析者は言う。北京が支援と外交上の後ろ盾を与えるなら、何かを手放す前に制裁緩和と核保有国としての承認を要求できる。"}, {"en": "Beijing has its own motives. Xi wants to show that the road to Pyongyang runs through China, not through Moscow and not through Washington. Some experts suggest he may even carry messages and help arrange the summit that Mr. Trump clearly desires. A broker earns influence, whatever the outcome.", "ja": "北京にも思惑がある。習氏は、平壌への道はモスクワでもワシントンでもなく中国を通ると示したい。トランプ氏が明らかに望む首脳会談の実現に向け、伝言役を務めるかもしれないとみる専門家もいる。仲介者は結果にかかわらず影響力を得る。"}, {"en": "Yet the welcome was not entirely unguarded. A Communist Party newspaper placed the story on an inside page without a photograph, and officials spoke of economic cooperation rather than military ties. Beijing seems to want a dependent neighbor with a growing trade bill, not a reckless one.", "ja": "とはいえ歓迎に警戒がなかったわけではない。共産党機関紙は記事を写真なしで中面に載せ、当局者は軍事ではなく経済協力を語った。北京が望むのは、貿易が膨らみ頼ってくる隣国であって、無謀な隣国ではないようだ。"}], "vocab": [{"w": "calculation", "m": "計算、思惑"}, {"w": "cash", "m": "現金、資金"}, {"w": "arrangement", "m": "取り決め"}, {"w": "eventually", "m": "いずれは、結局"}, {"w": "steady", "m": "安定した"}, {"w": "have little reason to", "m": "~する理由がほとんどない"}, {"w": "diplomatic cover", "m": "外交上の後ろ盾"}, {"w": "sanctions relief", "m": "制裁緩和"}, {"w": "give up", "m": "手放す、放棄する"}, {"w": "broker", "m": "仲介者"}, {"w": "unguarded", "m": "無防備な、警戒のない"}, {"w": "reckless", "m": "無謀な"}]}, {"heading_en": "A Test for Seoul and Tokyo", "heading_ja": "ソウルと東京への試練", "paragraphs": [{"en": "South Korea is watching from the sidelines. Its Unification Ministry could only confirm the delegation list and guess at the agenda. Experts in Seoul worry that their country is being left out while the great powers and Pyongyang talk among themselves.", "ja": "韓国は傍観の立場に置かれている。統一省にできたのは代表団の顔ぶれの確認と議題の推測だけだった。ソウルの専門家は、大国と平壌が互いに話し合う間、自国が蚊帳の外に置かれることを懸念している。"}, {"en": "Japan has even less to hold on to. Tokyo has no dialogue with Pyongyang, and the abduction issue, which touches families who have waited for decades, has no place on the agenda in Beijing. Japan's own ties with China are strained, as the prime minister's recent trip to Shenzhen showed.", "ja": "日本はさらに手がかりが乏しい。東京は平壌と対話がなく、何十年も待ち続ける家族に関わる拉致問題は北京の議題に入っていない。日本と中国の関係自体も、首相の先の深セン訪問が示したように緊張している。"}, {"en": "It would be a mistake to read the visit as a simple triumph for Beijing. If Kim grows bolder with Chinese backing, Japan and South Korea may draw closer to Washington for security, which is the opposite of what Xi wants. That dilemma is one Tokyo can quietly use.", "ja": "この訪問を北京の単純な勝利と読むのは誤りだ。中国の後ろ盾で金氏が大胆になれば、日本と韓国は安全保障で米国にいっそう近づきかねず、それは習氏の望みの正反対である。このジレンマは東京が静かに活用できる。"}, {"en": "But quiet use is not a strategy. Japan has to keep its missile defense and its alliance with the United States in good repair, while also seeking some channel, however thin, that reaches the North Korean government. Silence leaves the field to others.", "ja": "だが静かな活用は戦略ではない。日本はミサイル防衛と日米同盟を良好な状態に保ちつつ、どれほど細くとも北朝鮮政府に届く経路を探らなければならない。沈黙は舞台を他者に明け渡すことになる。"}], "vocab": [{"w": "sidelines", "m": "傍観の立場、蚊帳の外"}, {"w": "Unification Ministry", "m": "統一省"}, {"w": "delegation", "m": "代表団"}, {"w": "agenda", "m": "議題"}, {"w": "leave out", "m": "除外する"}, {"w": "abduction issue", "m": "拉致問題"}, {"w": "strained", "m": "緊張した"}, {"w": "triumph", "m": "勝利"}, {"w": "bold", "m": "大胆な"}, {"w": "backing", "m": "後ろ盾"}, {"w": "draw closer", "m": "近づく"}, {"w": "in good repair", "m": "良好な状態で"}]}, {"heading_en": "What Japan Should Do", "heading_ja": "日本は何をすべきか", "paragraphs": [{"en": "First, Tokyo should speak with Seoul and Washington now, before any American meeting with Kim is announced. The three allies need a common position on sanctions relief, nuclear limits and the abduction issue, so that none is surprised by a deal made over its head.", "ja": "第一に、東京は米国と金氏の会談が発表される前の今、ソウルとワシントンと協議すべきだ。三つの同盟国は制裁緩和、核の制限、拉致問題で共通の立場を持ち、頭越しの取引に驚かされる者が出ないようにする必要がある。"}, {"en": "Second, Japan should press China directly. If Beijing wants credit as a peacemaker, it should accept responsibility as a guarantor. That means enforcing United Nations sanctions it has signed, and telling Kim plainly that missile launches and nuclear tests will cost him its support.", "ja": "第二に、日本は中国に直接働きかけるべきだ。北京が和平の仲介者としての評価を望むなら、保証人としての責任も負わねばならない。それは自らが署名した国連制裁を執行し、ミサイル発射や核実験は支持を失うと金氏に明言することを意味する。"}, {"en": "Third, Japan should stay patient. A grand welcome in Beijing proves access, not a change of heart. Kim's year-end party meeting will show whether he is preparing for talks or for another test. Tokyo must prepare for both, and be ready to move faster than events.", "ja": "第三に、日本は辛抱強くあるべきだ。北京での盛大な歓迎が証明するのは接触であって、心変わりではない。年末の党総会は、金氏が対話に備えているのか、新たな実験に備えているのかを示すだろう。東京は双方に備え、事態より早く動ける態勢を整えねばならない。"}], "vocab": [{"w": "common position", "m": "共通の立場"}, {"w": "over one's head", "m": "頭越しに"}, {"w": "press", "m": "圧力をかける、強く迫る"}, {"w": "take credit", "m": "手柄・評価を得る"}, {"w": "peacemaker", "m": "和平の仲介者"}, {"w": "guarantor", "m": "保証人"}, {"w": "enforce", "m": "執行する"}, {"w": "plainly", "m": "はっきりと"}, {"w": "grand", "m": "盛大な"}, {"w": "change of heart", "m": "心変わり"}, {"w": "plenary meeting", "m": "総会"}, {"w": "stay patient", "m": "辛抱強くあり続ける"}]}], "timings": [[0.0, 17.9], [18.9, 35.32], [36.32, 53.94], [54.94, 73.1], [74.1, 89.42], [90.42, 107.26], [108.26, 125.28], [126.28, 145.14], [146.14, 159.99], [160.99, 179.5], [180.5, 196.74], [197.74, 214.06], [215.06, 230.83], [231.83, 249.04], [250.04, 265.95]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>

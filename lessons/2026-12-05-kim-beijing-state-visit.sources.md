@@ -1,0 +1,5 @@
+- https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949
+- https://www.itv.com/news/2026-11-30/north-koreas-kim-jong-uns-arrives-in-beijing-for-talks-with-chinas-xi
+- https://www.ctvnews.ca/world/article/north-korean-leader-kim-jong-un-meets-xi-as-he-begins-his-first-state-visit-to-china/
+- https://www.scmp.com/news/china/diplomacy/article/3376460/snubbing-trump-courting-xi-how-kim-jong-uns-beijing-visit-shaped-asian-security
+- https://www.koreatimes.co.kr/opinion/editorial/20261201/ed-kim-jong-uns-china-visit-should-help-us-nk-talks
