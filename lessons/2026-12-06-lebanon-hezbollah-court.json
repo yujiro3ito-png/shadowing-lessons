@@ -1,0 +1,301 @@
+{
+ "meta": {
+  "series_en": "Weekly Focus 10",
+  "series_ja": "今週の焦点 10",
+  "track": "29",
+  "title_en": "Lebanon takes Hezbollah's explosives to court, and the street shows why the state must not blink",
+  "subtitle_en": "A cabinet vote to prosecute the seizure has set off two nights of unrest, and the fragile state must hold firm without losing control",
+  "title_ja": "レバノン政府がヒズボラの爆発物事件を司法に付託、街頭の混乱は国家が屈してはならない理由を示す",
+  "subtitle_ja": "閣議による訴追の決定が2夜にわたる騒乱を招いた。脆弱な国家は、統制を失わずに毅然と立つ必要がある",
+  "source_en": "Original text based on reports from AFP via Khaleej Times, Times of Israel and Reuters, Dec. 2026",
+  "date_ja": "2026年12月6日作成",
+  "start_page": 14,
+  "voice": "Samantha",
+  "rate": 145,
+  "pause_sec": 1.0,
+  "engine": "openai",
+  "openai_voice": "cedar"
+ },
+ "sections": [
+  {
+   "heading_en": "",
+   "heading_ja": "",
+   "paragraphs": [
+    {
+     "en": "Lebanon has crossed a line that its leaders avoided for decades. On Tuesday, the cabinet sent the case of seized Hezbollah explosives to a special court for state security crimes. It was the first time the government had used the judiciary against the movement, and the street answered within hours.",
+     "ja": "レバノンは、歴代の指導者が数十年避けてきた一線を越えた。火曜日、閣議は押収されたヒズボラの爆発物の事件を、国家の安全に関わる犯罪を扱う特別法廷に付託した。政府が司法をこの組織に向けたのは初めてであり、街は数時間のうちに反応した。"
+    },
+    {
+     "en": "Supporters blocked major roads around Beirut with trucks, dumpsters and burning tires. For a time the road to the main airport was closed, until soldiers reopened it. On the second night, men on mopeds carrying party flags fired fireworks toward the government headquarters, and some threw stones at troops.",
+     "ja": "支持者らはトラックやごみ箱、燃えるタイヤでベイルート周辺の主要道路を封鎖した。主要空港へ通じる道は一時閉ざされ、兵士が再開通させた。2夜目には、党旗を掲げたバイクの男たちが政府庁舎に向けて花火を撃ち、兵士に投石する者もいた。"
+    },
+    {
+     "en": "A Lebanese soldier was killed after being hit by a car during the unrest. Prime Minister Nawaf Salam promised that the culprit would face justice, and he said freedom of expression could not excuse riots or attacks on security forces. The words were firm, and they were necessary.",
+     "ja": "騒乱のさなか、レバノン軍の兵士が車にはねられて死亡した。ナワフ・サラム首相は加害者を裁くと約束し、表現の自由は暴動や治安部隊への攻撃の言い訳にならないと述べた。その言葉は毅然としており、必要なものだった。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "cross a line",
+     "m": "一線を越える"
+    },
+    {
+     "w": "special court",
+     "m": "特別法廷"
+    },
+    {
+     "w": "seize",
+     "m": "押収する"
+    },
+    {
+     "w": "state security",
+     "m": "国家の安全"
+    },
+    {
+     "w": "block",
+     "m": "封鎖する"
+    },
+    {
+     "w": "troops",
+     "m": "部隊、兵士"
+    },
+    {
+     "w": "culprit",
+     "m": "加害者、犯人"
+    },
+    {
+     "w": "face justice",
+     "m": "裁きを受ける"
+    },
+    {
+     "w": "excuse",
+     "m": "弁解、正当化する"
+    },
+    {
+     "w": "riot",
+     "m": "暴動"
+    },
+    {
+     "w": "hold the line",
+     "m": "一線を守る"
+    }
+   ]
+  },
+  {
+   "heading_en": "The Case Behind the Clash",
+   "heading_ja": "衝突の背景にある事件",
+   "paragraphs": [
+    {
+     "en": "The trigger was a truck stopped in October carrying about half a tonne of explosives toward Beirut. A court has since opened proceedings against thirteen people. Hezbollah says the explosives were meant for use against Israeli forces in the south, not against Lebanese.",
+     "ja": "発端は、10月に止められたトラックだった。約0.5トンの爆発物をベイルートへ運んでいた。その後、法廷は13人に対する手続きを始めた。ヒズボラは、爆発物は南部でイスラエル軍に使う予定で、レバノン人に向けたものではないと主張している。"
+    },
+    {
+     "en": "That explanation misses the point. No private group should decide for itself when and where to fight, because its choices can drag an entire nation into war. Lebanon has already paid dearly for such choices, and its people were never asked.",
+     "ja": "その説明は本質を外している。私的な集団が、いつどこで戦うかを自ら決めてはならない。その選択が国全体を戦争に引きずり込みかねないからだ。レバノンはすでにそうした選択に高い代償を払ったが、国民は意見を求められたことがない。"
+    },
+    {
+     "en": "Hezbollah called the decision one of discord and warned that the government was pushing the country to the brink of an internal explosion. Two ministers close to the group walked out of the cabinet meeting. It was the movement's first call for street protests against the government since last year's disarmament decision.",
+     "ja": "ヒズボラはこの決定を不和の決定と呼び、政府が国を内部爆発の瀬戸際に追い込んでいると警告した。同組織に近い閣僚2人は閣議の席を立った。昨年の武装解除決定以来、同組織が政府への街頭抗議を呼びかけたのは初めてである。"
+    },
+    {
+     "en": "The anger is real among those who lost sons in the fighting. One mother called the arrests shameful. Her grief deserves respect. But respect for grief cannot become a veto over the law, and a state that bends to every funeral procession will never be a state at all.",
+     "ja": "戦闘で息子を失った人々の怒りは本物だ。ある母親は逮捕を恥ずべきことだと呼んだ。その悲しみは尊重に値する。しかし、悲しみへの敬意が法に対する拒否権になってはならない。葬列のたびに折れる国家は、およそ国家とは呼べない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "trigger",
+     "m": "引き金、発端"
+    },
+    {
+     "w": "half a tonne",
+     "m": "0.5トン"
+    },
+    {
+     "w": "proceedings",
+     "m": "訴訟手続き"
+    },
+    {
+     "w": "miss the point",
+     "m": "要点を外す"
+    },
+    {
+     "w": "drag into",
+     "m": "引きずり込む"
+    },
+    {
+     "w": "pay dearly",
+     "m": "高い代償を払う"
+    },
+    {
+     "w": "discord",
+     "m": "不和、対立"
+    },
+    {
+     "w": "brink",
+     "m": "瀬戸際"
+    },
+    {
+     "w": "walk out",
+     "m": "退席する"
+    },
+    {
+     "w": "grief",
+     "m": "深い悲しみ"
+    },
+    {
+     "w": "veto",
+     "m": "拒否権"
+    },
+    {
+     "w": "bend to",
+     "m": "屈する"
+    }
+   ]
+  },
+  {
+   "heading_en": "A Weakened Giant, a Careful Government",
+   "heading_ja": "弱体化した巨人と慎重な政府",
+   "paragraphs": [
+    {
+     "en": "Hezbollah is not what it was. Two wars with Israel since 2023 have cost it commanders, money and weapons, and a framework agreed in June under American sponsorship links the gradual withdrawal of Israeli forces to the verified disarmament of the group. The pressure on it comes from every direction.",
+     "ja": "ヒズボラはかつての姿ではない。2023年以降の2度のイスラエルとの戦争で、指揮官も資金も武器も失った。6月に米国の後押しで合意された枠組みは、イスラエル軍の段階的撤退を同組織の検証された武装解除と結びつけている。圧力はあらゆる方向から来ている。"
+    },
+    {
+     "en": "President Joseph Aoun and Prime Minister Salam therefore have an opening that earlier leaders never had. Washington has welcomed the decision as an important milestone for Lebanese independence. Still, praise from abroad is not protection at home.",
+     "ja": "ジョゼフ・アウン大統領とサラム首相は、だからこそ歴代の指導者になかった好機を手にしている。米国は今回の決定を、レバノンの独立にとって重要な節目だと歓迎した。とはいえ、外国からの称賛は国内での守りにはならない。"
+    },
+    {
+     "en": "One analyst described the demonstrations as a controlled eruption of anger, and that phrase is revealing. The movement wants to show that it can still shut down roads and frighten the capital, while avoiding a clash that would end in open civil conflict.",
+     "ja": "ある分析者はこのデモを、制御された怒りの噴出と表現した。この言葉は示唆に富む。同組織は、いまも道路を止め首都を怯えさせられることを示しつつ、公然たる内戦に至る衝突は避けたいのだ。"
+    },
+    {
+     "en": "The danger is that control slips. A soldier is already dead. Hezbollah's leader has reportedly said the protests could continue indefinitely, and rival groups have shown they are willing to answer in kind. In a country with memories of civil war, a single night of bad luck can change everything.",
+     "ja": "危険なのは統制が外れることだ。すでに兵士が一人死亡している。ヒズボラの指導者は抗議が無期限に続き得ると語ったと伝えられ、対立する勢力も同じやり方で応じる構えを見せている。内戦の記憶を持つ国では、一晩の不運がすべてを変えかねない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "framework",
+     "m": "枠組み"
+    },
+    {
+     "w": "withdrawal",
+     "m": "撤退"
+    },
+    {
+     "w": "verified",
+     "m": "検証された"
+    },
+    {
+     "w": "opening",
+     "m": "好機、突破口"
+    },
+    {
+     "w": "milestone",
+     "m": "節目、画期的な出来事"
+    },
+    {
+     "w": "faith",
+     "m": "信仰、宗派"
+    },
+    {
+     "w": "eruption",
+     "m": "噴出"
+    },
+    {
+     "w": "revealing",
+     "m": "示唆に富む"
+    },
+    {
+     "w": "open conflict",
+     "m": "公然たる衝突"
+    },
+    {
+     "w": "slip",
+     "m": "外れる、緩む"
+    },
+    {
+     "w": "indefinitely",
+     "m": "無期限に"
+    },
+    {
+     "w": "answer in kind",
+     "m": "同じ手段で応じる"
+    }
+   ]
+  },
+  {
+   "heading_en": "What the World, and Japan, Should Do",
+   "heading_ja": "世界と日本がなすべきこと",
+   "paragraphs": [
+    {
+     "en": "Outside powers should support the army with training and funding rather than lectures. Soldiers who are paid late and equipped poorly cannot be expected to confront armed neighbors. Partners should also help rebuild the south, so that supporters of Hezbollah can see a future without weapons.",
+     "ja": "域外の大国は、説教ではなく訓練と資金で軍を支えるべきだ。給料が遅れ装備も貧弱な兵士に、武装した隣人と向き合えとは言えない。湾岸諸国や欧州の友好国も南部の復興を支援し、ヒズボラの支持者が武器に頼らない未来を思い描けるようにすべきである。"
+    },
+    {
+     "en": "Israel also has a part to play. Continued strikes and the slow pace of its withdrawal give Hezbollah the argument that arms are still needed. If Israel wants a disarmed neighbor, it must help the Lebanese government show that the state can protect its citizens without them.",
+     "ja": "イスラエルにも果たすべき役割がある。攻撃の継続と撤退の遅さは、武器はまだ必要だというヒズボラの論拠になる。武装解除された隣国を望むなら、国家が武器なしで国民を守れると示すレバノン政府を助けなければならない。"
+    },
+    {
+     "en": "Japan has no troops in the region, but it has trust, and it relies on stable Middle Eastern energy routes. Tokyo can fund humanitarian aid, support the army's professional training, and speak plainly for the rule of law. Small, steady help may matter more than loud declarations.",
+     "ja": "日本はこの地域に部隊を持たないが、信頼がある。そして中東の安定したエネルギー供給路に頼っている。東京は人道支援に資金を出し、軍の専門的な訓練を支え、法の支配のために率直に発言できる。大きな宣言より、小さく着実な支援のほうが重みを持つかもしれない。"
+    },
+    {
+     "en": "Lebanon's government has chosen law over fear, and that choice should be honored. It must now follow through with patience, fair trials and no revenge. Peace will not come from one court case. But a country that cannot bring a weapons case to court will never bring its weapons under one flag.",
+     "ja": "レバノン政府は恐れよりも法を選んだ。その選択は尊重されるべきだ。今後は忍耐と公正な裁判を貫き、報復に走ってはならない。一つの裁判で平和が来るわけではない。だが、武器事件を法廷に持ち込めない国が、武器を一つの旗の下に置くことはできない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "reconstruction",
+     "m": "復興"
+    },
+    {
+     "w": "humanitarian aid",
+     "m": "人道支援"
+    },
+    {
+     "w": "rule of law",
+     "m": "法の支配"
+    },
+    {
+     "w": "have a part to play",
+     "m": "役割を果たす"
+    },
+    {
+     "w": "strike",
+     "m": "攻撃、空爆"
+    },
+    {
+     "w": "disarmed",
+     "m": "武装解除された"
+    },
+    {
+     "w": "rely on",
+     "m": "～に頼る"
+    },
+    {
+     "w": "plainly",
+     "m": "率直に"
+    },
+    {
+     "w": "follow through",
+     "m": "最後までやり遂げる"
+    },
+    {
+     "w": "revenge",
+     "m": "報復"
+    },
+    {
+     "w": "fair trial",
+     "m": "公正な裁判"
+    },
+    {
+     "w": "honor",
+     "m": "尊重する"
+    }
+   ]
+  }
+ ]
+}
