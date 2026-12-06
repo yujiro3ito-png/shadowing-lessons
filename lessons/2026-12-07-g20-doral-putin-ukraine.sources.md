@@ -1,0 +1,3 @@
+- https://www.cbsnews.com/miami/news/trump-putin-g20-summit-doral-lavrov-russia-delegation-mar-a-lago-dinner/
+- https://www.thenews.com.pk/latest/1426457-ukraine-faces-a-new-diplomatic-setback-ahead-of-g20-summit (VOA report)
+- https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means

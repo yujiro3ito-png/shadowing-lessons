@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miami invites Putin but not Ukraine, and the G20 risks becoming a stage rather than a table</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Politics & Diplomacy 5", "series_ja": "政治・外交 5", "track": "30", "title_en": "Miami invites Putin but not Ukraine, and the G20 risks becoming a stage rather than a table", "subtitle_en": "With Ukraine excluded and guests denied a voice, the summit at Doral will test whether principle can survive a showman host", "title_ja": "マイアミの会議はプーチン氏を招きウクライナを外す。G20は協議の席でなく舞台になる恐れがある", "subtitle_ja": "ウクライナは排除され、招待客には発言権がない。ドラルの会議は、演出好きの主催者の下で原則が守られるかを試す", "source_en": "Original text based on reports from CBS News, VOA via The News International and the Council on Foreign Relations, Dec. 2026", "date_ja": "2026年12月7日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "In one week, the leaders of the world's largest economies will gather at a golf resort near Miami. The Group of 20 summit opens on December 14 at Trump National Doral, and the guest list already tells a story. Who was invited, and who was left out, matters more than the agenda.", "ja": "1週間後、世界最大級の経済国の首脳が、マイアミ近郊のゴルフリゾートに集う。20か国・地域首脳会議は12月14日、トランプ・ナショナル・ドラルで開幕する。議題以上に、誰が招かれ、誰が外されたかが、この会議の性格をすでに物語っている。"}, {"en": "President Donald Trump says he does not expect Russian President Vladimir Putin to attend, although the White House sent him an invitation. The Kremlin has confirmed that Foreign Minister Sergey Lavrov will lead the delegation instead. Putin has not appeared at a summit of this group since 2019.", "ja": "ドナルド・トランプ大統領は、ロシアのプーチン大統領の出席は想定していないと述べている。だがホワイトハウスは招待状を送っていた。クレムリンは、代わりにラブロフ外相が代表団を率いると確認した。プーチン氏がこの枠組みの首脳会議に姿を見せたのは2019年が最後である。"}, {"en": "Ukraine, by contrast, has not been invited at all. The Ukrainian embassy in Washington confirmed this to reporters. A country fighting off an invasion will sit outside the room, while the country that launched the invasion is welcomed to the table. That asymmetry is hard to defend.", "ja": "対照的に、ウクライナはまったく招待されていない。在米ウクライナ大使館が記者団にそう確認した。侵略に抵抗している国が部屋の外に置かれ、侵略を始めた国の席は用意される。この非対称は擁護しがたい。"}, {"en": "The host has also announced that about fourteen or fifteen leaders from countries outside the group will attend, but only in what he called a non-speaking form. Poland, Finland, Norway and the Netherlands are reportedly among them. Being present without a voice is a strange kind of invitation.", "ja": "主催者はさらに、会議の枠外の国から14、15人の首脳が出席するが、発言はしない形になると述べた。ポーランド、フィンランド、ノルウェー、オランダが含まれると報じられている。発言権のない出席とは、奇妙な招待である。"}], "vocab": [{"w": "gather", "m": "集まる"}, {"w": "send an invitation", "m": "招待状を送る"}, {"w": "lead the delegation", "m": "代表団を率いる"}, {"w": "by contrast", "m": "対照的に"}, {"w": "fight off an invasion", "m": "侵略を撃退する"}, {"w": "asymmetry", "m": "非対称"}, {"w": "in a non-speaking form", "m": "発言しない形で"}, {"w": "reportedly", "m": "報道によれば"}]}, {"heading_en": "A Summit Built Around One Host", "heading_ja": "ひとりの主催者を中心にした会議", "paragraphs": [{"en": "Trump has made no secret that he wants this gathering to showcase his own style of diplomacy. He plans a dinner at his Mar-a-Lago estate in Palm Beach and a series of private meetings. The summit will be less a forum of equals than a stage managed by a single personality.", "ja": "トランプ氏は、この会議を自らの外交スタイルを披露する場にしたいと隠していない。パームビーチの私邸マール・ア・ラーゴでの夕食会や、一連の非公開会談も計画している。会議は対等な者の協議の場というより、ひとりの人物が演出する舞台になるだろう。"}, {"en": "The most watched encounter will be with Chinese President Xi Jinping, who is expected to attend. The two men met in Shenzhen last month, but that meeting produced few concrete results. Trade tensions remain, and a truce between their countries is due to expire in January.", "ja": "最も注目されるのは、出席が見込まれる中国の習近平国家主席との会談だ。両氏は先月、深圳で会ったが、具体的な成果はほとんどなかった。貿易摩擦は残り、両国間の休戦は1月に期限を迎える。"}, {"en": "The earlier three-way meeting with Putin ended with a joint statement that avoided the hardest questions. Neither the war in Ukraine nor the conflict involving Iran was addressed in any serious way. Photographs were plentiful, but the substance was thin, and Miami risks repeating the pattern.", "ja": "プーチン氏を交えた先の3者会談は、最も難しい問題を避けた共同声明で終わった。ウクライナでの戦争も、イランをめぐる紛争も、まともには扱われなかった。写真は豊富だったが中身は乏しく、マイアミでも同じ展開になる恐れがある。"}, {"en": "Meanwhile, American mediators have organized several rounds of talks between Russia and Ukraine, the latest in Abu Dhabi last month. None of them has produced a concrete agreement. No negotiation has been announced for the sidelines of the summit, so the gathering may pass without any movement on the war.", "ja": "一方、米国の仲介者はロシアとウクライナの協議を何度か設け、直近は先月アブダビで開かれた。いずれも具体的な合意には至っていない。会議の合間に行われる交渉も発表されておらず、戦争をめぐる動きがないまま終わる可能性がある。"}], "vocab": [{"w": "make no secret of", "m": "隠さない"}, {"w": "showcase", "m": "披露する"}, {"w": "stage-managed", "m": "演出された"}, {"w": "truce", "m": "休戦"}, {"w": "expire", "m": "期限が切れる"}, {"w": "substance", "m": "中身、実質"}, {"w": "mediator", "m": "仲介者"}, {"w": "on the sidelines", "m": "会議の合間に"}]}, {"heading_en": "Questions About the Invitation", "heading_ja": "招待をめぐる疑問", "paragraphs": [{"en": "Critics at home have been sharp. Some members of Congress from both parties urged the president to withdraw the invitation to Putin, pointing to reports that Russia has helped Iran during the American confrontation with Tehran. The administration has not changed course, and officials say they hope Putin will accept.", "ja": "国内の批判は厳しい。超党派の議員の一部は、米国とイランの対立の中でロシアがイランを支援したとの報道を挙げ、プーチン氏への招待を取り下げるよう大統領に求めた。政権は方針を変えず、当局者はプーチン氏が受け入れることを望むとしている。"}, {"en": "Supporters argue that talking to adversaries is the essence of diplomacy, and there is truth in that. Peace is rarely made between friends. But dialogue and reward are different things. A seat at a prestigious summit is a reward, and it should not be handed out before Moscow changes its behavior.", "ja": "支持者は、敵対する相手と話すことこそ外交の本質だと主張する。それには一理ある。和平が友人同士で結ばれることはまれだからだ。しかし、対話と見返りは別物である。権威ある会議の席は見返りであり、モスクワが行動を改める前に与えるべきではない。"}, {"en": "The exclusion of Ukraine also sends a message to smaller countries everywhere. If the size of a country's army and economy decides who may speak, then the principle that borders cannot be changed by force becomes a slogan rather than a rule.", "ja": "ウクライナの排除は、世界各地の小国にも一つの信号を送る。軍と経済の規模で発言できる者が決まるなら、力による国境変更は許されないという原則は、規範ではなく標語になる。"}, {"en": "Europe faces a difficult choice. Its leaders can attend and push their case in the corridors, or they can stay away to protest. Absence offers no influence at all. Coordinating a clear message before they arrive would give them far more weight.", "ja": "欧州は難しい選択を迫られる。首脳は出席して廊下で主張を訴えるか、抗議のため欠席するかである。欠席すれば影響力はまったくない。到着前に明確な共通のメッセージをまとめておけば、はるかに重みが増すだろう。"}], "vocab": [{"w": "withdraw an invitation", "m": "招待を取り下げる"}, {"w": "bipartisan", "m": "超党派の"}, {"w": "change course", "m": "方針を変える"}, {"w": "adversary", "m": "敵対者"}, {"w": "reward", "m": "見返り、報いる"}, {"w": "precedent", "m": "先例"}, {"w": "draw a conclusion", "m": "結論を引き出す"}, {"w": "in the corridors", "m": "廊下で、水面下で"}]}, {"heading_en": "What Japan Should Do", "heading_ja": "日本がなすべきこと", "paragraphs": [{"en": "For Japan, the stakes are high. As a close ally of Washington and a neighbor of both China and Russia, Tokyo has a direct interest in how this summit unfolds. Prime Minister Sanae Takaichi should use her time with the American president to press for a coherent approach.", "ja": "日本にとって、賭け金は大きい。米国の緊密な同盟国であり、中国とロシア双方の隣国でもある日本は、この会議の行方に直接の利害を持つ。高市早苗首相は、米大統領との時間を使い、一貫した対応を求めるべきである。"}, {"en": "Japan should say plainly that any deal over Ukraine sets a precedent for Asia. A settlement that rewards aggression in Europe would be read in Beijing as a green light. Tokyo has stood with Kyiv through sanctions and aid, and that record gives its voice real credibility in the room.", "ja": "日本は、ウクライナをめぐる取引はアジアの先例になると明確に述べるべきだ。欧州で侵略に報いる解決が行われれば、北京はそれを青信号と受け取るだろう。日本は制裁と支援を通じてキーウとともに立ってきた。その実績が、会議の場での発言に確かな信頼性を与える。"}, {"en": "Japan should also work with Europe, South Korea and Australia to keep the focus on rules rather than personalities. A united voice from middle powers cannot stop a summit from becoming a spectacle, but it can make the cost of ignoring principles visible to everyone watching.", "ja": "日本はまた、欧州、韓国、豪州と連携し、人物ではなく規則に焦点を保つべきである。中堅国の結束した声は、会議が見世物になるのを止められないが、原則を無視する代償を、見ているすべての人に可視化できる。"}], "vocab": [{"w": "stakes", "m": "賭けられるもの"}, {"w": "press for", "m": "強く求める"}, {"w": "coherent", "m": "一貫した"}, {"w": "green light", "m": "ゴーサイン"}, {"w": "aggression", "m": "侵略"}, {"w": "have every right to", "m": "〜する十分な資格がある"}, {"w": "middle power", "m": "中堅国"}, {"w": "spectacle", "m": "見世物"}]}], "timings": [[0.0, 17.66], [18.66, 35.32], [36.32, 51.63], [52.63, 70.99], [71.99, 88.05], [89.05, 106.16], [107.16, 124.92], [125.92, 143.63], [144.63, 162.08], [163.08, 180.29], [181.29, 195.64], [196.64, 211.64], [212.64, 230.45], [231.45, 247.5], [248.5, 264.51]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
