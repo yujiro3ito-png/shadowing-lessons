@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "series_en": "Economy & Business 5",
+  "series_ja": "経済・ビジネス 5",
+  "track": "31",
+  "title_en": "America's jobs vanish just before the Fed meets, and one bad month should warn, not panic",
+  "subtitle_en": "A surprise loss of jobs and a shrinking workforce test the Fed's plan to raise rates, and Japan will feel the result through trade and the yen",
+  "title_ja": "米雇用は利上げ直前に減少に転じた。1か月の悪い数字は警告であって、慌てる理由ではない",
+  "subtitle_ja": "予想外の雇用減と労働力の縮小は、FRBの利上げ計画を試す。その結果は貿易と円相場を通じて日本にも及ぶ",
+  "source_en": "Original text based on reports from Reuters, AP, Yahoo Finance and ABC News, Dec. 2026",
+  "date_ja": "2026年12月8日作成",
+  "start_page": 14,
+  "voice": "Samantha",
+  "rate": 145,
+  "pause_sec": 1.0,
+  "engine": "openai",
+  "openai_voice": "cedar"
+ },
+ "sections": [
+  {
+   "heading_en": "",
+   "heading_ja": "",
+   "paragraphs": [
+    {
+     "en": "American employers cut jobs last month, and almost no one saw it coming. The Labor Department reported on Friday that the economy lost six thousand positions in November, while forecasters had expected a gain of about ninety thousand. It is the kind of surprise that makes markets stop and think.",
+     "ja": "米国の雇用者は先月、職を減らした。それを予想した者はほとんどいなかった。労働省は金曜日、11月に6000人分の雇用が失われたと発表した。専門家の予想は約9万人の増加だった。市場が立ち止まって考えるほどの意外な結果である。"
+    },
+    {
+     "en": "The picture looks worse once earlier months are included. Revisions removed seventy-eight thousand jobs from the totals for September and October combined. A story of slow but steady growth has become a story of hiring that is fading, and the data now point in a direction that few had planned for.",
+     "ja": "過去の月を含めると、状況はさらに悪く見える。9月と10月の数字は合わせて7万8000人分、下方修正された。緩やかだが着実な成長という筋書きは、採用が弱まっているという筋書きに変わった。データは、ほとんどの人が想定していなかった方向を指し始めている。"
+    },
+    {
+     "en": "Yet the unemployment rate fell to 4.0 percent from 4.1 percent. That seems to contradict the weak hiring, but the explanation is uncomfortable. Analysts say the labor force shrank even faster than jobs did, partly because immigration has dropped. A lower jobless rate, in this case, is not a sign of strength.",
+     "ja": "それでも失業率は4.1%から4.0%に下がった。弱い採用と矛盾するようだが、理由は心地よいものではない。労働力人口が雇用以上の速さで縮んだとアナリストは指摘する。移民の減少が一因である。この場合、失業率の低下は力強さの証ではない。"
+    },
+    {
+     "en": "The timing could hardly be more awkward. The Federal Reserve meets on December 9, and traders had already bet heavily on another quarter-point rate increase. Before the report, the odds of a hike stood above ninety percent. Officials must now decide whether one bad month changes the case for tightening.",
+     "ja": "時期はこれ以上ないほど悪い。米連邦準備制度理事会は12月9日に会合を開く。投資家はすでに、0.25ポイントの追加利上げに大きく賭けていた。報告の前、利上げの確率は90%を超えていた。当局者は、1か月の悪い数字が引き締めの根拠を変えるのかどうかを判断せねばならない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "catch off guard",
+     "m": "不意を突く"
+    },
+    {
+     "w": "forecaster",
+     "m": "予想する人、専門家"
+    },
+    {
+     "w": "revision",
+     "m": "改定、修正"
+    },
+    {
+     "w": "downward",
+     "m": "下方への"
+    },
+    {
+     "w": "fade",
+     "m": "衰える、弱まる"
+    },
+    {
+     "w": "labor force",
+     "m": "労働力人口"
+    },
+    {
+     "w": "contradict",
+     "m": "矛盾する"
+    },
+    {
+     "w": "tightening",
+     "m": "金融引き締め"
+    }
+   ]
+  },
+  {
+   "heading_en": "Why the Fed Should Not Panic",
+   "heading_ja": "なぜFRBは慌ててはならないか",
+   "paragraphs": [
+    {
+     "en": "The Fed has good reasons to stay calm. Central bankers are taught to follow trends, not single data points, and monthly employment figures are often revised later. A strike, bad weather or a government quirk can distort one report. Reacting sharply to a single number is a classic policy mistake.",
+     "ja": "FRBには冷静でいるべき理由がある。中央銀行家は、単独の数字ではなく傾向を追うよう教えられている。月次の雇用統計は後から修正されることも多い。ストライキや悪天候、政府側の事情が1回の報告をゆがめることもある。1つの数字に過剰に反応するのは、典型的な政策の誤りである。"
+    },
+    {
+     "en": "Inflation also remains a concern. Prices have stayed stubbornly above the central bank's target, and tariffs keep pushing the cost of imported goods higher. If the Fed paused simply because of one weak report, it could allow price pressures to settle in. That would be far harder to reverse later.",
+     "ja": "物価も依然として懸案である。物価は中央銀行の目標をなかなか下回らず、関税が輸入品のコストを押し上げ続けている。1回の弱い報告だけで利上げを止めれば、物価上昇圧力が定着しかねない。そうなれば、後で元に戻すのははるかに難しくなる。"
+    },
+    {
+     "en": "Still, the Fed cannot ignore the warning. A shrinking workforce and falling payrolls suggest that the economy is losing momentum beneath the surface. Rate increases work with a delay, so a hike approved today will be felt next year, exactly when growth may be weakest. Caution, not certainty, should guide the decision.",
+     "ja": "それでもFRBは、この警告を無視できない。縮む労働力と減る雇用は、経済が水面下で勢いを失いつつあることを示唆する。利上げは遅れて効果が出る。今日決める利上げの影響は来年に現れ、成長が最も弱い時期と重なるかもしれない。判断の指針は確信ではなく慎重さであるべきだ。"
+    },
+    {
+     "en": "The wise path is to be honest about uncertainty. Officials can raise rates if they must, but they should say clearly that future moves depend on incoming data. Markets punish surprises, yet they forgive a central bank that explains its reasoning. Clear guidance is itself a policy tool.",
+     "ja": "賢明な道は、不確実性について正直であることだ。当局者は、必要なら利上げしてよいが、今後の動きは入ってくるデータ次第だとはっきり伝えるべきである。市場は不意打ちを罰するが、根拠を説明する中央銀行には寛容だ。明確な指針はそれ自体が政策手段である。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "stubbornly",
+     "m": "頑固に、なかなか"
+    },
+    {
+     "w": "settle in",
+     "m": "定着する"
+    },
+    {
+     "w": "distort",
+     "m": "ゆがめる"
+    },
+    {
+     "w": "quirk",
+     "m": "奇妙な事情"
+    },
+    {
+     "w": "lose momentum",
+     "m": "勢いを失う"
+    },
+    {
+     "w": "beneath the surface",
+     "m": "水面下で"
+    },
+    {
+     "w": "with a delay",
+     "m": "遅れて"
+    },
+    {
+     "w": "incoming data",
+     "m": "新たに出る指標"
+    }
+   ]
+  },
+  {
+   "heading_en": "What It Means for Japan",
+   "heading_ja": "日本にとっての意味",
+   "paragraphs": [
+    {
+     "en": "Japan has every reason to watch closely. A weaker American economy would reduce demand for Japanese cars, machinery and parts. Exporters already struggle with tariffs, and a slowdown in their largest foreign market would squeeze profits further. Wage gains promised for next spring could then look less secure.",
+     "ja": "日本には注視すべき十分な理由がある。米国経済が弱まれば、日本車や機械、部品への需要が減る。輸出企業はすでに関税に苦しんでおり、最大の海外市場が減速すれば利益はさらに圧迫される。来春に期待される賃上げも、確実とは言えなくなる。"
+    },
+    {
+     "en": "The yen is the other channel. If American rates stop rising sooner than expected, the dollar could soften, and the yen could strengthen. A stronger yen eases the cost of imported energy and food for households. For exporters, however, it shrinks the value of overseas earnings once they are converted back.",
+     "ja": "もう一つの経路は円相場である。米国の利上げが想定より早く止まれば、ドルは軟化し、円は強含む可能性がある。円高は家計にとって輸入エネルギーや食料の負担を和らげる。一方で輸出企業にとっては、海外での収益を円に戻した際の価値を目減りさせる。"
+    },
+    {
+     "en": "The Bank of Japan faces its own dilemma. Governor Ueda has signaled that he is ready to raise rates this month. A sudden global slowdown would complicate that plan. Yet delaying could let a weak yen keep pushing up living costs, so the bank cannot simply wait for Washington to settle its course.",
+     "ja": "日本銀行も独自の難題を抱える。植田総裁は、今月の利上げに備えていることを示唆してきた。世界経済が急に減速すれば、その計画は複雑になる。だが先送りすれば、円安が生活費を押し上げ続けかねず、日銀は米国の針路が定まるのを待つだけというわけにはいかない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "squeeze",
+     "m": "圧迫する"
+    },
+    {
+     "w": "channel",
+     "m": "経路"
+    },
+    {
+     "w": "soften",
+     "m": "軟化する"
+    },
+    {
+     "w": "ease",
+     "m": "和らげる"
+    },
+    {
+     "w": "convert back",
+     "m": "換算し直す"
+    },
+    {
+     "w": "dilemma",
+     "m": "板挟み、難題"
+    },
+    {
+     "w": "signal",
+     "m": "示唆する"
+    },
+    {
+     "w": "living costs",
+     "m": "生活費"
+    }
+   ]
+  },
+  {
+   "heading_en": "Lessons from a Single Number",
+   "heading_ja": "1つの数字が教えること",
+   "paragraphs": [
+    {
+     "en": "The larger lesson is about humility. Economic data are noisy, and a single month rarely tells the whole story. Forecasters missed this one by nearly a hundred thousand jobs. Policymakers who claim perfect foresight deserve skepticism, whether they sit in Washington, Tokyo or anywhere else.",
+     "ja": "より大きな教訓は謙虚さである。経済統計にはノイズが多く、1か月だけで全体像が分かることはまずない。専門家は今回、10万人近くも外した。完全な先見性を誇る政策担当者は、ワシントンにいようと東京にいようと、疑ってかかるべきである。"
+    },
+    {
+     "en": "Japanese companies and households can prepare without panic. Firms should test their budgets against a slower American market and a firmer yen. Households should expect volatility in prices and borrowing costs. Sound planning means assuming that conditions can turn quickly, then building enough room to absorb the shock.",
+     "ja": "日本の企業と家計は、慌てずに備えることができる。企業は、米国市場の減速と円高を想定して予算を点検すべきだ。家計は、物価と借入コストの変動を覚悟したい。堅実な計画とは、状況が急変しうると想定し、衝撃を吸収できる余裕を築くことである。"
+    },
+    {
+     "en": "Next week will bring the Fed decision, and many more reports will follow. None of them will settle the debate alone. What matters is whether leaders respond to evidence with patience and clarity. A surprise on Friday is only a warning, and a warning is useful only to those who listen.",
+     "ja": "来週にはFRBの決定があり、さらに多くの統計が続く。そのどれも、単独では議論に決着をつけない。重要なのは、指導者が証拠に忍耐と明確さで応えるかどうかだ。金曜日の意外な結果は警告にすぎず、警告は耳を傾ける者にだけ役に立つ。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "humility",
+     "m": "謙虚さ"
+    },
+    {
+     "w": "noisy",
+     "m": "変動やノイズの多い"
+    },
+    {
+     "w": "foresight",
+     "m": "先見性"
+    },
+    {
+     "w": "skepticism",
+     "m": "懐疑"
+    },
+    {
+     "w": "volatility",
+     "m": "変動の激しさ"
+    },
+    {
+     "w": "absorb the shock",
+     "m": "衝撃を吸収する"
+    },
+    {
+     "w": "settle the debate",
+     "m": "議論に決着をつける"
+    },
+    {
+     "w": "warning",
+     "m": "警告"
+    }
+   ]
+  }
+ ]
+}

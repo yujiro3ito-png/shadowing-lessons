@@ -1,0 +1,6 @@
+- https://finance.yahoo.com/economy/policy/articles/us-unexpectedly-lost-jobs-november-122552935.html
+- https://finance.yahoo.com/economy/policy/articles/soft-november-jobs-report-complicates-141350372.html
+- https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510
+- https://finance.yahoo.com/economy/policy/articles/us-unexpectedly-sheds-6-000-123005168.html
+- https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075
+- https://english.aawsat.com/node/5349056
