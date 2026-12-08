@@ -1,0 +1,4 @@
+- https://aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china
+- https://www.techtimes.com/articles/332349/20261208/chip-export-controls-vance-urges-congress-act-bill-renting-nvidia-chips-abroad-not-cleared.htm
+- https://www.cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html
+- https://www.ajupress.com/view/20261204144070707

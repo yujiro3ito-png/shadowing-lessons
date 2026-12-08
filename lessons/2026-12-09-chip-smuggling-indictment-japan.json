@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "series_en": "Technology & AI 5",
+    "series_ja": "テクノロジー・AI 5",
+    "track": "32",
+    "title_en": "A chip-smuggling indictment lands as Congress weighs new curbs, and Japan cannot stay on the sidelines",
+    "subtitle_en": "Charges over Nvidia chips sent to China show that export rules without enforcement invite evasion, and a new bill would press Japan to act",
+    "title_ja": "半導体の不正輸出で起訴、議会は新規制を検討。日本は傍観できない",
+    "subtitle_ja": "エヌビディア製半導体の中国向け不正転用事件は、執行を欠く輸出規制が抜け道を招くことを示す。新法案は日本にも対応を迫る",
+    "source_en": "Original text based on reports from Al Jazeera, Reuters, Tech Times and Bloomberg Tax, Dec. 2026",
+    "date_ja": "2026年12月9日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Washington has long said that the most advanced artificial intelligence chips are too valuable to hand to a rival. This week, prosecutors gave that argument a face. The Justice Department unsealed an indictment accusing a Chinese electronics executive and two others of running a scheme to ship Nvidia chips to China.",
+          "ja": "ワシントンは、最先端の人工知能向け半導体はライバルに渡すには価値が高すぎると言い続けてきた。今週、検察がその主張に具体的な顔を与えた。司法省は、中国の電子機器会社の幹部ら3人が、エヌビディアの半導体を中国へ送る計画を主導したとして起訴状を公開した。"
+        },
+        {
+          "en": "According to the charges, the executive, Shuwei Shao, used companies as a front so that server orders appeared to come from ordinary buyers. In truth, prosecutors say, the machines were meant for a firm called Megaspeed and for Chinese customers. Two other men were first charged in New York in March, and two defendants remain at large.",
+          "ja": "起訴内容によると、幹部のシュウェイ・シャオ被告は、複数の会社を隠れみのにして、サーバーの注文が普通の買い手からのものに見えるよう装った。検察によれば、実際の届け先はメガスピードという企業と中国の顧客だった。ほかの2人は3月にニューヨークで最初に起訴されており、被告のうち2人は逃走中である。"
+        },
+        {
+          "en": "Megaspeed says it follows export rules, and the accusations are not yet proven in court. Yet the case lands at a delicate moment. Nvidia's chief executive, Jensen Huang, resigned last month over questions about the company's China dealings, then returned within two weeks.",
+          "ja": "メガスピードは輸出規制を守っていると主張しており、告発はまだ法廷で立証されていない。だが、この事件は微妙な時期に起きた。エヌビディアのジェンスン・ファン最高経営責任者は、中国との取引をめぐる疑念で先月辞任し、2週間足らずで復帰した。"
+        },
+        {
+          "en": "This editorial argues that the case should be read as a warning about enforcement, not only as a scandal about one company. Rules that exist on paper but cannot be checked in practice invite exactly this kind of evasion. The question for lawmakers is how to make the rules real without wrecking the industry that builds the chips.",
+          "ja": "本社説は、この事件を一企業の不祥事としてだけでなく、規制の実効性への警告として読むべきだと考える。紙の上にしかなく、実際には確認できない規則は、まさにこうした抜け道を招く。議員に問われているのは、半導体を作る産業を壊さずに、規則をいかに実のあるものにするかである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "hand to",
+          "m": "～に渡す"
+        },
+        {
+          "w": "unseal",
+          "m": "（起訴状などを）公開する"
+        },
+        {
+          "w": "indictment",
+          "m": "起訴状"
+        },
+        {
+          "w": "scheme",
+          "m": "計画、たくらみ"
+        },
+        {
+          "w": "front",
+          "m": "隠れみの、表向きの顔"
+        },
+        {
+          "w": "at large",
+          "m": "逃走中で"
+        },
+        {
+          "w": "delicate",
+          "m": "微妙な、繊細な"
+        },
+        {
+          "w": "resign",
+          "m": "辞任する"
+        },
+        {
+          "w": "dealings",
+          "m": "取引、商売上の関係"
+        },
+        {
+          "w": "enforcement",
+          "m": "（法の）執行、取り締まり"
+        },
+        {
+          "w": "evasion",
+          "m": "回避、逃れ"
+        },
+        {
+          "w": "wreck",
+          "m": "台無しにする"
+        }
+      ]
+    },
+    {
+      "heading_en": "Three Bills, One Defense Package",
+      "heading_ja": "3つの法案、1つの防衛法案",
+      "paragraphs": [
+        {
+          "en": "Congress appears ready to act. Reports say three bills limiting chip exports to China have cleared the last internal hurdle and can be attached to the annual defense bill. Lawmakers hope to pass that package this month, though no timetable has been announced, and negotiations over the final text could still change the outcome.",
+          "ja": "議会は動く構えに見える。報道によれば、中国への半導体輸出を制限する3つの法案が内部の最後の関門を通り、毎年の国防権限法案に盛り込める状態になった。議員らは今月中の成立を望むが、日程は示されておらず、最終案をめぐる交渉次第で結果は変わりうる。"
+        },
+        {
+          "en": "The first, the AI Overwatch Act, would give Congress thirty days to block export licenses for advanced chips, although the president could veto such a move. The second, the Chip Security Act, would require location verification for covered chips within one hundred eighty days and oblige exporters to report suspected diversion.",
+          "ja": "1つ目のAI監視法は、先端半導体の輸出許可を議会が30日以内に阻止できるようにするものだが、大統領は拒否権を使える。2つ目の半導体安全保障法は、対象の半導体について180日以内に位置確認を義務づけ、輸出業者に不正転用の疑いを報告させる。"
+        },
+        {
+          "en": "Supporters say verification is the missing piece. Researchers note, however, that tracking by network signal works only when a chip is connected. It cannot find a powered-off machine, and it detects diversion only after the fact. The industry's own trade group has called location mandates potentially unworkable.",
+          "ja": "支持者は、位置確認こそ欠けていた部品だと言う。しかし研究者は、通信信号による追跡は半導体がネットにつながっている間しか働かないと指摘する。電源の切れた機器は探せず、転用も起きた後でしか見つからない。業界団体自身も、位置確認の義務づけは実行不能かもしれないと述べた。"
+        },
+        {
+          "en": "The administration's own record adds to the unease. Congressional figures show that officials approved about eight hundred seventy-nine thousand advanced chips for Chinese firms between last December and this May, out of three point four million requested. Those numbers measure approvals, not smuggling.",
+          "ja": "政権自身の実績も不安を強める。議会の資料では、当局は昨年12月から今年5月までに、中国企業向けの先端半導体約87万9千個を承認した。申請は340万個だった。この数字は密輸ではなく承認を示すものだが、合法的な流れがすでにどれほど大きいかを物語る。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "hurdle",
+          "m": "障害、関門"
+        },
+        {
+          "w": "attach to",
+          "m": "～に付け加える"
+        },
+        {
+          "w": "timetable",
+          "m": "日程、予定表"
+        },
+        {
+          "w": "veto",
+          "m": "拒否権を行使する"
+        },
+        {
+          "w": "covered",
+          "m": "対象となる"
+        },
+        {
+          "w": "oblige",
+          "m": "義務づける"
+        },
+        {
+          "w": "diversion",
+          "m": "転用、流用"
+        },
+        {
+          "w": "the missing piece",
+          "m": "欠けている部品、最後の一片"
+        },
+        {
+          "w": "after the fact",
+          "m": "事後に"
+        },
+        {
+          "w": "trade group",
+          "m": "業界団体"
+        },
+        {
+          "w": "mandate",
+          "m": "義務づけ、命令"
+        },
+        {
+          "w": "unease",
+          "m": "不安、落ち着かなさ"
+        }
+      ]
+    },
+    {
+      "heading_en": "Why Japan Is Part of This Story",
+      "heading_ja": "日本も当事者である理由",
+      "paragraphs": [
+        {
+          "en": "Japan is not a bystander. The third bill, the MATCH Act, would give allies, mainly the Netherlands and Japan, one hundred fifty days to match American controls on chipmaking tools. If they refuse, Washington could threaten to apply its own rules to foreign made products.",
+          "ja": "日本は傍観者ではない。3つ目のマッチ法案は、主にオランダと日本などの同盟国に、半導体製造装置に関する米国の規制へ150日以内に足並みをそろえるよう求める。拒めば、米国が外国製品に自国の規則を適用すると脅す可能性がある。"
+        },
+        {
+          "en": "Japanese toolmakers sell equipment to factories around the world, and China has been a large customer. Tighter limits would cost them revenue, and the government would have to decide how closely to follow Washington. Yet Japan also relies on the American security umbrella.",
+          "ja": "日本の装置メーカーは世界の工場に機器を売っており、中国は大口の顧客だった。規制が厳しくなれば収益が減り、政府はどこまで米国に歩調を合わせるか決めなければならない。だが日本は米国の安全保障の傘にも頼っている。"
+        },
+        {
+          "en": "Our view is that Japan should not wait to be told. It should review its own export licensing, strengthen its inspection staff, and share information about suspicious buyers with partners. Acting early would let Tokyo shape the rules instead of merely absorbing them.",
+          "ja": "我々の考えでは、日本は言われるのを待つべきではない。自国の輸出許可制度を見直し、検査の人員を強化し、不審な買い手の情報を同盟国と共有すべきである。早く動けば、東京は規則を形づくる側に立てる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "bystander",
+          "m": "傍観者"
+        },
+        {
+          "w": "match",
+          "m": "（水準などに）合わせる"
+        },
+        {
+          "w": "chipmaking tool",
+          "m": "半導体製造装置"
+        },
+        {
+          "w": "revenue",
+          "m": "収益、売上"
+        },
+        {
+          "w": "licensing",
+          "m": "許可制度、ライセンス付与"
+        },
+        {
+          "w": "security umbrella",
+          "m": "安全保障の傘"
+        },
+        {
+          "w": "shape",
+          "m": "形づくる"
+        },
+        {
+          "w": "absorb",
+          "m": "受け入れる、吸収する"
+        }
+      ]
+    },
+    {
+      "heading_en": "Rules That Can Be Enforced",
+      "heading_ja": "実行できる規則を",
+      "paragraphs": [
+        {
+          "en": "There is also a political lesson. The Huang episode showed how quickly a powerful company can mobilize support at the highest levels. Vice President Vance said this week that Huang is not under investigation, and he urged Congress to get very serious about export controls. Words are welcome, but laws must follow.",
+          "ja": "政治面の教訓もある。ファン氏をめぐる騒動は、力のある企業が最高レベルでいかに素早く支持を動員できるかを示した。バンス副大統領は今週、ファン氏は捜査対象ではないと述べ、議会に輸出管理を本気で強めるよう促した。言葉は歓迎するが、法律が伴わなければならない。"
+        },
+        {
+          "en": "Congress should therefore resist the temptation to trade strong language for weak text. Hearings are planned in the coming days. Those meetings are a chance to ask what the government can verify, what it cannot, and what it needs to do the job.",
+          "ja": "したがって議会は、強い言葉と引き換えに弱い条文で済ませる誘惑に抵抗すべきだ。数日中に公聴会が予定されている。これらは、政府が何を確認でき、何ができず、任務を果たすのに何が必要かを問う機会である。"
+        },
+        {
+          "en": "National security and a healthy technology industry need not be enemies. Clear rules, honest limits and steady enforcement can protect both. The indictment shows what happens when controls are only a promise. The coming defense bill will show whether Washington, and its allies including Japan, are ready to turn promise into practice.",
+          "ja": "国家安全保障と健全な技術産業は、敵同士である必要はない。明確な規則、率直な限界の認識、粘り強い執行があれば、両方を守れる。今回の起訴は、規制が約束だけにとどまるとどうなるかを示している。今後の防衛法案は、ワシントンと日本を含む同盟国が約束を実行に移す用意があるかを示すだろう。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "mobilize",
+          "m": "動員する"
+        },
+        {
+          "w": "episode",
+          "m": "出来事、一件"
+        },
+        {
+          "w": "resist the temptation",
+          "m": "誘惑に抵抗する"
+        },
+        {
+          "w": "trade A for B",
+          "m": "AをBと引き換えにする"
+        },
+        {
+          "w": "text",
+          "m": "条文、本文"
+        },
+        {
+          "w": "verify",
+          "m": "確認する、検証する"
+        },
+        {
+          "w": "steady",
+          "m": "着実な、粘り強い"
+        },
+        {
+          "w": "turn A into B",
+          "m": "AをBに変える"
+        }
+      ]
+    }
+  ]
+}
