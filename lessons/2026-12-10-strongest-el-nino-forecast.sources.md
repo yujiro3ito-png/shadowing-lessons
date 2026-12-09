@@ -1,0 +1,3 @@
+- https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027 (WMO update, 3 Dec 2026)
+- https://www.ctvnews.ca/climate-and-environment/article/el-nino-hits-strongest-intensity-since-1949-japan-weather-agency/ (AFP, 9 Oct 2026)
+- https://www.scimex.org/newsfeed/hot-el-nino-conditions-set-to-stick-around-until-at-least-march

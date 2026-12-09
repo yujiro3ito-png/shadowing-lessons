@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "series_en": "Science & Environment 4",
+    "series_ja": "科学・環境 4",
+    "track": "33",
+    "title_en": "The strongest El Niño on record is here, and the forecast is a gift that Japan must not waste",
+    "subtitle_en": "Near certain warnings give governments months to act, and early preparation costs far less than late rescue",
+    "title_ja": "観測史上最強のエルニーニョ。正確な予報という贈り物を日本は無駄にできない",
+    "subtitle_ja": "ほぼ確実な警告は各国政府に数か月の猶予を与える。早めの備えは、遅れた救援よりはるかに安い",
+    "source_en": "Original text based on reports from the World Meteorological Organization and AFP, Dec. 2026",
+    "date_ja": "2026年12月10日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "The Pacific Ocean is running a fever, and the world is about to feel it. On December 3, the World Meteorological Organization said the current El Niño is the strongest since modern records began in 1950. It also expects the event to last until at least March next year, which is longer than many planners had assumed.",
+          "ja": "太平洋が熱を出している。世界はまもなくその影響を感じることになる。世界気象機関は12月3日、現在のエルニーニョ現象が1950年に近代的な観測が始まって以来で最も強いと発表した。さらに、現象は少なくとも来年3月まで続くと見込んでおり、多くの計画担当者の想定より長い。"
+        },
+        {
+          "en": "The numbers are striking. Forecasters expect sea surface temperatures in the central and eastern equatorial Pacific to average a record three point six degrees Celsius above normal between December and February. Japan's weather agency had already reported in the autumn that the monitoring area had broken a mark set in 1997.",
+          "ja": "数字は際立っている。予報機関は、赤道太平洋の中部から東部の海面水温が、12月から2月にかけて平年を平均で3.6度上回り、過去最高になると予測している。日本の気象庁も秋の時点で、監視海域の水温が1997年に記録された水準を超えたと報告していた。"
+        },
+        {
+          "en": "Just as important is the confidence behind the forecast. The organization says it has, for the first time, issued a near certain outlook for an El Niño. Seasonal models agree closely that the event will peak around December and January. That agreement gives governments something rare in climate policy: advance warning that is hard to dismiss.",
+          "ja": "予測の確度の高さも同様に重要である。同機関は、エルニーニョについて初めてほぼ確実という見通しを出した。季節予報モデルは、現象が12月から1月ごろにピークを迎えるという点でよく一致している。これは気候政策では珍しい、無視しにくい事前警告を各国政府に与えている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "run a fever",
+          "m": "熱がある（比喩的に異常な高温状態）"
+        },
+        {
+          "w": "modern records",
+          "m": "近代的な観測記録"
+        },
+        {
+          "w": "equatorial",
+          "m": "赤道の"
+        },
+        {
+          "w": "sea surface temperature",
+          "m": "海面水温"
+        },
+        {
+          "w": "monitoring area",
+          "m": "監視海域"
+        },
+        {
+          "w": "break a mark",
+          "m": "記録を破る"
+        },
+        {
+          "w": "outlook",
+          "m": "見通し、予測"
+        },
+        {
+          "w": "seasonal model",
+          "m": "季節予報モデル"
+        },
+        {
+          "w": "peak",
+          "m": "ピークを迎える"
+        },
+        {
+          "w": "advance warning",
+          "m": "事前警告"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Planet Under Pressure",
+      "heading_ja": "圧力下にある地球",
+      "paragraphs": [
+        {
+          "en": "The damage is already visible. Floods in some regions and droughts in others are hurting farms, roads and supply chains. Several national and local governments have declared states of emergency. The organization says losses so far have reached hundreds of millions of dollars, and it warns that the bill will grow as the event runs on.",
+          "ja": "被害はすでに目に見える形で出ている。洪水に見舞われる地域もあれば、干ばつに苦しむ地域もあり、農地、道路、サプライチェーンが打撃を受けている。複数の国や地方政府が非常事態を宣言した。同機関によれば、これまでの損失は数億ドルに達しており、現象が続くにつれて被害額は膨らむと警告している。"
+        },
+        {
+          "en": "The secretary general of the United Nations went further, calling the event a planetary pressure cooker. The phrase is blunt, but it captures a real worry. El Niño does not create climate change, yet it stacks a natural surge of heat on top of a warming trend that human activity has already pushed high.",
+          "ja": "国連事務総長はさらに踏み込み、この現象を地球規模の圧力鍋と表現した。言葉は率直だが、現実の懸念をよく捉えている。エルニーニョが気候変動を生み出すわけではない。しかし、人間活動がすでに押し上げた温暖化の傾向の上に、自然の熱の急増が重なるのである。"
+        },
+        {
+          "en": "That is why scientists expect this year to rank among the hottest ever recorded, and why next year could be hotter still. Marine life is also at risk, since warm water drives fish away and bleaches coral.",
+          "ja": "そのため科学者は、今年が観測史上最も暑い年の一つになると見ており、来年はさらに暑くなる可能性もある。暖かい海水は魚を遠ざけ、サンゴを白化させるため、海洋生物にも危険が及ぶ。安定した海に頼る"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "states of emergency",
+          "m": "非常事態宣言"
+        },
+        {
+          "w": "supply chain",
+          "m": "サプライチェーン、供給網"
+        },
+        {
+          "w": "run on",
+          "m": "続く、長引く"
+        },
+        {
+          "w": "pressure cooker",
+          "m": "圧力鍋（逃げ場のない高圧状態）"
+        },
+        {
+          "w": "blunt",
+          "m": "率直な、歯に衣着せぬ"
+        },
+        {
+          "w": "stack on top of",
+          "m": "～の上に重なる"
+        },
+        {
+          "w": "warming trend",
+          "m": "温暖化の傾向"
+        },
+        {
+          "w": "bleach",
+          "m": "白化させる"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Japan Should Do",
+      "heading_ja": "日本は何をすべきか",
+      "paragraphs": [
+        {
+          "en": "For Japan, the lesson begins with humility. Past El Niño winters have often brought milder weather to much of the country, but such patterns are tendencies, not promises. A warm winter can still produce sudden snow, and a wet spring can follow. Public messages should avoid false comfort.",
+          "ja": "日本にとっての教訓は、謙虚さから始まる。過去のエルニーニョの冬は国内の多くの地域に比較的穏やかな天候をもたらしてきたが、そうしたパターンは傾向であって約束ではない。暖冬でも突然の雪は降りうるし、その後に雨の多い春が来ることもある。政府の発信は、誤った安心感を与えてはならない。"
+        },
+        {
+          "en": "The agriculture ministry should therefore review stockpiles and import contracts now, not after prices jump. Local governments should check that drainage systems, hospitals and heat shelters can cope with extremes. Utilities need plans for unusual swings in demand.",
+          "ja": "したがって農林水産省は、価格が跳ね上がってからではなく今のうちに、備蓄と輸入契約を見直すべきである。自治体は、排水設備、病院、暑さをしのぐ避難場所が極端な気象に耐えられるかを点検する必要がある。電力会社も、需要の異例の変動に備えた計画が要る。"
+        },
+        {
+          "en": "Japan can also lend its expertise abroad. Its forecasters, ocean researchers and disaster agencies are respected across Asia. Sharing data and training with Southeast Asian neighbors, who often suffer drought and fires during El Niño, would strengthen regional resilience and bring goodwill that no single speech can buy.",
+          "ja": "日本は専門知識を海外に提供することもできる。日本の予報官、海洋研究者、防災機関はアジア全域で高く評価されている。エルニーニョの際に干ばつや森林火災に苦しむことの多い東南アジアの隣国とデータや訓練を共有すれば、地域の強靱性が高まり、どんな演説でも得られない好意が生まれるだろう。"
+        },
+        {
+          "en": "There is a financial side as well. Insurers and banks should test how their portfolios would hold up under crop failures and flood claims. Small businesses, especially farms and fishing firms, will need quick access to credit when disaster strikes. Waiting for the damage to arrive before arranging help would be a costly mistake.",
+          "ja": "金融面の課題もある。保険会社や銀行は、不作や洪水による保険金請求が重なった場合に、自らの資産がどこまで耐えられるかを検証すべきだ。特に農家や漁業者などの中小事業者には、災害時に素早く融資を受けられる仕組みが必要である。被害が出てから支援を整えるのでは、高い代償を払うことになる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "humility",
+          "m": "謙虚さ"
+        },
+        {
+          "w": "tendency",
+          "m": "傾向"
+        },
+        {
+          "w": "false comfort",
+          "m": "誤った安心感"
+        },
+        {
+          "w": "stockpile",
+          "m": "備蓄"
+        },
+        {
+          "w": "drainage",
+          "m": "排水"
+        },
+        {
+          "w": "cope with",
+          "m": "～に対処する"
+        },
+        {
+          "w": "swing",
+          "m": "変動"
+        },
+        {
+          "w": "resilience",
+          "m": "強靱性、回復力"
+        },
+        {
+          "w": "goodwill",
+          "m": "好意、善意"
+        },
+        {
+          "w": "portfolio",
+          "m": "保有資産の構成"
+        },
+        {
+          "w": "hold up",
+          "m": "持ちこたえる"
+        },
+        {
+          "w": "credit",
+          "m": "融資"
+        }
+      ]
+    },
+    {
+      "heading_en": "Forecasts Are Only the Beginning",
+      "heading_ja": "予報は始まりにすぎない",
+      "paragraphs": [
+        {
+          "en": "The good news is that the science worked. Accurate forecasts gave humanitarian agencies months to move food, water and cash before the worst weather arrived. The organization urges governments to write El Niño into next year's plans and budgets. That advice is sensible, and it should not be treated as optional.",
+          "ja": "朗報は、科学が機能したことだ。正確な予報のおかげで、人道支援機関は最悪の天候が来る前に、食料、水、資金を動かす数か月の余裕を得た。同機関は各国政府に、来年の計画と予算にエルニーニョを織り込むよう促している。この助言は理にかなっており、任意のものと考えてはならない。"
+        },
+        {
+          "en": "The bad news is that warnings are worthless without money to act on them. Poor countries often receive aid only after pictures of suffering reach television screens. Moving funds early costs less and saves more lives. Wealthy nations, Japan among them, should back faster financing for places that cannot afford to wait.",
+          "ja": "悪い知らせは、行動に移す資金がなければ警告は無価値だということだ。貧しい国は、苦しみの映像がテレビに映ってからようやく支援を受けることが多い。資金を早く動かせば、費用は少なく、救える命は多い。日本を含む豊かな国々は、待つ余裕のない地域への迅速な資金供与を支えるべきである。"
+        },
+        {
+          "en": "Finally, we should resist the temptation to see El Niño as a passing storm. It will fade by spring, but the heat it adds sits on a climate that keeps warming. Cutting emissions remains the only lasting way to keep such shocks within manageable limits.",
+          "ja": "最後に、エルニーニョを一過性の嵐と見なす誘惑には抗わなければならない。現象は春までに弱まるが、それが加える熱は、温暖化が進み続ける気候の上に乗っている。排出削減こそが、こうした衝撃を対処可能な範囲に抑える唯一の持続的な方法である。"
+        },
+        {
+          "en": "The Pacific has given the world a clear warning and plenty of time. Governments, companies and households now have a choice between preparing quietly and paying loudly. Japan, as a trading nation with long experience of disasters, is well placed to prepare early and to help others do the same.",
+          "ja": "太平洋は世界に、明確な警告と十分な時間を与えた。政府も企業も家庭も、静かに備えるか、大きな代償を払うかの選択を迫られている。貿易立国であり災害の長い経験を持つ日本は、早く備え、他国にもそうさせる上で、有利な立場にある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "humanitarian",
+          "m": "人道的な"
+        },
+        {
+          "w": "write into",
+          "m": "～に盛り込む"
+        },
+        {
+          "w": "sensible",
+          "m": "理にかなった"
+        },
+        {
+          "w": "worthless",
+          "m": "無価値な"
+        },
+        {
+          "w": "back",
+          "m": "支持する、後押しする"
+        },
+        {
+          "w": "temptation",
+          "m": "誘惑"
+        },
+        {
+          "w": "resist",
+          "m": "抗う"
+        },
+        {
+          "w": "fade",
+          "m": "弱まる、薄れる"
+        },
+        {
+          "w": "manageable",
+          "m": "対処可能な"
+        },
+        {
+          "w": "well placed",
+          "m": "有利な立場にある"
+        }
+      ]
+    }
+  ]
+}
