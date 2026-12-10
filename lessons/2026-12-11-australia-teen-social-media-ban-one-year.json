@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "series_en": "Society & Culture 4",
+    "series_ja": "社会・文化 4",
+    "track": "34",
+    "title_en": "Australia's teen social media ban turns one, and a law that children can dodge still deserves a fair test",
+    "subtitle_en": "Fewer reports of harm are encouraging, but weak age checks and thin enforcement mean Japan should demand evidence before it copies or rejects the model",
+    "title_ja": "豪の10代SNS禁止は1年。子どもがすり抜けられる法律にも公正な検証が必要だ",
+    "subtitle_ja": "被害報告の減少は心強いが、年齢確認の甘さと取り締まりの弱さが残る。日本は模倣も拒否も、証拠を見極めてからにすべきだ",
+    "source_en": "Original text based on reports from Reuters, ABC News and The Japan Times, Dec. 2026",
+    "date_ja": "2026年12月11日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "One year ago, Australia did something no country had tried. It told children under sixteen that they could no longer hold accounts on the biggest social media platforms. On December 10, the law turned one, and the verdict from the government, the regulator and the children themselves could hardly be more different.",
+          "ja": "1年前、オーストラリアはどの国も試みたことのないことを実行した。16歳未満の子どもが、主要なSNSにアカウントを持つことを禁じたのである。12月10日、この法律は施行から1年を迎えたが、政府、規制当局、そして子どもたち自身の評価はこれ以上ないほど食い違っている。"
+        },
+        {
+          "en": "Prime Minister Anthony Albanese says the policy is working. He points to surveys showing fewer reports of cyberbullying and unwanted sexual messages. Those findings matter, because protecting children was the whole point of the law.",
+          "ja": "アルバニージー首相は、この政策は機能していると述べる。サイバーいじめや望まない性的メッセージの報告が減ったとする調査を根拠にしている。子どもを守ることが法律の目的そのものだからである。"
+        },
+        {
+          "en": "Yet the regulator's own figures tell a more sobering story. The share of children aged ten to fifteen with an account on a restricted platform fell only from 49 percent to 42 percent. Nearly a third said they had an account removed, but many simply found another way back in.",
+          "ja": "しかし、規制当局自身の数字はもっと厳しい現実を示している。規制対象のSNSにアカウントを持つ10歳から15歳の割合は、49パーセントから42パーセントへ下がっただけだった。約3割がアカウントを削除されたと答えたが、多くは別の方法で簡単に戻ってきている。"
+        },
+        {
+          "en": "Some children lied about their age. Others borrowed an older sibling's identity or created fresh accounts after a ban. A growing number now watch videos without logging in at all. Their share rose from 31 percent to 34 percent, which shows that a wall on accounts does not build a wall around the content.",
+          "ja": "年齢を偽った子どももいる。年上のきょうだいの身元を借りたり、削除された後に新しいアカウントを作ったりした子もいる。ログインせずに動画を見る子どもも増えている。その割合は31パーセントから34パーセントに上昇した。アカウントを禁じても、コンテンツそのものの周りに壁ができるわけではないことを示している。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "under sixteen",
+          "m": "16歳未満"
+        },
+        {
+          "w": "restricted platform",
+          "m": "利用制限の対象となるプラットフォーム"
+        },
+        {
+          "w": "verdict",
+          "m": "評価、判断"
+        },
+        {
+          "w": "regulator",
+          "m": "規制当局"
+        },
+        {
+          "w": "cyberbullying",
+          "m": "ネット上のいじめ"
+        },
+        {
+          "w": "unwanted",
+          "m": "望まない"
+        },
+        {
+          "w": "sobering",
+          "m": "身の引き締まるような、厳しい現実を示す"
+        },
+        {
+          "w": "share",
+          "m": "割合"
+        },
+        {
+          "w": "find a way back in",
+          "m": "再び入り込む方法を見つける"
+        },
+        {
+          "w": "sibling",
+          "m": "きょうだい"
+        },
+        {
+          "w": "log in",
+          "m": "ログインする"
+        },
+        {
+          "w": "whole point",
+          "m": "そもそもの目的"
+        }
+      ]
+    },
+    {
+      "heading_en": "Enforcement still has no teeth",
+      "heading_ja": "取り締まりにはまだ実効性がない",
+      "paragraphs": [
+        {
+          "en": "The law places the burden on companies, not on families. Platforms such as Instagram, TikTok, Snapchat and YouTube must take reasonable steps to keep young users out, or face fines of up to 109 million Australian dollars. Children and parents face no penalty at all, which is the right design.",
+          "ja": "この法律は、責任を家庭ではなく企業に負わせている。インスタグラム、ティックトック、スナップチャット、ユーチューブなどは、若い利用者を排除するために合理的な措置を取らなければならず、違反すれば最大1億900万豪ドルの罰金を科される。子どもにも親にも罰則がないのは正しい設計である。"
+        },
+        {
+          "en": "Enforcement, however, has been slow. This week the regulator issued its first penalty, a fine of 364,000 Australian dollars against TikTok. The reason was not that the company let children in, but that it failed to hand over documents the regulator had demanded.",
+          "ja": "だが、取り締まりは遅々として進まなかった。今週、規制当局は初の制裁として、ティックトックに36万4000豪ドルの罰金を科した。理由は、同社が子どもの利用を許したことではなく、当局が求めた書類を提出しなかったことである。"
+        },
+        {
+          "en": "Mr. Albanese called the fine a clear message to the industry and warned that it would not be the last. Investigators are also examining Facebook, Instagram, Snapchat and YouTube. Even so, a fine for missing paperwork is a long way from proof that any company has truly kept children off its services.",
+          "ja": "アルバニージー氏はこの罰金を業界への明確なメッセージだと呼び、これが最後ではないと警告した。当局はフェイスブック、インスタグラム、スナップチャット、ユーチューブも調べている。それでも、書類の不提出に対する罰金は、どこかの企業が本当に子どもを締め出したという証明からは程遠い。"
+        },
+        {
+          "en": "There is a legal cloud as well. The High Court is still weighing two challenges to the law, including one brought by Reddit. If the judges narrow the rules, the government may lose its strongest tool. If they uphold them, the pressure on companies to build serious age checks will only grow.",
+          "ja": "法的な不確実性もある。高等裁判所は、ソーシャルサイトのレディットが起こしたものを含む二つの訴えを、いまも審理している。裁判官が規制の範囲を狭めれば、政府は最も強力な手段を失いかねない。合憲と判断されれば、本格的な年齢確認を整えるよう企業にかかる圧力は強まる一方だろう。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "burden",
+          "m": "負担、責任"
+        },
+        {
+          "w": "reasonable steps",
+          "m": "合理的な措置"
+        },
+        {
+          "w": "fine",
+          "m": "罰金、罰金を科す"
+        },
+        {
+          "w": "up to",
+          "m": "最大で"
+        },
+        {
+          "w": "penalty",
+          "m": "制裁、罰則"
+        },
+        {
+          "w": "hand over",
+          "m": "提出する、引き渡す"
+        },
+        {
+          "w": "modest",
+          "m": "ささやかな、控えめな"
+        },
+        {
+          "w": "investigator",
+          "m": "調査官"
+        },
+        {
+          "w": "paperwork",
+          "m": "書類"
+        },
+        {
+          "w": "a long way from",
+          "m": "～には程遠い"
+        },
+        {
+          "w": "legal challenge",
+          "m": "法的な異議申し立て"
+        },
+        {
+          "w": "weigh",
+          "m": "検討する、熟慮する"
+        },
+        {
+          "w": "uphold",
+          "m": "支持する、合憲と認める"
+        },
+        {
+          "w": "age check",
+          "m": "年齢確認"
+        }
+      ]
+    },
+    {
+      "heading_en": "The world is watching, and Japan is choosing differently",
+      "heading_ja": "世界が注視する中、日本は別の道を選ぶ",
+      "paragraphs": [
+        {
+          "en": "Other governments are paying close attention. Britain has announced that its own restrictions will take effect in May next year, and France, Greece and Denmark have moved in a similar direction. Each wants to know whether Australia has found a model to copy or a warning to heed.",
+          "ja": "ほかの政府も注意深く見守っている。英国は独自の規制を来年5月に始めると発表し、フランス、ギリシャ、デンマークも同様の方向に動いている。どの国も、オーストラリアが見つけたのは手本とすべき型なのか、それとも心すべき警告なのかを知りたがっている。"
+        },
+        {
+          "en": "Japan has taken a different road. On December 7, an expert panel under the Children and Families Agency drew up an outline that stops short of a blanket age limit. Instead, it would require major platforms to verify the ages of their users, rather than relying on what users say about themselves.",
+          "ja": "日本は別の道を選んだ。12月7日、こども家庭庁の有識者会議は、一律の年齢制限には踏み込まない骨子をまとめた。代わりに、主要なプラットフォームに対し、利用者の自己申告に頼るのではなく、年齢を確認することを義務づける方針だ。"
+        },
+        {
+          "en": "The panel's caution is understandable. Many Japanese experts doubt that a ban can be enforced, and they note that social media also helps children learn, find friends and ask for help.",
+          "ja": "会議の慎重な姿勢は理解できる。日本の多くの専門家は、禁止を実行に移せるのかを疑っている。SNSが子どもの学びや友人づくり、助けを求める手段にもなる点も指摘されている。"
+        },
+        {
+          "en": "Still, caution must not become an excuse. Age verification is the weak point of every system, including Australia's. If Japan chooses checks over a ban, those checks must be accurate, protect privacy and carry real penalties for companies that fail. A rule that nobody enforces protects nobody.",
+          "ja": "それでも、慎重さが言い訳になってはならない。年齢確認は、オーストラリアを含むあらゆる制度の弱点である。日本が禁止ではなく確認を選ぶなら、その確認は正確で、プライバシーを守り、違反企業に実質的な罰則を伴わなければならない。誰も執行しない規則は、誰も守らない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "pay close attention",
+          "m": "注意深く見守る"
+        },
+        {
+          "w": "take effect",
+          "m": "施行される、発効する"
+        },
+        {
+          "w": "heed",
+          "m": "心に留める、警告に従う"
+        },
+        {
+          "w": "expert panel",
+          "m": "有識者会議"
+        },
+        {
+          "w": "outline",
+          "m": "骨子、概要"
+        },
+        {
+          "w": "stop short of",
+          "m": "～までは踏み込まない"
+        },
+        {
+          "w": "blanket",
+          "m": "一律の、包括的な"
+        },
+        {
+          "w": "verify",
+          "m": "確認する、検証する"
+        },
+        {
+          "w": "rely on",
+          "m": "～に頼る"
+        },
+        {
+          "w": "understandable",
+          "m": "理解できる"
+        },
+        {
+          "w": "back",
+          "m": "支持する"
+        },
+        {
+          "w": "excuse",
+          "m": "言い訳"
+        },
+        {
+          "w": "privacy",
+          "m": "プライバシー"
+        }
+      ]
+    },
+    {
+      "heading_en": "Measure the right thing",
+      "heading_ja": "測るべきものを間違えない",
+      "paragraphs": [
+        {
+          "en": "The deeper lesson from Australia is about what we measure. Counting deleted accounts makes a policy look busy. The real questions are whether children sleep better, learn better and feel safer, and whether fewer of them are pulled into endless feeds that are designed to be hard to leave.",
+          "ja": "オーストラリアから得られるより深い教訓は、何を測るかである。削除したアカウントの数を数えれば、政策は忙しく見える。本当に問うべきは、子どもたちがよく眠れ、よく学び、安心して過ごせているか、そして離れにくく設計された終わりのない投稿の流れに引き込まれる子が減ったかどうかである。"
+        },
+        {
+          "en": "Albanese himself admits that the law may take a generation to show its full effect. That honesty is welcome. But patience is not a substitute for evidence, and the government should publish clear data on mental health, sleep and school life so that other countries can judge the results fairly.",
+          "ja": "アルバニージー氏自身、この法律の効果が十分に表れるには一世代かかるかもしれないと認めている。その率直さは歓迎できる。だが、忍耐は証拠の代わりにはならない。ほかの国が結果を公平に判断できるよう、政府は精神面の健康、睡眠、学校生活に関する明確なデータを公表すべきである。"
+        },
+        {
+          "en": "Young people also deserve a voice. A ban handed down by adults will fail if teenagers see it only as an obstacle to get around. Schools, parents and platforms need to talk with them about why endless scrolling can harm them, and how to use these tools in ways that serve them.",
+          "ja": "若者にも発言の場が必要である。大人が上から課した禁止は、十代が回避すべき障害としか見なさなければ失敗する。学校、親、そしてプラットフォームは、終わりのないスクロールがなぜ害になりうるのか、こうした道具を自分のためになる形で使うにはどうすればよいのかを、彼らと話し合う必要がある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "deleted",
+          "m": "削除された"
+        },
+        {
+          "w": "feed",
+          "m": "投稿が流れ続けるページ"
+        },
+        {
+          "w": "designed to",
+          "m": "～するよう設計された"
+        },
+        {
+          "w": "a generation",
+          "m": "一世代"
+        },
+        {
+          "w": "admit",
+          "m": "認める"
+        },
+        {
+          "w": "substitute",
+          "m": "代わり、代用品"
+        },
+        {
+          "w": "evidence",
+          "m": "証拠"
+        },
+        {
+          "w": "publish",
+          "m": "公表する"
+        },
+        {
+          "w": "deserve",
+          "m": "～に値する"
+        },
+        {
+          "w": "hand down",
+          "m": "上から課す、言い渡す"
+        },
+        {
+          "w": "obstacle",
+          "m": "障害"
+        },
+        {
+          "w": "get around",
+          "m": "回避する"
+        },
+        {
+          "w": "scrolling",
+          "m": "画面を送り続けること"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Australia's teen social media ban turns one, and a law that children can dodge still deserves a fair test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Society & Culture 4", "series_ja": "社会・文化 4", "track": "34", "title_en": "Australia's teen social media ban turns one, and a law that children can dodge still deserves a fair test", "subtitle_en": "Fewer reports of harm are encouraging, but weak age checks and thin enforcement mean Japan should demand evidence before it copies or rejects the model", "title_ja": "豪の10代SNS禁止は1年。子どもがすり抜けられる法律にも公正な検証が必要だ", "subtitle_ja": "被害報告の減少は心強いが、年齢確認の甘さと取り締まりの弱さが残る。日本は模倣も拒否も、証拠を見極めてからにすべきだ", "source_en": "Original text based on reports from Reuters, ABC News and The Japan Times, Dec. 2026", "date_ja": "2026年12月11日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "One year ago, Australia did something no country had tried. It told children under sixteen that they could no longer hold accounts on the biggest social media platforms. On December 10, the law turned one, and the verdict from the government, the regulator and the children themselves could hardly be more different.", "ja": "1年前、オーストラリアはどの国も試みたことのないことを実行した。16歳未満の子どもが、主要なSNSにアカウントを持つことを禁じたのである。12月10日、この法律は施行から1年を迎えたが、政府、規制当局、そして子どもたち自身の評価はこれ以上ないほど食い違っている。"}, {"en": "Prime Minister Anthony Albanese says the policy is working. He points to surveys showing fewer reports of cyberbullying and unwanted sexual messages. Those findings matter, because protecting children was the whole point of the law.", "ja": "アルバニージー首相は、この政策は機能していると述べる。サイバーいじめや望まない性的メッセージの報告が減ったとする調査を根拠にしている。子どもを守ることが法律の目的そのものだからである。"}, {"en": "Yet the regulator's own figures tell a more sobering story. The share of children aged ten to fifteen with an account on a restricted platform fell only from 49 percent to 42 percent. Nearly a third said they had an account removed, but many simply found another way back in.", "ja": "しかし、規制当局自身の数字はもっと厳しい現実を示している。規制対象のSNSにアカウントを持つ10歳から15歳の割合は、49パーセントから42パーセントへ下がっただけだった。約3割がアカウントを削除されたと答えたが、多くは別の方法で簡単に戻ってきている。"}, {"en": "Some children lied about their age. Others borrowed an older sibling's identity or created fresh accounts after a ban. A growing number now watch videos without logging in at all. Their share rose from 31 percent to 34 percent, which shows that a wall on accounts does not build a wall around the content.", "ja": "年齢を偽った子どももいる。年上のきょうだいの身元を借りたり、削除された後に新しいアカウントを作ったりした子もいる。ログインせずに動画を見る子どもも増えている。その割合は31パーセントから34パーセントに上昇した。アカウントを禁じても、コンテンツそのものの周りに壁ができるわけではないことを示している。"}], "vocab": [{"w": "under sixteen", "m": "16歳未満"}, {"w": "restricted platform", "m": "利用制限の対象となるプラットフォーム"}, {"w": "verdict", "m": "評価、判断"}, {"w": "regulator", "m": "規制当局"}, {"w": "cyberbullying", "m": "ネット上のいじめ"}, {"w": "unwanted", "m": "望まない"}, {"w": "sobering", "m": "身の引き締まるような、厳しい現実を示す"}, {"w": "share", "m": "割合"}, {"w": "find a way back in", "m": "再び入り込む方法を見つける"}, {"w": "sibling", "m": "きょうだい"}, {"w": "log in", "m": "ログインする"}, {"w": "whole point", "m": "そもそもの目的"}]}, {"heading_en": "Enforcement still has no teeth", "heading_ja": "取り締まりにはまだ実効性がない", "paragraphs": [{"en": "The law places the burden on companies, not on families. Platforms such as Instagram, TikTok, Snapchat and YouTube must take reasonable steps to keep young users out, or face fines of up to 109 million Australian dollars. Children and parents face no penalty at all, which is the right design.", "ja": "この法律は、責任を家庭ではなく企業に負わせている。インスタグラム、ティックトック、スナップチャット、ユーチューブなどは、若い利用者を排除するために合理的な措置を取らなければならず、違反すれば最大1億900万豪ドルの罰金を科される。子どもにも親にも罰則がないのは正しい設計である。"}, {"en": "Enforcement, however, has been slow. This week the regulator issued its first penalty, a fine of 364,000 Australian dollars against TikTok. The reason was not that the company let children in, but that it failed to hand over documents the regulator had demanded.", "ja": "だが、取り締まりは遅々として進まなかった。今週、規制当局は初の制裁として、ティックトックに36万4000豪ドルの罰金を科した。理由は、同社が子どもの利用を許したことではなく、当局が求めた書類を提出しなかったことである。"}, {"en": "Mr. Albanese called the fine a clear message to the industry and warned that it would not be the last. Investigators are also examining Facebook, Instagram, Snapchat and YouTube. Even so, a fine for missing paperwork is a long way from proof that any company has truly kept children off its services.", "ja": "アルバニージー氏はこの罰金を業界への明確なメッセージだと呼び、これが最後ではないと警告した。当局はフェイスブック、インスタグラム、スナップチャット、ユーチューブも調べている。それでも、書類の不提出に対する罰金は、どこかの企業が本当に子どもを締め出したという証明からは程遠い。"}, {"en": "There is a legal cloud as well. The High Court is still weighing two challenges to the law, including one brought by Reddit. If the judges narrow the rules, the government may lose its strongest tool. If they uphold them, the pressure on companies to build serious age checks will only grow.", "ja": "法的な不確実性もある。高等裁判所は、ソーシャルサイトのレディットが起こしたものを含む二つの訴えを、いまも審理している。裁判官が規制の範囲を狭めれば、政府は最も強力な手段を失いかねない。合憲と判断されれば、本格的な年齢確認を整えるよう企業にかかる圧力は強まる一方だろう。"}], "vocab": [{"w": "burden", "m": "負担、責任"}, {"w": "reasonable steps", "m": "合理的な措置"}, {"w": "fine", "m": "罰金、罰金を科す"}, {"w": "up to", "m": "最大で"}, {"w": "penalty", "m": "制裁、罰則"}, {"w": "hand over", "m": "提出する、引き渡す"}, {"w": "modest", "m": "ささやかな、控えめな"}, {"w": "investigator", "m": "調査官"}, {"w": "paperwork", "m": "書類"}, {"w": "a long way from", "m": "～には程遠い"}, {"w": "legal challenge", "m": "法的な異議申し立て"}, {"w": "weigh", "m": "検討する、熟慮する"}, {"w": "uphold", "m": "支持する、合憲と認める"}, {"w": "age check", "m": "年齢確認"}]}, {"heading_en": "The world is watching, and Japan is choosing differently", "heading_ja": "世界が注視する中、日本は別の道を選ぶ", "paragraphs": [{"en": "Other governments are paying close attention. Britain has announced that its own restrictions will take effect in May next year, and France, Greece and Denmark have moved in a similar direction. Each wants to know whether Australia has found a model to copy or a warning to heed.", "ja": "ほかの政府も注意深く見守っている。英国は独自の規制を来年5月に始めると発表し、フランス、ギリシャ、デンマークも同様の方向に動いている。どの国も、オーストラリアが見つけたのは手本とすべき型なのか、それとも心すべき警告なのかを知りたがっている。"}, {"en": "Japan has taken a different road. On December 7, an expert panel under the Children and Families Agency drew up an outline that stops short of a blanket age limit. Instead, it would require major platforms to verify the ages of their users, rather than relying on what users say about themselves.", "ja": "日本は別の道を選んだ。12月7日、こども家庭庁の有識者会議は、一律の年齢制限には踏み込まない骨子をまとめた。代わりに、主要なプラットフォームに対し、利用者の自己申告に頼るのではなく、年齢を確認することを義務づける方針だ。"}, {"en": "The panel's caution is understandable. Many Japanese experts doubt that a ban can be enforced, and they note that social media also helps children learn, find friends and ask for help.", "ja": "会議の慎重な姿勢は理解できる。日本の多くの専門家は、禁止を実行に移せるのかを疑っている。SNSが子どもの学びや友人づくり、助けを求める手段にもなる点も指摘されている。"}, {"en": "Still, caution must not become an excuse. Age verification is the weak point of every system, including Australia's. If Japan chooses checks over a ban, those checks must be accurate, protect privacy and carry real penalties for companies that fail. A rule that nobody enforces protects nobody.", "ja": "それでも、慎重さが言い訳になってはならない。年齢確認は、オーストラリアを含むあらゆる制度の弱点である。日本が禁止ではなく確認を選ぶなら、その確認は正確で、プライバシーを守り、違反企業に実質的な罰則を伴わなければならない。誰も執行しない規則は、誰も守らない。"}], "vocab": [{"w": "pay close attention", "m": "注意深く見守る"}, {"w": "take effect", "m": "施行される、発効する"}, {"w": "heed", "m": "心に留める、警告に従う"}, {"w": "expert panel", "m": "有識者会議"}, {"w": "outline", "m": "骨子、概要"}, {"w": "stop short of", "m": "～までは踏み込まない"}, {"w": "blanket", "m": "一律の、包括的な"}, {"w": "verify", "m": "確認する、検証する"}, {"w": "rely on", "m": "～に頼る"}, {"w": "understandable", "m": "理解できる"}, {"w": "back", "m": "支持する"}, {"w": "excuse", "m": "言い訳"}, {"w": "privacy", "m": "プライバシー"}]}, {"heading_en": "Measure the right thing", "heading_ja": "測るべきものを間違えない", "paragraphs": [{"en": "The deeper lesson from Australia is about what we measure. Counting deleted accounts makes a policy look busy. The real questions are whether children sleep better, learn better and feel safer, and whether fewer of them are pulled into endless feeds that are designed to be hard to leave.", "ja": "オーストラリアから得られるより深い教訓は、何を測るかである。削除したアカウントの数を数えれば、政策は忙しく見える。本当に問うべきは、子どもたちがよく眠れ、よく学び、安心して過ごせているか、そして離れにくく設計された終わりのない投稿の流れに引き込まれる子が減ったかどうかである。"}, {"en": "Albanese himself admits that the law may take a generation to show its full effect. That honesty is welcome. But patience is not a substitute for evidence, and the government should publish clear data on mental health, sleep and school life so that other countries can judge the results fairly.", "ja": "アルバニージー氏自身、この法律の効果が十分に表れるには一世代かかるかもしれないと認めている。その率直さは歓迎できる。だが、忍耐は証拠の代わりにはならない。ほかの国が結果を公平に判断できるよう、政府は精神面の健康、睡眠、学校生活に関する明確なデータを公表すべきである。"}, {"en": "Young people also deserve a voice. A ban handed down by adults will fail if teenagers see it only as an obstacle to get around. Schools, parents and platforms need to talk with them about why endless scrolling can harm them, and how to use these tools in ways that serve them.", "ja": "若者にも発言の場が必要である。大人が上から課した禁止は、十代が回避すべき障害としか見なさなければ失敗する。学校、親、そしてプラットフォームは、終わりのないスクロールがなぜ害になりうるのか、こうした道具を自分のためになる形で使うにはどうすればよいのかを、彼らと話し合う必要がある。"}], "vocab": [{"w": "deleted", "m": "削除された"}, {"w": "feed", "m": "投稿が流れ続けるページ"}, {"w": "designed to", "m": "～するよう設計された"}, {"w": "a generation", "m": "一世代"}, {"w": "admit", "m": "認める"}, {"w": "substitute", "m": "代わり、代用品"}, {"w": "evidence", "m": "証拠"}, {"w": "publish", "m": "公表する"}, {"w": "deserve", "m": "～に値する"}, {"w": "hand down", "m": "上から課す、言い渡す"}, {"w": "obstacle", "m": "障害"}, {"w": "get around", "m": "回避する"}, {"w": "scrolling", "m": "画面を送り続けること"}]}], "timings": [[0.0, 18.17], [19.17, 33.02], [34.02, 51.73], [52.73, 72.19], [73.19, 92.06], [93.06, 108.46], [109.46, 128.71], [129.71, 146.32], [147.32, 162.63], [163.63, 181.58], [182.58, 193.74], [194.74, 213.56], [214.56, 230.47], [231.47, 248.54], [249.54, 267.2]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
