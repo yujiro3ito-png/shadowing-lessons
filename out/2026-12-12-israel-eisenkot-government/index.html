@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Israel swears in a government that no one voted for outright, and fragile consent is not yet a mandate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Weekly Focus 11", "series_ja": "今週の焦点 11", "track": "35", "title_en": "Israel swears in a government that no one voted for outright, and fragile consent is not yet a mandate", "subtitle_en": "Gadi Eisenkot ousts Netanyahu with abstentions and last-minute deals, and his first task is to prove that calm competence can hold together a minority", "title_ja": "過半数なき新政権が発足。黙認は、まだ負託ではない", "subtitle_ja": "アイゼンコット氏は棄権と土壇場の合意でネタニヤフ氏に代わった。最初の課題は、冷静な実務能力で少数派政権をまとめられると示すことだ", "source_en": "Original text based on reports from Al Jazeera, PBS, NPR and Foreign Policy, Dec. 2026", "date_ja": "2026年12月12日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Israel has a new prime minister, and the way he arrived says as much as the fact that he arrived. On December 10, the Knesset voted fifty-eight to fifty to approve a government led by Gadi Eisenkot, a former military chief. Benjamin Netanyahu, the dominant figure in Israeli politics for years, was out of office within hours.", "ja": "イスラエルに新しい首相が誕生した。その就任の経緯は、就任という事実そのものと同じくらい多くを物語っている。12月10日、国会は元軍参謀総長のガディ・アイゼンコット氏が率いる政権を賛成58、反対50で承認した。長年イスラエル政治の中心にいたベンヤミン・ネタニヤフ氏は、数時間のうちに首相の座を去った。"}, {"en": "The change followed the election of October 27, which produced no clear winner. Mr. Netanyahu's bloc held fifty-three seats, far short of a majority. For weeks, soldiers, hostages' families and ordinary citizens waited for someone to take responsibility.", "ja": "この政権交代は、明確な勝者を生まなかった10月27日の総選挙に続くものだった。ネタニヤフ氏の陣営は53議席にとどまり、過半数にはほど遠かった。数週間にわたり、兵士も人質の家族も一般市民も、誰かが責任を引き受けるのを待っていた。"}, {"en": "Mr. Eisenkot is not a typical politician. He spent decades in uniform, rose to lead the armed forces, and lost a son in the war in Gaza. He entered politics with a promise to replace slogans with competence, and critics once called him too cautious. This week, that caution turned out to be a political asset.", "ja": "アイゼンコット氏は典型的な政治家ではない。数十年を軍服で過ごし、軍のトップにまで上り詰め、ガザでの戦争で息子を失った。スローガンを実務能力に置き換えると約束して政界に入り、かつては慎重すぎると批判された。だが今週、その慎重さは政治的な資産となった。"}, {"en": "His victory deserves attention far beyond Jerusalem. Israel sits at the center of the most dangerous conflicts in the Middle East, and its choices affect oil prices, shipping lanes and the safety of millions. A change of leadership there is never only a domestic matter, and Japan, which imports most of its energy, has every reason to follow it closely.", "ja": "彼の勝利はエルサレムの外でも注目に値する。イスラエルは中東で最も危険な紛争の中心にあり、その選択は原油価格や海上輸送路、数百万人の安全に影響する。同国の指導者交代は決して国内問題にとどまらない。エネルギーの大半を輸入する日本にとっても、注視する理由は十分にある。"}], "vocab": [{"w": "sworn in", "m": "就任宣誓をする"}, {"w": "former military chief", "m": "元軍参謀総長"}, {"w": "out of office", "m": "職を離れて"}, {"w": "far short of", "m": "～には遠く及ばない"}, {"w": "behind closed doors", "m": "非公開で、水面下で"}, {"w": "take responsibility for", "m": "～の責任を負う"}, {"w": "postpone", "m": "延期する"}, {"w": "rise to lead", "m": "昇進して指導者になる"}, {"w": "political asset", "m": "政治的な強み"}, {"w": "at the center of", "m": "～の中心に"}, {"w": "follow closely", "m": "注意深く追う"}]}, {"heading_en": "A Government Without a Majority", "heading_ja": "過半数なき政権", "paragraphs": [{"en": "The arithmetic is unusual. Mr. Eisenkot won without a majority of his own. A last-minute agreement with United Torah Judaism, a religious party that had long stood with Mr. Netanyahu, gave him the numbers he needed. The Arab party Ra'am backed him, and the eleven members of the Joint List chose to abstain.", "ja": "その計算は異例である。アイゼンコット氏は自前の過半数を持たずに勝利した。長くネタニヤフ氏と歩調を合わせてきた宗教政党「ユダヤ教連合」との土壇場の合意が、必要な票数をもたらした。アラブ系政党ラアムが支持に回り、統一リストの11議員は棄権を選んだ。"}, {"en": "Israeli media noted that this is the first time a government has taken office with fewer than half of the Knesset voting in favor. The new prime minister governs by tolerance rather than by enthusiasm, and that is a fragile foundation.", "ja": "イスラエルのメディアは、賛成票が国会の半数に満たないまま政権が発足したのは初めてだと伝えた。新首相は熱狂ではなく黙認によって統治することになり、それは脆い土台である。"}, {"en": "Still, history rewards those who can count. Mr. Netanyahu spent years building a coalition that depended on small, demanding parties, and each of them extracted a price. Mr. Eisenkot has shown that a different path exists, one that relies on quiet bargaining across old lines, even with groups that rarely agree on anything.", "ja": "とはいえ、歴史は数を数えられる者に味方する。ネタニヤフ氏は長年、小さく要求の多い政党に依存する連立を築き、そのどれもが見返りを求めた。アイゼンコット氏は、ほとんど意見が一致しない集団とも含め、従来の境界を越えた静かな駆け引きという別の道があることを示した。"}], "vocab": [{"w": "sworn in", "m": "就任宣誓をする"}, {"w": "last-minute", "m": "土壇場の"}, {"w": "abstain", "m": "棄権する"}, {"w": "back", "m": "支持する、後押しする"}, {"w": "take office", "m": "就任する"}, {"w": "broad picture", "m": "大局、全体像"}, {"w": "fragile foundation", "m": "脆い土台"}, {"w": "rely on", "m": "～に頼る"}, {"w": "extract a price", "m": "見返りを引き出す"}, {"w": "across old lines", "m": "従来の線引きを越えて"}, {"w": "owe ~ nothing", "m": "～に借りがない"}, {"w": "stay out of the way", "m": "邪魔をしない"}]}, {"heading_en": "What the Coalition Promises", "heading_ja": "連立合意の中身", "paragraphs": [{"en": "On Iran, the coalition agreement is firm. The government says it will prevent Tehran from acquiring nuclear weapons capability and will act against Iran's regional proxies. Notably, it stops short of calling for the overthrow of the Iranian regime, a restraint that suggests the new leaders prefer pressure with limits over open-ended confrontation.", "ja": "イランについて、連立合意は断固としている。政府はテヘランが核兵器能力を獲得するのを阻止し、イランの地域的な代理勢力にも対処すると述べた。注目すべきは、イラン体制の打倒までは求めていない点だ。この抑制は、新指導部が際限のない対立より、限度のある圧力を好むことを示唆している。"}, {"en": "On Gaza, the government pledges to carry out President Trump's twenty-point plan, in coordination with the United States and the so-called Board of Peace. It insists that Hamas must disarm before reconstruction can move forward. It also promises to strengthen the Palestinian Authority, which is a notable change from the previous government's tone.", "ja": "ガザについて、政府はトランプ大統領の20項目計画を、米国およびいわゆる平和評議会と調整しながら実行すると約束した。復興が前進する前にハマスが武装解除しなければならないと主張している。また、パレスチナ自治政府を強化するとも約束しており、これは前政権の論調からの顕著な変化である。"}, {"en": "Yet the agreement also shows the limits of change. Mr. Eisenkot remains opposed to a Palestinian state and continues to support settlement construction in the West Bank. On the hardest questions, the new government has so far moved little from the status quo.", "ja": "しかし合意は、変化の限界も示している。アイゼンコット氏は依然としてパレスチナ国家の樹立に反対しており、ヨルダン川西岸の入植地建設を支持し続けている。最も難しい問題では、新政権はこれまでのところ現状からほとんど動いていない。"}, {"en": "The religious parties also won a concession. Mr. Eisenkot had promised to end the long-standing exemption from military service for ultra-Orthodox young men, a pledge that many secular families found deeply appealing. To secure the votes he needed, he gave ground. That compromise will anger soldiers' families who carried the burden of the war.", "ja": "宗教政党も譲歩を勝ち取った。アイゼンコット氏は、超正統派の若者に長年認められてきた兵役免除を終わらせると公約しており、多くの世俗的な家庭がこれを強く支持していた。必要な票を確保するため、彼は一歩譲った。この妥協は、戦争の重荷を担ってきた兵士の家族の怒りを買うだろう。"}], "vocab": [{"w": "coalition agreement", "m": "連立合意"}, {"w": "stop short of", "m": "～までは踏み込まない"}, {"w": "proxy", "m": "代理勢力"}, {"w": "overthrow", "m": "打倒"}, {"w": "restraint", "m": "抑制"}, {"w": "open-ended", "m": "終わりのない"}, {"w": "in coordination with", "m": "～と調整して"}, {"w": "disarm", "m": "武装解除する"}, {"w": "reconstruction", "m": "復興"}, {"w": "status quo", "m": "現状"}, {"w": "exemption", "m": "免除"}, {"w": "secure the votes", "m": "票を確保する"}, {"w": "give ground", "m": "譲歩する"}]}, {"heading_en": "The Test Ahead", "heading_ja": "これからの試練", "paragraphs": [{"en": "The real test begins now. A minority government can be brought down by a single bad vote, and the same lawmakers who tolerated Mr. Eisenkot today may turn against him tomorrow. He must keep the religious parties satisfied without losing the trust of the voters who put him in power.", "ja": "本当の試練はこれから始まる。少数派政権は一度の採決の失敗で倒れかねず、今日アイゼンコット氏を容認した議員が明日には反旗を翻すかもしれない。彼は、自分を権力の座に押し上げた有権者の信頼を失わずに、宗教政党を満足させ続けなければならない。"}, {"en": "Washington will watch closely, and so will Tehran. The war in Gaza has not truly ended, hostages' families still seek answers, and the northern border remains tense. A new prime minister who is trusted by the military and respected abroad may find that foreign partners give him more room than his domestic rivals will.", "ja": "ワシントンも、テヘランも、注意深く見守るだろう。ガザの戦争は本当には終わっておらず、人質の家族は今も答えを求め、北部国境は緊張したままだ。軍から信頼され、国外でも尊敬される新首相は、国内のライバルより外国のパートナーのほうが余地を与えてくれると気づくかもしれない。"}, {"en": "Japan should respond with calm and clear interests. Tokyo has long balanced its ties with Israel, the Gulf states and Iran, and it depends on a stable Middle East for energy and trade. Early contact with the new government, and steady support for humanitarian aid in Gaza, would serve both principle and self-interest.", "ja": "日本は冷静に、そして自国の利益を明確にして対応すべきだ。東京は長年、イスラエル、湾岸諸国、イランとの関係の均衡を保ってきており、エネルギーと貿易は安定した中東に依存している。新政権との早期の接触と、ガザへの人道支援への着実な協力は、原則と自国の利益の双方にかなうだろう。"}], "vocab": [{"w": "minority government", "m": "少数派政権"}, {"w": "bring down", "m": "倒す"}, {"w": "turn against", "m": "～に背を向ける"}, {"w": "put ~ in power", "m": "～を政権の座に就ける"}, {"w": "closely", "m": "注意深く"}, {"w": "tense", "m": "緊張した"}, {"w": "domestic", "m": "国内の"}, {"w": "rival", "m": "競争相手"}, {"w": "humanitarian aid", "m": "人道支援"}, {"w": "serve self-interest", "m": "自国の利益にかなう"}, {"w": "balance ties", "m": "関係の均衡を保つ"}]}], "timings": [[0.0, 20.9], [21.9, 38.97], [39.97, 59.72], [60.72, 82.08], [83.08, 101.58], [102.58, 116.79], [117.79, 141.55], [142.55, 163.26], [164.26, 183.46], [184.46, 201.07], [202.07, 221.08], [222.08, 241.09], [242.09, 260.59], [261.59, 281.7]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>

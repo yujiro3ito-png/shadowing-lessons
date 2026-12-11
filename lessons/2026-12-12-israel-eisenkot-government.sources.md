@@ -1,0 +1,6 @@
+- https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm (Al Jazeera, 10 Dec 2026)
+- https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament (PBS/AP)
+- https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government (NPR, 10 Dec 2026)
+- https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/ (Foreign Policy)
+- https://www.jta.org/2026/12/11/israel/what-will-eisenkot-do-key-provisions-of-the-coalition-agreements (JTA)
+- https://www.abc.net.au/news/2026-12-11/who-is-in-gadi-eisenkot-new-israeli-government/107488512 (ABC)
