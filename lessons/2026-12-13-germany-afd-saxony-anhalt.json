@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "series_en": "Weekly Focus 12",
+    "series_ja": "今週の焦点 12",
+    "track": "36",
+    "title_en": "Germany's far right takes a state government, and the firewall that held for decades has finally cracked",
+    "subtitle_en": "The Alternative for Germany wins Saxony-Anhalt with help from a few unnamed votes, and mainstream parties must now answer the anger behind it, not only condemn it",
+    "title_ja": "ドイツ極右が州政権を獲得。数十年守られた防火壁に亀裂",
+    "subtitle_ja": "ザクセン・アンハルト州で、無記名の数票に支えられ極右政党が政権を握った。主流政党は非難にとどまらず、その背後にある怒りに答えなければならない",
+    "source_en": "Original text based on reports from Al Jazeera, ABC News, Axios and Cyprus Mail, Dec. 2026",
+    "date_ja": "2026年12月13日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Germany crossed a line this week that its postwar democracy had drawn for itself. On December 8, the state parliament in Magdeburg elected Ulrich Siegmund of the Alternative for Germany as premier of Saxony-Anhalt. It is the first time since the Nazi era that a far-right politician has led a German state.",
+          "ja": "ドイツは今週、戦後民主主義が自ら引いてきた一線を越えた。12月8日、マクデブルクの州議会は、ドイツのための選択肢のウルリッヒ・ジークムント氏をザクセン・アンハルト州首相に選出した。ナチス時代以来、極右の政治家がドイツの州を率いるのは初めてである。"
+        },
+        {
+          "en": "The result was not a landslide. In September the party won nearly forty-four percent of the vote and thirty-nine of eighty-three seats, the most of any party but short of a majority. Mr. Siegmund fell one vote short in the first round, then won forty-four votes in the second.",
+          "ja": "結果は圧勝ではなかった。9月の州議会選挙で同党は得票率の約44%、83議席中39議席を獲得して第一党となったが、過半数には届かなかった。ジークムント氏は1回目の投票で1票足りず、2回目で44票を得て当選した。"
+        },
+        {
+          "en": "That means at least five lawmakers from other parties backed him in a secret ballot. Nobody has said who they were. The opposition had agreed to rally behind a candidate from the Christian Democrats, but the agreement quietly broke down when the ballot boxes closed.",
+          "ja": "つまり、少なくとも5人の他党議員が無記名投票で彼を支持したことになる。それが誰なのかは明らかになっていない。野党側はキリスト教民主同盟の候補を一本化して支える方針で合意していたが、投票箱が閉じられたとき、その合意は静かに崩れた。"
+        },
+        {
+          "en": "Chancellor Friedrich Merz called the outcome a profound turning point for the country. He said he understood why many people are afraid, and insisted that German institutions are vigilant enough to defend themselves. That confidence will now be tested, not in speeches, but in the daily work of governing.",
+          "ja": "フリードリヒ・メルツ首相は、この結果を国にとって深い転換点だと述べた。多くの人が不安を抱くのは理解できるとし、ドイツの制度は自らを守れるだけの警戒心を備えていると強調した。その自信は、演説ではなく、日々の統治の実務で試されることになる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "firewall",
+          "m": "防火壁（極右との協力拒否の原則）"
+        },
+        {
+          "w": "premier",
+          "m": "州首相、首相"
+        },
+        {
+          "w": "far-right",
+          "m": "極右の"
+        },
+        {
+          "w": "landslide",
+          "m": "圧勝"
+        },
+        {
+          "w": "fall short of",
+          "m": "〜に届かない"
+        },
+        {
+          "w": "rally behind",
+          "m": "〜の下に結集する"
+        },
+        {
+          "w": "secret ballot",
+          "m": "無記名投票"
+        },
+        {
+          "w": "turning point",
+          "m": "転換点"
+        },
+        {
+          "w": "vigilant",
+          "m": "警戒を怠らない"
+        },
+        {
+          "w": "break down",
+          "m": "崩れる、決裂する"
+        }
+      ]
+    },
+    {
+      "heading_en": "A line that held for decades",
+      "heading_ja": "数十年守られた一線",
+      "paragraphs": [
+        {
+          "en": "For decades, Germany's mainstream parties followed a simple rule known as the firewall. They would not form coalitions with the far right, and they would not rely on its votes. The rule was born from memory, from the knowledge that democratic institutions can be used to dismantle democracy itself.",
+          "ja": "数十年にわたり、ドイツの主流政党は「防火壁」と呼ばれる単純な原則に従ってきた。極右とは連立を組まず、その票にも頼らないというものだ。この原則は歴史の記憶から生まれた。民主的な制度が、民主主義そのものを解体するために使われ得るという認識である。"
+        },
+        {
+          "en": "The memory is not abstract. In 1932, the Nazi party took power in the small state of Anhalt, a region that now lies inside Saxony-Anhalt. Historians remember that moment as a rehearsal. Germans chose this week's venue, perhaps without intending to, for a lesson they have long tried to teach their children.",
+          "ja": "その記憶は抽象的なものではない。1932年、ナチ党は小さなアンハルト州で政権を握った。この地域は現在のザクセン・アンハルト州に含まれる。歴史家はあの出来事を予行演習として記憶している。ドイツ人は、意図したわけではないにせよ、長く子どもたちに教えようとしてきた教訓の舞台に、今週ふたたび立たされた。"
+        },
+        {
+          "en": "Supporters of the party see it differently. They argue that voters gave the party the largest share of seats, and that shutting it out amounts to ignoring the public. This is a serious argument, and it deserves a serious answer rather than a slogan or a shrug.",
+          "ja": "同党の支持者は違う見方をしている。有権者が同党に最多の議席を与えた以上、排除は民意の無視に等しいと主張する。これは真剣な議論であり、スローガンや肩をすくめる態度ではなく、真剣な回答に値する。"
+        },
+        {
+          "en": "The answer begins with what the party says it will do. Mr. Siegmund has promised to deport rejected asylum seekers, to create citizen patrols alongside the police, and to revise school history lessons so that they play down the Third Reich. Those are not details. They are the foundations of a state.",
+          "ja": "その答えは、同党が何をすると言っているかから始まる。ジークムント氏は、難民認定を却下された人の強制送還、警察を補う市民パトロールの創設、そして第三帝国の扱いを小さくする形での学校歴史教育の見直しを約束している。これらは細部ではない。国家の土台である。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "coalition",
+          "m": "連立"
+        },
+        {
+          "w": "dismantle",
+          "m": "解体する"
+        },
+        {
+          "w": "rehearsal",
+          "m": "予行演習"
+        },
+        {
+          "w": "venue",
+          "m": "会場、舞台"
+        },
+        {
+          "w": "amount to",
+          "m": "〜に等しい"
+        },
+        {
+          "w": "shut out",
+          "m": "締め出す"
+        },
+        {
+          "w": "slogan",
+          "m": "スローガン"
+        },
+        {
+          "w": "asylum seeker",
+          "m": "難民申請者"
+        },
+        {
+          "w": "play down",
+          "m": "軽視する、小さく見せる"
+        },
+        {
+          "w": "foundation",
+          "m": "土台、基盤"
+        }
+      ]
+    },
+    {
+      "heading_en": "What a state government can do",
+      "heading_ja": "州政府にできること",
+      "paragraphs": [
+        {
+          "en": "Germany is a federation, and its states control more than outsiders often realize. They run the police, the schools and the enforcement of deportation orders. A premier also appoints ministers without a further vote, which means the new cabinet can start work almost at once.",
+          "ja": "ドイツは連邦国家であり、州が持つ権限は外部の人が思う以上に大きい。警察も、学校も、退去命令の執行も州が担う。さらに首相は追加の採決なしに閣僚を任命できるため、新内閣はほぼ直ちに動き出せる。"
+        },
+        {
+          "en": "Yet the party still lacks a majority, and every budget and every law will require support from other lawmakers. This creates a real choice for the Christian Democrats and others. Each time they cooperate, they lend legitimacy. Each time they refuse, they risk being accused of obstruction.",
+          "ja": "それでも同党は過半数を持たず、あらゆる予算と法律に他党議員の支持が必要となる。これはキリスト教民主同盟などにとって現実の選択となる。協力するたびに正統性を与えることになり、拒むたびに妨害だと非難される危険を負う。"
+        },
+        {
+          "en": "The state's own intelligence service has classified the local branch as a confirmed right-wing extremist organization. Hundreds of protesters gathered in Magdeburg, clashed with police and projected crossed-out swastikas onto the government building. The anger is real, though anger alone will not protect institutions.",
+          "ja": "州の情報機関は、同党の地方組織を確認された右翼過激派組織と認定している。マクデブルクでは数百人の抗議者が集まり、警察と衝突し、州政府の建物に斜線を引いたかぎ十字を投影した。怒りは本物だが、怒りだけで制度は守れない。"
+        },
+        {
+          "en": "Berlin should also remember that this was a local result with national ambitions. The party sees the state as a first step toward power in the federal government, and the next national election is due in 2029.",
+          "ja": "ベルリンはまた、これが全国的な野心を伴う地方の結果であることを忘れてはならない。同党はこの州を連邦政権への第一歩とみており、次の総選挙は2029年に予定されている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "federation",
+          "m": "連邦（制）"
+        },
+        {
+          "w": "deportation",
+          "m": "強制送還"
+        },
+        {
+          "w": "cabinet",
+          "m": "内閣"
+        },
+        {
+          "w": "legitimacy",
+          "m": "正統性"
+        },
+        {
+          "w": "obstruction",
+          "m": "妨害"
+        },
+        {
+          "w": "confirmed",
+          "m": "確認された"
+        },
+        {
+          "w": "extremist",
+          "m": "過激派"
+        },
+        {
+          "w": "clash with",
+          "m": "〜と衝突する"
+        },
+        {
+          "w": "ambition",
+          "m": "野心"
+        },
+        {
+          "w": "federal",
+          "m": "連邦の"
+        }
+      ]
+    },
+    {
+      "heading_en": "Lessons for Japan and beyond",
+      "heading_ja": "日本と世界への教訓",
+      "paragraphs": [
+        {
+          "en": "Japan has its own reasons to pay attention. Germany is a close partner, a major trading nation and a leading voice on Ukraine and on the rules-based order. Political instability in Berlin would weaken Europe, and a weaker Europe would give Japan fewer friends when it needs them.",
+          "ja": "日本にも注目すべき理由がある。ドイツは緊密なパートナーであり、主要な貿易国であり、ウクライナや国際秩序をめぐる有力な発言者である。ベルリンの政治が不安定になれば欧州は弱まり、欧州が弱まれば、日本が必要とするときに味方が減る。"
+        },
+        {
+          "en": "There is also a quieter lesson about trust. The firewall did not fail because of a grand betrayal. It failed because a handful of people, hidden by a secret ballot, decided that the rule no longer applied. Principles that depend on private promises are only as strong as the weakest promise.",
+          "ja": "信頼についても、より静かな教訓がある。防火壁は大きな裏切りによって破られたのではない。無記名投票に隠れた一握りの人々が、もう原則は当てはまらないと判断したから破られたのだ。私的な約束に頼る原則は、最も弱い約束の強さしか持たない。"
+        },
+        {
+          "en": "Mainstream parties must therefore do more than refuse. They need to answer the frustrations that drive voters toward the far right, including slow growth, anxiety about migration and the sense that the capital does not listen. Moral outrage without better policy has never won back a single voter.",
+          "ja": "したがって主流政党は、拒否するだけでは足りない。低成長、移民への不安、首都が耳を傾けてくれないという感覚など、有権者を極右へ向かわせる不満に答えなければならない。よりよい政策を伴わない道徳的な憤りが、有権者を一人でも取り戻したことはない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "rules-based order",
+          "m": "ルールに基づく秩序"
+        },
+        {
+          "w": "instability",
+          "m": "不安定"
+        },
+        {
+          "w": "betrayal",
+          "m": "裏切り"
+        },
+        {
+          "w": "handful of",
+          "m": "ごく少数の"
+        },
+        {
+          "w": "frustration",
+          "m": "不満"
+        },
+        {
+          "w": "migration",
+          "m": "移民、人の移動"
+        },
+        {
+          "w": "moral outrage",
+          "m": "道徳的憤り"
+        },
+        {
+          "w": "win back",
+          "m": "取り戻す"
+        },
+        {
+          "w": "hidden by",
+          "m": "〜に隠れて"
+        },
+        {
+          "w": "depend on",
+          "m": "〜に依存する"
+        }
+      ]
+    }
+  ]
+}

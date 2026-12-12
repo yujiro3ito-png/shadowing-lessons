@@ -1,0 +1,5 @@
+- https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt
+- https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448
+- https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era
+- https://cyprus-mail.com/2026/12/08/afd-falls-one-vote-short-in-saxony-anhalt-premier-vote
+- https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/

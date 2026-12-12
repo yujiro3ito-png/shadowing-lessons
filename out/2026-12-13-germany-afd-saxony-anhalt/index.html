@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany's far right takes a state government, and the firewall that held for decades has finally cracked</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Weekly Focus 12", "series_ja": "今週の焦点 12", "track": "36", "title_en": "Germany's far right takes a state government, and the firewall that held for decades has finally cracked", "subtitle_en": "The Alternative for Germany wins Saxony-Anhalt with help from a few unnamed votes, and mainstream parties must now answer the anger behind it, not only condemn it", "title_ja": "ドイツ極右が州政権を獲得。数十年守られた防火壁に亀裂", "subtitle_ja": "ザクセン・アンハルト州で、無記名の数票に支えられ極右政党が政権を握った。主流政党は非難にとどまらず、その背後にある怒りに答えなければならない", "source_en": "Original text based on reports from Al Jazeera, ABC News, Axios and Cyprus Mail, Dec. 2026", "date_ja": "2026年12月13日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Germany crossed a line this week that its postwar democracy had drawn for itself. On December 8, the state parliament in Magdeburg elected Ulrich Siegmund of the Alternative for Germany as premier of Saxony-Anhalt. It is the first time since the Nazi era that a far-right politician has led a German state.", "ja": "ドイツは今週、戦後民主主義が自ら引いてきた一線を越えた。12月8日、マクデブルクの州議会は、ドイツのための選択肢のウルリッヒ・ジークムント氏をザクセン・アンハルト州首相に選出した。ナチス時代以来、極右の政治家がドイツの州を率いるのは初めてである。"}, {"en": "The result was not a landslide. In September the party won nearly forty-four percent of the vote and thirty-nine of eighty-three seats, the most of any party but short of a majority. Mr. Siegmund fell one vote short in the first round, then won forty-four votes in the second.", "ja": "結果は圧勝ではなかった。9月の州議会選挙で同党は得票率の約44%、83議席中39議席を獲得して第一党となったが、過半数には届かなかった。ジークムント氏は1回目の投票で1票足りず、2回目で44票を得て当選した。"}, {"en": "That means at least five lawmakers from other parties backed him in a secret ballot. Nobody has said who they were. The opposition had agreed to rally behind a candidate from the Christian Democrats, but the agreement quietly broke down when the ballot boxes closed.", "ja": "つまり、少なくとも5人の他党議員が無記名投票で彼を支持したことになる。それが誰なのかは明らかになっていない。野党側はキリスト教民主同盟の候補を一本化して支える方針で合意していたが、投票箱が閉じられたとき、その合意は静かに崩れた。"}, {"en": "Chancellor Friedrich Merz called the outcome a profound turning point for the country. He said he understood why many people are afraid, and insisted that German institutions are vigilant enough to defend themselves. That confidence will now be tested, not in speeches, but in the daily work of governing.", "ja": "フリードリヒ・メルツ首相は、この結果を国にとって深い転換点だと述べた。多くの人が不安を抱くのは理解できるとし、ドイツの制度は自らを守れるだけの警戒心を備えていると強調した。その自信は、演説ではなく、日々の統治の実務で試されることになる。"}], "vocab": [{"w": "firewall", "m": "防火壁（極右との協力拒否の原則）"}, {"w": "premier", "m": "州首相、首相"}, {"w": "far-right", "m": "極右の"}, {"w": "landslide", "m": "圧勝"}, {"w": "fall short of", "m": "〜に届かない"}, {"w": "rally behind", "m": "〜の下に結集する"}, {"w": "secret ballot", "m": "無記名投票"}, {"w": "turning point", "m": "転換点"}, {"w": "vigilant", "m": "警戒を怠らない"}, {"w": "break down", "m": "崩れる、決裂する"}]}, {"heading_en": "A line that held for decades", "heading_ja": "数十年守られた一線", "paragraphs": [{"en": "For decades, Germany's mainstream parties followed a simple rule known as the firewall. They would not form coalitions with the far right, and they would not rely on its votes. The rule was born from memory, from the knowledge that democratic institutions can be used to dismantle democracy itself.", "ja": "数十年にわたり、ドイツの主流政党は「防火壁」と呼ばれる単純な原則に従ってきた。極右とは連立を組まず、その票にも頼らないというものだ。この原則は歴史の記憶から生まれた。民主的な制度が、民主主義そのものを解体するために使われ得るという認識である。"}, {"en": "The memory is not abstract. In 1932, the Nazi party took power in the small state of Anhalt, a region that now lies inside Saxony-Anhalt. Historians remember that moment as a rehearsal. Germans chose this week's venue, perhaps without intending to, for a lesson they have long tried to teach their children.", "ja": "その記憶は抽象的なものではない。1932年、ナチ党は小さなアンハルト州で政権を握った。この地域は現在のザクセン・アンハルト州に含まれる。歴史家はあの出来事を予行演習として記憶している。ドイツ人は、意図したわけではないにせよ、長く子どもたちに教えようとしてきた教訓の舞台に、今週ふたたび立たされた。"}, {"en": "Supporters of the party see it differently. They argue that voters gave the party the largest share of seats, and that shutting it out amounts to ignoring the public. This is a serious argument, and it deserves a serious answer rather than a slogan or a shrug.", "ja": "同党の支持者は違う見方をしている。有権者が同党に最多の議席を与えた以上、排除は民意の無視に等しいと主張する。これは真剣な議論であり、スローガンや肩をすくめる態度ではなく、真剣な回答に値する。"}, {"en": "The answer begins with what the party says it will do. Mr. Siegmund has promised to deport rejected asylum seekers, to create citizen patrols alongside the police, and to revise school history lessons so that they play down the Third Reich. Those are not details. They are the foundations of a state.", "ja": "その答えは、同党が何をすると言っているかから始まる。ジークムント氏は、難民認定を却下された人の強制送還、警察を補う市民パトロールの創設、そして第三帝国の扱いを小さくする形での学校歴史教育の見直しを約束している。これらは細部ではない。国家の土台である。"}], "vocab": [{"w": "coalition", "m": "連立"}, {"w": "dismantle", "m": "解体する"}, {"w": "rehearsal", "m": "予行演習"}, {"w": "venue", "m": "会場、舞台"}, {"w": "amount to", "m": "〜に等しい"}, {"w": "shut out", "m": "締め出す"}, {"w": "slogan", "m": "スローガン"}, {"w": "asylum seeker", "m": "難民申請者"}, {"w": "play down", "m": "軽視する、小さく見せる"}, {"w": "foundation", "m": "土台、基盤"}]}, {"heading_en": "What a state government can do", "heading_ja": "州政府にできること", "paragraphs": [{"en": "Germany is a federation, and its states control more than outsiders often realize. They run the police, the schools and the enforcement of deportation orders. A premier also appoints ministers without a further vote, which means the new cabinet can start work almost at once.", "ja": "ドイツは連邦国家であり、州が持つ権限は外部の人が思う以上に大きい。警察も、学校も、退去命令の執行も州が担う。さらに首相は追加の採決なしに閣僚を任命できるため、新内閣はほぼ直ちに動き出せる。"}, {"en": "Yet the party still lacks a majority, and every budget and every law will require support from other lawmakers. This creates a real choice for the Christian Democrats and others. Each time they cooperate, they lend legitimacy. Each time they refuse, they risk being accused of obstruction.", "ja": "それでも同党は過半数を持たず、あらゆる予算と法律に他党議員の支持が必要となる。これはキリスト教民主同盟などにとって現実の選択となる。協力するたびに正統性を与えることになり、拒むたびに妨害だと非難される危険を負う。"}, {"en": "The state's own intelligence service has classified the local branch as a confirmed right-wing extremist organization. Hundreds of protesters gathered in Magdeburg, clashed with police and projected crossed-out swastikas onto the government building. The anger is real, though anger alone will not protect institutions.", "ja": "州の情報機関は、同党の地方組織を確認された右翼過激派組織と認定している。マクデブルクでは数百人の抗議者が集まり、警察と衝突し、州政府の建物に斜線を引いたかぎ十字を投影した。怒りは本物だが、怒りだけで制度は守れない。"}, {"en": "Berlin should also remember that this was a local result with national ambitions. The party sees the state as a first step toward power in the federal government, and the next national election is due in 2029.", "ja": "ベルリンはまた、これが全国的な野心を伴う地方の結果であることを忘れてはならない。同党はこの州を連邦政権への第一歩とみており、次の総選挙は2029年に予定されている。"}], "vocab": [{"w": "federation", "m": "連邦（制）"}, {"w": "deportation", "m": "強制送還"}, {"w": "cabinet", "m": "内閣"}, {"w": "legitimacy", "m": "正統性"}, {"w": "obstruction", "m": "妨害"}, {"w": "confirmed", "m": "確認された"}, {"w": "extremist", "m": "過激派"}, {"w": "clash with", "m": "〜と衝突する"}, {"w": "ambition", "m": "野心"}, {"w": "federal", "m": "連邦の"}]}, {"heading_en": "Lessons for Japan and beyond", "heading_ja": "日本と世界への教訓", "paragraphs": [{"en": "Japan has its own reasons to pay attention. Germany is a close partner, a major trading nation and a leading voice on Ukraine and on the rules-based order. Political instability in Berlin would weaken Europe, and a weaker Europe would give Japan fewer friends when it needs them.", "ja": "日本にも注目すべき理由がある。ドイツは緊密なパートナーであり、主要な貿易国であり、ウクライナや国際秩序をめぐる有力な発言者である。ベルリンの政治が不安定になれば欧州は弱まり、欧州が弱まれば、日本が必要とするときに味方が減る。"}, {"en": "There is also a quieter lesson about trust. The firewall did not fail because of a grand betrayal. It failed because a handful of people, hidden by a secret ballot, decided that the rule no longer applied. Principles that depend on private promises are only as strong as the weakest promise.", "ja": "信頼についても、より静かな教訓がある。防火壁は大きな裏切りによって破られたのではない。無記名投票に隠れた一握りの人々が、もう原則は当てはまらないと判断したから破られたのだ。私的な約束に頼る原則は、最も弱い約束の強さしか持たない。"}, {"en": "Mainstream parties must therefore do more than refuse. They need to answer the frustrations that drive voters toward the far right, including slow growth, anxiety about migration and the sense that the capital does not listen. Moral outrage without better policy has never won back a single voter.", "ja": "したがって主流政党は、拒否するだけでは足りない。低成長、移民への不安、首都が耳を傾けてくれないという感覚など、有権者を極右へ向かわせる不満に答えなければならない。よりよい政策を伴わない道徳的な憤りが、有権者を一人でも取り戻したことはない。"}], "vocab": [{"w": "rules-based order", "m": "ルールに基づく秩序"}, {"w": "instability", "m": "不安定"}, {"w": "betrayal", "m": "裏切り"}, {"w": "handful of", "m": "ごく少数の"}, {"w": "frustration", "m": "不満"}, {"w": "migration", "m": "移民、人の移動"}, {"w": "moral outrage", "m": "道徳的憤り"}, {"w": "win back", "m": "取り戻す"}, {"w": "hidden by", "m": "〜に隠れて"}, {"w": "depend on", "m": "〜に依存する"}]}], "timings": [[0.0, 18.91], [19.91, 35.32], [36.32, 52.28], [53.28, 70.9], [71.9, 89.1], [90.1, 110.96], [111.96, 127.42], [128.42, 147.74], [148.74, 165.49], [166.49, 185.35], [186.35, 205.22], [206.22, 219.37], [220.37, 236.23], [237.23, 256.14], [257.14, 275.7]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
