@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "series_en": "Politics & Diplomacy 6",
+    "series_ja": "政治・外交 6",
+    "track": "37",
+    "title_en": "Takaichi flies to Miami to reach Trump before Xi does, and a prime minister needs a message, not just a seat nearby",
+    "subtitle_en": "Japan cannot join the American and Chinese talks, but it can shape them by speaking early, plainly and with a plan to pay for its own defense",
+    "title_ja": "高市首相、習氏より先にトランプ氏へ。必要なのは同席ではなく明確な主張だ",
+    "subtitle_ja": "日本は米中の席には着けない。だが早く、率直に、自らの防衛の財源とともに語ることで、議論の行方に影響を与えられる",
+    "source_en": "Original text based on reports from Jiji Press, Nippon.com, Bloomberg, CNBC and AP, Dec. 2026",
+    "date_ja": "2026年12月14日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Prime Minister Sanae Takaichi left Tokyo on Sunday for Miami, where leaders of the Group of Twenty meet on Monday and Tuesday. She wants to speak with President Donald Trump before he sits down with President Xi Jinping, so that the two allies can agree on how to deal with Beijing.",
+          "ja": "高市早苗首相は日曜日、20か国・地域首脳会議が月曜と火曜に開かれるマイアミに向けて東京を発った。彼女の狙いは、トランプ大統領が習近平国家主席と向き合う前に、トランプ氏と話し、中国への対応で足並みをそろえることだ。"
+        },
+        {
+          "en": "That dinner, planned for Tuesday, will be the fourth meeting between the American and Chinese leaders this year. Officials in Washington say they expect no big announcement. The main question is whether the two sides will extend a trade truce that expires on January tenth, and Mr. Trump has already said he intends to.",
+          "ja": "その夕食会は火曜日に予定され、米中両首脳の会談は今年4回目となる。ワシントンの当局者は大きな発表は見込まれないとしている。主な焦点は、1月10日に期限が切れる貿易休戦を延長するかどうかで、トランプ氏はすでに延長する意向を示している。"
+        },
+        {
+          "en": "For Japan, the stakes are high even though Tokyo will not be at the table. A deal between Washington and Beijing can quietly change the rules that Japanese companies live by, from tariffs and chip controls to rare earth supplies. Japan should therefore make its views known before decisions are made, not after.",
+          "ja": "東京は交渉の席にいないが、日本にとって利害は大きい。米中間の取引は、関税や半導体規制からレアアースの供給まで、日本企業が従うルールを静かに変えうる。したがって日本は、決定が下された後ではなく、その前に自らの考えを伝えるべきである。"
+        },
+        {
+          "en": "This is the right instinct, and it deserves support. A prime minister who travels across the Pacific to shape an allied position, rather than wait for news from a summit, is doing the basic work of diplomacy. The harder question is what she should actually say once she has the president's attention.",
+          "ja": "これは正しい直感であり、支持に値する。サミットの知らせを待つのではなく、太平洋を越えて同盟国の立場づくりに働きかける首相は、外交の基本を果たしている。より難しいのは、大統領の関心を得たときに何を実際に語るかである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "take a seat at the table",
+          "m": "交渉の席に着く"
+        },
+        {
+          "w": "trade truce",
+          "m": "貿易休戦"
+        },
+        {
+          "w": "expire",
+          "m": "期限が切れる"
+        },
+        {
+          "w": "stakes",
+          "m": "利害、賭けられたもの"
+        },
+        {
+          "w": "rare earth",
+          "m": "レアアース"
+        },
+        {
+          "w": "sideline",
+          "m": "（会議の）傍らの場、脇"
+        },
+        {
+          "w": "instinct",
+          "m": "直感、本能"
+        },
+        {
+          "w": "deserve support",
+          "m": "支持に値する"
+        },
+        {
+          "w": "make one's views known",
+          "m": "見解を伝える"
+        }
+      ]
+    },
+    {
+      "heading_en": "The Message for Mr. Trump",
+      "heading_ja": "トランプ氏に伝えるべきこと",
+      "paragraphs": [
+        {
+          "en": "Her message should begin with China's economic behavior. Japan has long complained about overcapacity, meaning factories that produce far more than the world can absorb, and about sudden export restrictions that leave buyers scrambling. Ms. Takaichi plans to raise both problems, and she is right to present them as shared concerns rather than purely Japanese grievances.",
+          "ja": "メッセージはまず、中国の経済行動から始めるべきである。日本は長年、世界が吸収できる量を大きく超えて生産する過剰生産能力と、買い手を慌てさせる突然の輸出規制を問題視してきた。高市氏は両方を取り上げる方針で、それらを日本だけの不満ではなく共通の懸念として示すのは正しい。"
+        },
+        {
+          "en": "She should also press for a stable rules-based order. Mr. Trump prefers bilateral bargains, and tariffs have become his favorite tool. Japan can accept that style only if the bargains do not weaken the trading system that has served smaller economies well. A frank but friendly warning from an ally carries more weight than a public lecture.",
+          "ja": "また、安定したルールに基づく秩序を求めるべきである。トランプ氏は二国間の取引を好み、関税は彼のお気に入りの道具になった。日本がその流儀を受け入れられるのは、取引が小国にも恩恵をもたらしてきた貿易体制を弱めない場合だけだ。同盟国からの率直だが友好的な警告は、公の場での説教より重みを持つ。"
+        },
+        {
+          "en": "Chips are the most delicate subject. Washington and Beijing remain at odds over export controls on advanced semiconductors, and Congress may add new limits. Japanese equipment makers sit in the middle of that dispute. Tokyo needs clear and predictable rules, because a company cannot plan investments when the policy changes with each summit.",
+          "ja": "半導体は最も微妙な話題である。ワシントンと北京は先端半導体の輸出規制をめぐって対立を続け、議会が新たな制限を加える可能性もある。日本の製造装置メーカーはその争いの真ん中に立っている。サミットのたびに政策が変わっては企業は投資を計画できないため、東京は明確で予測可能なルールを必要とする。"
+        },
+        {
+          "en": "Above all, Japan should avoid being treated as a bargaining chip. If Washington and Beijing strike a quiet understanding that touches Japanese interests, Tokyo must hear about it early. Regular consultation, not surprise, is what an alliance is for, and Ms. Takaichi should ask for that commitment in plain words.",
+          "ja": "何よりも、日本が交渉材料として扱われることは避けねばならない。米中が日本の利益に触れる静かな了解に達するなら、東京は早い段階でそれを知る必要がある。同盟の意義は驚きではなく定期的な協議にあり、高市氏はその約束を平易な言葉で求めるべきである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "overcapacity",
+          "m": "過剰生産能力"
+        },
+        {
+          "w": "export restriction",
+          "m": "輸出規制"
+        },
+        {
+          "w": "scramble",
+          "m": "慌てて動く、奔走する"
+        },
+        {
+          "w": "grievance",
+          "m": "不満、不平"
+        },
+        {
+          "w": "rules-based order",
+          "m": "ルールに基づく秩序"
+        },
+        {
+          "w": "bilateral",
+          "m": "二国間の"
+        },
+        {
+          "w": "at odds",
+          "m": "対立して"
+        },
+        {
+          "w": "advanced semiconductor",
+          "m": "先端半導体"
+        },
+        {
+          "w": "bargaining chip",
+          "m": "交渉材料"
+        },
+        {
+          "w": "carry weight",
+          "m": "重みを持つ"
+        }
+      ]
+    },
+    {
+      "heading_en": "The Problem at Home",
+      "heading_ja": "足元の課題",
+      "paragraphs": [
+        {
+          "en": "Her position abroad is only as strong as her position at home. On Friday she announced a defense plan worth sixty-six point three trillion yen over five years, a record. Yet she postponed the question of how to pay for it, and that silence will not go unnoticed in Washington or in Tokyo.",
+          "ja": "海外での立場は、国内での立場の強さに左右される。金曜日、高市氏は5年間で66兆3000億円という過去最大の防衛計画を発表した。しかし、その財源をどうするかという問いは先送りした。この沈黙は、ワシントンでも東京でも見過ごされないだろう。"
+        },
+        {
+          "en": "Allies tend to welcome bigger defense budgets, and Mr. Trump has often urged Japan to spend more. But a promise is only credible when the funding is clear. If taxes are the likely answer, the prime minister should say so soon and explain it to voters, rather than let the matter drift.",
+          "ja": "同盟国は防衛予算の増額を歓迎する傾向があり、トランプ氏もたびたび日本にもっと支出するよう促してきた。しかし約束が信頼されるのは、財源が明確なときだけである。増税が有力な答えなら、首相は問題を漂流させず、早めにそう述べて有権者に説明すべきだ。"
+        },
+        {
+          "en": "The political arithmetic is difficult. Her coalition lacks a majority in the Upper House, and the Diet session has been extended by eleven days because the government's top priorities have not yet passed. A leader who must bargain for votes at home has less room to make bold promises abroad.",
+          "ja": "政治の計算は厳しい。連立与党は参議院で過半数を持たず、政府の最優先課題がまだ成立していないため、国会会期は11日間延長された。国内で票の取りまとめに苦労する指導者には、海外で大胆な約束をする余地が小さい。"
+        },
+        {
+          "en": "Relations with Beijing add another burden. At the Shenzhen summit last month, Japan and China failed to hold a formal meeting, and tension has lingered since. Ms. Takaichi says she will keep to the four basic political documents between the two countries. That steady language is wise, and she should keep repeating it.",
+          "ja": "対中関係はさらなる負担となる。先月の深圳での会議で日中は正式な会談を持てず、緊張はその後も尾を引いている。高市氏は両国間の四つの基本的な政治文書を守ると述べている。この安定した言葉遣いは賢明であり、繰り返し発信し続けるべきである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "record",
+          "m": "過去最大の、記録的な"
+        },
+        {
+          "w": "postpone",
+          "m": "先送りする、延期する"
+        },
+        {
+          "w": "go unnoticed",
+          "m": "見過ごされる"
+        },
+        {
+          "w": "credible",
+          "m": "信頼できる"
+        },
+        {
+          "w": "urge A to do",
+          "m": "Aに〜するよう促す"
+        },
+        {
+          "w": "drift",
+          "m": "漂流する、成り行きに任せる"
+        },
+        {
+          "w": "arithmetic",
+          "m": "計算、数の勘定"
+        },
+        {
+          "w": "coalition",
+          "m": "連立"
+        },
+        {
+          "w": "linger",
+          "m": "長引く、尾を引く"
+        },
+        {
+          "w": "burden",
+          "m": "負担"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Success Looks Like",
+      "heading_ja": "成功の条件",
+      "paragraphs": [
+        {
+          "en": "Success in Miami should be measured modestly. A long, warm photograph with Mr. Trump is not the goal. A short, honest conversation that leaves both leaders with a shared understanding of China, and of what Japan will and will not accept, would already be a solid achievement.",
+          "ja": "マイアミでの成功は控えめに測るべきである。トランプ氏との長く温かな記念写真が目標ではない。両首脳が中国についての共通認識と、日本が何を受け入れ何を受け入れないかを共有できる短く率直な会話こそが、十分に確かな成果である。"
+        },
+        {
+          "en": "Japan should also look beyond the bilateral track. Many countries share its worries about overcapacity and export controls, including Europe, Australia, India and Southeast Asian states. By building a wider group around practical rules, Tokyo can influence outcomes even when two giants hold the main stage.",
+          "ja": "日本は二国間の枠組みの外にも目を向けるべきだ。過剰生産能力や輸出規制への懸念は、欧州、オーストラリア、インド、東南アジア諸国など多くの国が共有している。実務的なルールを軸により広い輪をつくれば、二つの大国が主役の座を占めていても、東京は結果に影響を及ぼせる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "shared understanding",
+          "m": "共通認識"
+        },
+        {
+          "w": "solid achievement",
+          "m": "確かな成果"
+        },
+        {
+          "w": "look beyond",
+          "m": "〜の先に目を向ける"
+        },
+        {
+          "w": "bilateral track",
+          "m": "二国間の枠組み"
+        },
+        {
+          "w": "practical",
+          "m": "実務的な、実用的な"
+        },
+        {
+          "w": "hold the main stage",
+          "m": "主役の座を占める"
+        },
+        {
+          "w": "brief reporters",
+          "m": "記者団に説明する"
+        },
+        {
+          "w": "fall short",
+          "m": "及ばない、不十分に終わる"
+        }
+      ]
+    }
+  ]
+}
