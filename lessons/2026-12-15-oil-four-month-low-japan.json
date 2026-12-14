@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "series_en": "Economy & Business 6",
+  "series_ja": "経済・ビジネス 6",
+  "track": "38",
+  "title_en": "Oil falls to a four-month low on hopes of peace, and Japan should save the windfall rather than spend it",
+  "subtitle_en": "Political shifts in Washington and Jerusalem pushed crude down, but a weak yen and fragile hopes mean Tokyo must use the breathing room to prepare",
+  "title_ja": "原油は和平期待で4か月ぶりの安値に。日本はこの余禄を使い切らず、備えに回すべきだ",
+  "subtitle_ja": "ワシントンとエルサレムの政治の変化が原油を押し下げたが、円安と脆い期待を考えれば、東京はこの余裕を備えに生かさねばならない",
+  "source_en": "Original text based on reports from Reuters, Financial Times, Yahoo Finance and Fox Business, Dec. 2026",
+  "date_ja": "2026年12月15日作成",
+  "start_page": 14,
+  "voice": "Samantha",
+  "rate": 145,
+  "pause_sec": 1.0,
+  "engine": "openai",
+  "openai_voice": "cedar"
+ },
+ "sections": [
+  {
+   "heading_en": "",
+   "heading_ja": "",
+   "paragraphs": [
+    {
+     "en": "Oil fell sharply on Friday, and for a few hours the news felt like a gift. Brent crude settled near eighty-five dollars a barrel, down about six percent in a single day and the lowest level in four months. For a country that buys almost all of its energy abroad, that deserves close attention.",
+     "ja": "金曜日、原油が急落し、数時間のあいだ、このニュースは贈り物のように感じられた。北海ブレント原油は1バレル85ドル近くで取引を終え、1日で約6%下落し、4か月ぶりの安値となった。エネルギーのほとんどを海外から買う国にとって、これは注目に値する。"
+    },
+    {
+     "en": "The cause was politics, not supply. In Washington, the House of Representatives voted two hundred thirteen to two hundred eight to direct the president to end the war with Iran unless Congress approves it. In Jerusalem, Gadi Eisenkot took over from Benjamin Netanyahu as prime minister.",
+     "ja": "原因は供給ではなく政治だった。ワシントンでは、下院が213対208で、議会が承認しない限りイランとの戦争を終わらせるよう大統領に求める決議を可決した。エルサレムでは、ガディ・アイゼンコット氏がベンヤミン・ネタニヤフ氏から首相の座を引き継いだ。"
+    },
+    {
+     "en": "The reaction spread quickly beyond the oil market. Airline shares jumped, with United Airlines gaining nearly eleven percent in one session, while Delta and Southwest each rose close to seven percent. Cheaper fuel is the largest single cost for carriers.",
+     "ja": "反応は原油市場の外へすぐに広がった。航空株は急騰し、ユナイテッド航空は1日で11%近く上がり、デルタとサウスウエストもそれぞれ7%近く上昇した。燃料費は航空会社にとって最大の単独コストであり。"
+    },
+    {
+     "en": "Yet the good mood did not last. On Monday, prices bounced back by about one percent after reports of new Houthi attacks on facilities in Saudi Arabia. The market had given its verdict on Friday, and it took only one weekend to remind everyone that the verdict was not final.",
+     "ja": "しかし、好ましい空気は長く続かなかった。月曜日には、フーシ派がサウジアラビアの施設を新たに攻撃したとの報道を受け、価格は約1%反発した。市場は金曜日に評決を下したが、その評決が最終ではないことを、わずか1回の週末が思い出させた。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "settle at",
+     "m": "〜で取引を終える"
+    },
+    {
+     "w": "crude",
+     "m": "原油"
+    },
+    {
+     "w": "a barrel",
+     "m": "1バレルあたり"
+    },
+    {
+     "w": "direct A to do",
+     "m": "Aに〜するよう指示する"
+    },
+    {
+     "w": "take over from",
+     "m": "〜から引き継ぐ"
+    },
+    {
+     "w": "trader",
+     "m": "トレーダー、市場関係者"
+    },
+    {
+     "w": "carrier",
+     "m": "航空会社、運送会社"
+    },
+    {
+     "w": "bounce back",
+     "m": "反発する"
+    },
+    {
+     "w": "verdict",
+     "m": "評決、判断"
+    },
+    {
+     "w": "hint of",
+     "m": "〜の兆し"
+    }
+   ]
+  },
+  {
+   "heading_en": "Why Japan has more at stake",
+   "heading_ja": "なぜ日本の利害は大きいのか",
+   "paragraphs": [
+    {
+     "en": "Japan has few energy resources of its own and depends on the Middle East for most of its crude oil. Every shift in the price of a barrel reaches Japanese households through gasoline, heating oil, electricity and the cost of nearly everything moved by truck or ship.",
+     "ja": "日本は自前のエネルギー資源に乏しく、原油の大半を中東に頼っている。1バレルの価格が動くたびに、その影響はガソリン、灯油、電気料金、そしてトラックや船で運ばれるほぼすべてのものの値段を通じて、日本の家庭に届く。"
+    },
+    {
+     "en": "In normal times, a four-month low would be welcome news for the government. Lower fuel costs ease pressure on families and small firms, and they help the Bank of Japan, which has been worried that rising prices might squeeze spending.",
+     "ja": "通常の時期であれば、4か月ぶりの安値は政府にとって歓迎すべき知らせだ。燃料費の低下は家計や中小企業の負担を和らげ、物価上昇が消費を圧迫することを懸念してきた日本銀行にとっても助けになる。"
+    },
+    {
+     "en": "But the yen complicates the picture. After the Federal Reserve raised its rate by a quarter point last week and signaled more increases next year, the dollar climbed to about one hundred sixty-two yen. A weak yen makes every imported barrel more expensive, and it can cancel the savings from falling oil.",
+     "ja": "だが、円が事態を複雑にしている。米連邦準備制度理事会が先週、0.25ポイントの利上げを行い、来年もさらに引き上げる姿勢を示したことで、ドルは約162円まで上昇した。円安は輸入する1バレルごとの値段を押し上げ、原油安による節約分を打ち消しかねない。"
+    },
+    {
+     "en": "That is why the timing matters. The Bank of Japan meets this Thursday and Friday, and most economists expect it to lift its policy rate from one and a quarter percent to one and a half percent. Falling oil makes that decision easier to defend, but it does not make it unnecessary.",
+     "ja": "だからこそ時期が重要になる。日銀は今週木曜日と金曜日に会合を開き、多くのエコノミストは政策金利を1.25%から1.5%へ引き上げると予想している。原油安はこの判断を擁護しやすくするが、判断を不要にするわけではない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "at stake",
+     "m": "危うくなって、懸かって"
+    },
+    {
+     "w": "household",
+     "m": "家庭、世帯"
+    },
+    {
+     "w": "heating oil",
+     "m": "灯油"
+    },
+    {
+     "w": "ease pressure on",
+     "m": "〜への圧力を和らげる"
+    },
+    {
+     "w": "squeeze",
+     "m": "圧迫する"
+    },
+    {
+     "w": "breathing room",
+     "m": "余裕、息つく間"
+    },
+    {
+     "w": "complicate",
+     "m": "複雑にする"
+    },
+    {
+     "w": "signal",
+     "m": "示唆する、合図する"
+    },
+    {
+     "w": "cancel",
+     "m": "打ち消す"
+    },
+    {
+     "w": "policy rate",
+     "m": "政策金利"
+    },
+    {
+     "w": "defend",
+     "m": "擁護する、正当化する"
+    }
+   ]
+  },
+  {
+   "heading_en": "A rally built on hope",
+   "heading_ja": "希望に支えられた上昇",
+   "paragraphs": [
+    {
+     "en": "Investors should be careful about celebrating too soon. Oil prices that move on political headlines can turn just as fast in the other direction. If talks stall, or if attacks on Gulf facilities continue, the relief that lifted airlines and calmed energy buyers could disappear within days.",
+     "ja": "投資家は、早まって祝うことに慎重であるべきだ。政治の見出しで動く原油価格は、同じ速さで逆方向にも転じうる。協議が行き詰まったり、湾岸の施設への攻撃が続いたりすれば、航空株を押し上げ、エネルギーの買い手を落ち着かせた安堵感は、数日で消えかねない。"
+    },
+    {
+     "en": "The International Energy Agency offered a useful warning. It now expects a much smaller surplus of oil in 2027, cutting its estimate by more than a third, because the Iran war and Russia's war in Ukraine make future supply harder to predict.",
+     "ja": "国際エネルギー機関は有益な警告を発した。同機関は、イラン戦争とロシアのウクライナ侵攻のせいで将来の供給が読みにくくなったとして、2027年の石油の供給過剰幅の見通しを3分の1以上引き下げた。"
+    },
+    {
+     "en": "Stock markets also remind us that cheaper oil is not a cure for everything. Wall Street had its second worst week of the year, with the broad market index down more than three percent, as worries about inflation and the cost of financing artificial intelligence outweighed the good news from energy.",
+     "ja": "株式市場もまた、原油安がすべてを癒やす薬ではないことを教えてくれる。ウォール街は今年2番目に悪い週となり、主要株価指数は3%以上下げた。インフレへの懸念と人工知能の資金調達コストへの不安が、エネルギー面の好材料を上回ったのである。"
+    },
+    {
+     "en": "The lesson is that markets are weighing several fears at once. Peace in the Middle East would lift one burden, but higher interest rates, stubborn prices and doubts about technology spending remain. A single falling number cannot carry the whole economy on its back.",
+     "ja": "教訓は、市場が複数の不安を同時に天秤にかけているということだ。中東の和平は一つの重荷を取り除くだろうが、金利の上昇、しぶとい物価、そしてテクノロジー投資への疑念は残る。一つの下がる数字だけで、経済全体を背負うことはできない。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "rally",
+     "m": "上昇、反発"
+    },
+    {
+     "w": "stall",
+     "m": "行き詰まる"
+    },
+    {
+     "w": "relief",
+     "m": "安堵、緩和"
+    },
+    {
+     "w": "surplus",
+     "m": "余剰、供給過剰"
+    },
+    {
+     "w": "agency",
+     "m": "機関"
+    },
+    {
+     "w": "estimate",
+     "m": "見積もり、推計"
+    },
+    {
+     "w": "aggression",
+     "m": "侵略"
+    },
+    {
+     "w": "cure for",
+     "m": "〜の治療薬"
+    },
+    {
+     "w": "outweigh",
+     "m": "〜を上回る"
+    },
+    {
+     "w": "weigh",
+     "m": "天秤にかける、比較検討する"
+    },
+    {
+     "w": "stubborn",
+     "m": "頑固な、なかなか収まらない"
+    }
+   ]
+  },
+  {
+   "heading_en": "What Tokyo should do now",
+   "heading_ja": "東京は今何をすべきか",
+   "paragraphs": [
+    {
+     "en": "Tokyo should treat this moment as a chance to prepare, not a reason to relax. The government can use lower prices to rebuild stocks, extend long term supply contracts and diversify suppliers, rather than rushing to end support that families may still need this winter.",
+     "ja": "東京は、この局面を気を緩める理由ではなく、備えるための好機と捉えるべきだ。政府は価格の低下を利用して備蓄を積み増し、長期の供給契約を延ばし、調達先を分散できる。この冬も家庭に必要かもしれない支援を、あわてて打ち切るべきではない。"
+    },
+    {
+     "en": "Officials should also resist the temptation to take credit for a drop they did not cause. Subsidies that hold down gasoline prices are expensive, and they weaken the signal that high prices send. As oil falls, the government should plan an orderly exit from them rather than a sudden one.",
+     "ja": "当局者は、自分たちが起こしたわけではない値下がりの手柄を取りたくなる誘惑にも抗うべきだ。ガソリン価格を抑える補助金は高くつき、高値が発する節約の信号を弱めてしまう。原油が下がるなか、政府は補助金からの急な撤退ではなく、秩序ある出口を計画すべきである。"
+    },
+    {
+     "en": "Above all, Japan needs an economy that is less exposed to the next shock. Faster investment in renewable power, nuclear restarts that meet safety standards, and more efficient factories will do more for households than any single week of cheap crude. A wise country uses a gift to build something lasting.",
+     "ja": "何よりも、日本には次の衝撃にさらされにくい経済が必要だ。再生可能エネルギーへの投資加速、安全基準を満たす原発の再稼働、より効率的な工場は、安い原油の1週間よりも家計に大きく貢献する。賢い国は、贈り物を使って長続きするものを築く。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "treat A as B",
+     "m": "AをBと捉える"
+    },
+    {
+     "w": "stocks",
+     "m": "備蓄、在庫"
+    },
+    {
+     "w": "diversify",
+     "m": "多様化する、分散する"
+    },
+    {
+     "w": "resist the temptation",
+     "m": "誘惑に抗う"
+    },
+    {
+     "w": "take credit for",
+     "m": "〜の手柄を取る"
+    },
+    {
+     "w": "subsidy",
+     "m": "補助金"
+    },
+    {
+     "w": "hold down",
+     "m": "抑える"
+    },
+    {
+     "w": "orderly",
+     "m": "秩序ある"
+    },
+    {
+     "w": "exposed to",
+     "m": "〜にさらされた"
+    },
+    {
+     "w": "renewable",
+     "m": "再生可能な"
+    },
+    {
+     "w": "lasting",
+     "m": "長続きする"
+    }
+   ]
+  }
+ ]
+}
