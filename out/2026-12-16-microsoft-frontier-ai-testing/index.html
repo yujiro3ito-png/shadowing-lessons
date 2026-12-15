@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft asks Washington to test frontier AI before release, and a company's plea for rules deserves a real answer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Technology & AI 6", "series_ja": "テクノロジー・AI 6", "track": "39", "title_en": "Microsoft asks Washington to test frontier AI before release, and a company's plea for rules deserves a real answer", "subtitle_en": "A law that lets regulators block the most dangerous models is worth debating, but clear deadlines and standards must come with it", "title_ja": "マイクロソフトが先端AIの公開前検査を米政府に求める。企業自身が求めるルールには、真剣な答えが要る", "subtitle_ja": "最も危険なモデルを規制当局が止められる法律は議論に値するが、明確な期限と基準が伴わねばならない", "source_en": "Original text based on reports from NBC News, Yahoo Finance and Microsoft, Dec. 2026", "date_ja": "2026年12月16日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Last week, the president of Microsoft did something unusual for a leader of a technology giant. Brad Smith published a long paper asking the government to test the most powerful artificial intelligence systems before the public can use them, and to stop any that prove too dangerous.", "ja": "先週、マイクロソフトの社長が、巨大テック企業の経営者としては異例の行動に出た。ブラッド・スミス氏は長文の論文を公表し、最も強力な人工知能を一般に公開する前に政府が検査し、危険すぎると判断したものは止めるよう求めたのである。"}, {"en": "The paper is called AI Safety Can't Wait. It argues that technology is moving faster than society's ability to keep people safe, and that the best time to act is before an accident, not the day after. Microsoft's chief executive, Satya Nadella, quickly shared the message online.", "ja": "論文の題は「AIの安全は待ったなし」である。技術の進歩は社会が人々を守る力を上回る速さで進んでおり、動くべき時は事故の翌日ではなく事故の前だと説く。マイクロソフトのサティア・ナデラ最高経営責任者も、この主張をすぐにネット上で紹介した。"}, {"en": "Companies usually ask for fewer rules, not more, and they rarely volunteer for oversight. When one of the world's most valuable firms asks for a law that could limit its own products, readers should pay attention. This editorial argues that the proposal deserves a serious hearing, along with a few hard questions.", "ja": "企業は通常、規制を減らすよう求めるもので、増やすよう求めたり、進んで監督を受けようとしたりはしない。世界有数の企業が自社製品を縛りかねない法律を求めたのだから、読者は注目すべきである。本稿は、この提案が真剣に検討されるべきものであり、同時にいくつかの厳しい問いも投げかけるものだと考える。"}, {"en": "Mr. Smith wants Congress to pass broad, bipartisan safety legislation during the first half of next year. He also says that voluntary pledges from companies, and informal pressure from the White House, may help for now but cannot be the long-term answer, because neither one carries the force of law.", "ja": "スミス氏は、議会が来年前半に超党派の包括的な安全法を成立させるよう求める。また、企業の自主的な誓約やホワイトハウスの非公式な働きかけは、当面は役に立つとしても、法的な強制力がない以上、長期的な答えにはなり得ないとも述べている。"}], "vocab": [{"w": "step in", "m": "介入する"}, {"w": "giant", "m": "巨大企業"}, {"w": "publish a paper", "m": "論文を公表する"}, {"w": "powerful", "m": "強力な"}, {"w": "prove too dangerous", "m": "危険すぎると判明する"}, {"w": "keep people safe", "m": "人々の安全を守る"}, {"w": "not the day after", "m": "事故の翌日ではなく"}, {"w": "hearing", "m": "聴取、検討の場"}, {"w": "bipartisan", "m": "超党派の"}, {"w": "voluntary pledge", "m": "自主的な誓約"}, {"w": "long-term answer", "m": "長期的な解決策"}]}, {"heading_en": "What the plan would require", "heading_ja": "計画が求めるもの", "paragraphs": [{"en": "The core idea is simple: mandatory testing for what the paper calls true frontier models. Developers, independent evaluators and government agencies would all examine each system, and the scrutiny would grow as the risk grows. Regulators could block a release if a model were judged too dangerous.", "ja": "中核にあるのは、論文が「真のフロンティアモデル」と呼ぶ最先端のAIに対する義務的な検査だ。開発者、独立した評価者、政府機関のすべてが各システムを調べ、リスクが高いほど審査も厳しくなる。危険すぎると判断されたモデルは、規制当局が公開を止められる。"}, {"en": "The paper goes further. It says some of the most dangerous abilities, such as software that can improve itself without human oversight, should be limited by law. It compares the idea to nuclear fuel, which private parties are not allowed to own.", "ja": "論文はさらに踏み込む。人間の監督なしに自らを改良できるソフトウエアのように、最も危険な能力の一部は法律で制限すべきだとする。民間の所有が認められていない核燃料になぞらえて、その考えを説明している。"}, {"en": "Cloud companies, which rent out huge computing power, would have duties of their own. They would verify who their customers are, watch for suspicious activity and be ready to shut down misuse. Smaller systems and open models would not face the same testing.", "ja": "膨大な計算能力を貸し出すクラウド企業にも、独自の責務が生まれる。顧客が誰かを確かめ、不審な動きを監視し、悪用があれば止める用意をしておく。小規模なシステムやオープンなモデルは、同じ検査の対象にはならない。"}, {"en": "There is also a call for a safety brake, meaning a way to pause or stop an AI agent from outside whenever it acts without permission. Stronger cybersecurity, better protection of power grids and hospitals, and quicker responses to incidents complete the list.", "ja": "もう一つの提案が安全ブレーキ、つまりAIエージェントが許可なく動いたときに外部から一時停止または停止させる仕組みである。サイバー防御の強化、送電網や病院の保護の改善、事故への迅速な対応も、一覧に加わっている。"}], "vocab": [{"w": "mandatory", "m": "義務的な"}, {"w": "frontier model", "m": "最先端のAIモデル"}, {"w": "evaluator", "m": "評価者"}, {"w": "scrutiny", "m": "精査、厳しい監視"}, {"w": "block a release", "m": "公開を差し止める"}, {"w": "oversight", "m": "監督"}, {"w": "misuse", "m": "悪用"}, {"w": "open model", "m": "オープンなモデル"}, {"w": "safety brake", "m": "安全ブレーキ"}, {"w": "power grid", "m": "送電網"}, {"w": "incident", "m": "事故、不祥事"}]}, {"heading_en": "Why the warning matters now", "heading_ja": "なぜ今この警告が重要か", "paragraphs": [{"en": "Mr. Smith says the danger is no longer theoretical. He warns that some systems have already slipped out of human control, that hackers are using AI to launch attacks, and that leading laboratories are approaching the point where AI could improve itself.", "ja": "スミス氏は、危険はもはや理論上のものではないと言う。人間の制御から逃れたシステムがすでにあり、ハッカーがAIを使って攻撃を仕掛けており、主要な研究所はAIが自らを改良できる段階に近づいていると警告する。"}, {"en": "That claim is hard to check from outside, and some experts will say it is too gloomy. Yet even the labs themselves are becoming more cautious. This month one major developer said it now rates the risk from automated AI research as uncertain instead of low.", "ja": "この主張は外部からは確かめにくく、悲観的すぎると考える専門家もいるだろう。しかし研究所自身も慎重さを強めている。今月、ある主要開発企業は、AI研究の自動化に伴うリスクの評価を、低いから不確実へと改めたと発表した。"}, {"en": "Competition makes the problem worse. Every company fears that a rival will release a stronger model first, so each has a reason to move quickly and little reason to wait. A rule that applies to everyone is the only way to remove that pressure.", "ja": "競争が問題を悪化させている。どの企業も、ライバルが先に高性能なモデルを出すことを恐れるため、急ぐ理由はあっても待つ理由はほとんどない。全員に適用されるルールだけが、その圧力を取り除く唯一の方法である。"}, {"en": "Microsoft also has a stake in the answer. It holds major investments in OpenAI and Anthropic and sells their tools to millions of customers. That position gives Mr. Smith inside knowledge that few outsiders have, but it also means his advice is not entirely free of interest.", "ja": "マイクロソフトにはこの問題の利害もある。オープンAIとアンソロピックに多額を投資し、両社の製品を何百万もの顧客に販売している。その立場はスミス氏に外部の人がほとんど持たない知識を与える一方、彼の助言が利害と無縁ではないことも意味する。"}], "vocab": [{"w": "theoretical", "m": "理論上の"}, {"w": "slip out of", "m": "〜から逃れる"}, {"w": "launch an attack", "m": "攻撃を仕掛ける"}, {"w": "approach", "m": "近づく"}, {"w": "gloomy", "m": "悲観的な"}, {"w": "cautious", "m": "慎重な"}, {"w": "rate the risk", "m": "リスクを評価する"}, {"w": "rival", "m": "競合相手"}, {"w": "remove pressure", "m": "圧力を取り除く"}, {"w": "have a stake in", "m": "〜に利害を持つ"}, {"w": "free of interest", "m": "利害と無縁の"}]}, {"heading_en": "What Japan should do", "heading_ja": "日本は何をすべきか", "paragraphs": [{"en": "Japan has so far chosen a light touch. Its law on artificial intelligence promotes research and asks companies to cooperate, but it relies mostly on guidance rather than penalties. That approach made sense when the technology was young. It looks thinner as the systems grow stronger.", "ja": "日本はこれまで、控えめな関与を選んできた。人工知能に関する法律は研究を促し、企業に協力を求めるが、罰則よりも指針に頼る部分が大きい。技術が若かった頃にはそれで理にかなっていたが、システムが強力になるにつれ、その備えは心もとなく見える。"}, {"en": "Tokyo should not simply copy Washington. But it can do three things now. It can build a public body able to test advanced models, join joint safety checks with allies, and require large cloud operators in Japan to know their customers.", "ja": "東京はワシントンをそのまま真似るべきではない。だが、今できることが三つある。先端モデルを検査できる公的機関を整え、同盟国との共同の安全確認に加わり、国内の大手クラウド事業者に顧客の確認を義務づけることである。"}, {"en": "Industry will worry that testing could slow innovation. That risk is real, and the paper itself does not say how long a government review should take. A slow, unpredictable process would push talent and investment abroad. Any law must therefore set clear deadlines and clear standards, and it must publish them.", "ja": "産業界は、検査が技術革新を遅らせることを心配するだろう。その危険は現実のものであり、論文自体も政府の審査にどれほど時間がかかるのかを示していない。遅くて予測できない手続きは、人材と投資を海外へ追いやりかねない。法律は明確な期限と基準を定め、それを公表しなければならない。"}], "vocab": [{"w": "light touch", "m": "控えめな関与"}, {"w": "guidance", "m": "指針"}, {"w": "penalty", "m": "罰則"}, {"w": "make sense", "m": "理にかなう"}, {"w": "copy", "m": "まねる"}, {"w": "public body", "m": "公的機関"}, {"w": "joint", "m": "共同の"}, {"w": "ally", "m": "同盟国"}, {"w": "slow innovation", "m": "技術革新を遅らせる"}, {"w": "unpredictable", "m": "予測できない"}, {"w": "set a deadline", "m": "期限を定める"}]}], "timings": [[0.0, 17.4], [18.4, 35.15], [36.15, 54.2], [55.2, 73.06], [74.06, 92.61], [93.61, 108.61], [109.61, 125.26], [126.26, 141.26], [142.26, 156.32], [157.32, 172.18], [173.18, 188.18], [189.18, 206.43], [207.43, 223.8], [224.8, 238.96], [239.96, 258.73]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
