@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "series_en": "Science & Environment 5",
+    "series_ja": "科学・環境 5",
+    "track": "40",
+    "title_en": "Japan's Mio joins Europe at Mercury, and a mission built on patience deserves our continued support",
+    "subtitle_en": "Despite a delay and a software fault, two orbiters now circle the smallest planet, and the real discoveries are still ahead",
+    "title_ja": "日本の「みお」が欧州とともに水星へ。忍耐の上に築かれた計画に、変わらぬ支援を",
+    "subtitle_ja": "遅れとソフトウェアの不具合を乗り越え、二機が最小の惑星を周回し始めた。本当の発見はこれからである",
+    "source_en": "Original text based on reports from ESA, Eos and DLR, Dec. 2026",
+    "date_ja": "2026年12月17日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Late on the night of the ninth of December, engineers in Germany and Japan waited for a faint signal from a point more than eight thousand kilometers above Mercury. When it came, a spacecraft built in Japan had begun its own life at the smallest planet of the solar system.",
+          "ja": "12月9日の深夜、ドイツと日本の技術者たちは、水星の上空8000キロ余りの一点から届く微弱な信号を待っていた。それが届いたとき、日本で造られた探査機は、太陽系で最も小さな惑星で自らの活動を始めたのである。"
+        },
+        {
+          "en": "The mission is called BepiColombo, a joint project of the European Space Agency and the Japan Aerospace Exploration Agency. Its two orbiters separated from each other in orbit, making this the first time that two spacecraft will study Mercury at the same time.",
+          "ja": "この計画はベピコロンボと呼ばれ、欧州宇宙機関と宇宙航空研究開発機構の共同事業である。二つの探査機は軌道上で切り離され、二機が同時に水星を調べるのは史上初となる。"
+        },
+        {
+          "en": "The journey took far longer than anyone first hoped. The probe left Earth in October 2018 and spent about eight years crossing space, using nine flybys of Earth, Venus and Mercury to shed speed. Each pass was a lesson in patience for the teams who built it.",
+          "ja": "旅路は当初の想定よりはるかに長くなった。探査機は2018年10月に地球を離れ、約8年かけて宇宙を渡り、地球、金星、水星の計9回のスイングバイで速度を落としてきた。一回ごとの通過が、造った人々には忍耐の学びだった。"
+        },
+        {
+          "en": "Setbacks followed it all the way. A thruster problem in 2024 forced a new flight plan and pushed the arrival back by almost a year. In November, a software fault then cut short a critical engine burn, leaving the spacecraft in a wider orbit than planned.",
+          "ja": "困難は道中ずっとつきまとった。2024年にはスラスターの不具合で飛行計画が改められ、到着は1年近く遅れた。さらに11月にはソフトウェアの不具合で重要なエンジン噴射が途中で終わり、探査機は予定より広い軌道に入った。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "separate from",
+          "m": "〜から切り離される"
+        },
+        {
+          "w": "orbiter",
+          "m": "周回探査機"
+        },
+        {
+          "w": "flyby",
+          "m": "接近通過"
+        },
+        {
+          "w": "shed speed",
+          "m": "速度を落とす"
+        },
+        {
+          "w": "setback",
+          "m": "つまずき、後退"
+        },
+        {
+          "w": "thruster",
+          "m": "推進装置"
+        },
+        {
+          "w": "push back",
+          "m": "延期する"
+        },
+        {
+          "w": "fault",
+          "m": "不具合、故障"
+        },
+        {
+          "w": "critical",
+          "m": "重大な、決定的な"
+        },
+        {
+          "w": "wider orbit",
+          "m": "より広い軌道"
+        },
+        {
+          "w": "joint project",
+          "m": "共同事業"
+        },
+        {
+          "w": "faint",
+          "m": "かすかな"
+        }
+      ]
+    },
+    {
+      "heading_en": "A rescue by careful planning",
+      "heading_ja": "慎重な計画が救った",
+      "paragraphs": [
+        {
+          "en": "Rather than panic, the controllers redrew the route. They worked out a path that needed no extra engine burns and still delivered the Japanese orbiter, called Mio, to its target. The last small adjustment was completed on the seventh of December, two days ahead of the separation.",
+          "ja": "管制チームは慌てず、航路を描き直した。追加の噴射を要せず、それでも日本の探査機「みお」を目標軌道に届ける道筋を見つけたのである。最後の小さな調整は、切り離しの2日前、12月7日に終わった。"
+        },
+        {
+          "en": "On the night itself, the first sign came from a shift in the radio signal, which suggested that Mio had been released. Within about forty minutes, Japanese ground stations heard from it directly. The European orbiter then spoke up after a planned reboot, and both craft proved healthy.",
+          "ja": "当夜、最初の兆候は電波の周波数の変化で、みおが放出されたことを示していた。約40分後には、日本の地上局が直接その声を捉えた。欧州の探査機も予定された再起動のあとに応答し、二機とも健全だと確認された。"
+        },
+        {
+          "en": "This outcome should be credited to discipline, not luck. Teams in two continents rehearsed their roles for years, and they had a plan for failure as well as success. Space agencies often say that good missions are built on good habits, and this one proved it.",
+          "ja": "この結果は幸運ではなく規律のたまものと言うべきだ。二つの大陸のチームが何年も役割を訓練し、成功だけでなく失敗への備えも持っていた。宇宙機関はよく、良い計画は良い習慣の上に築かれると言うが、今回それが証明された。"
+        },
+        {
+          "en": "Credit also belongs to the patient funding behind it. A project that takes more than twenty years from design to arrival cannot survive on enthusiasm alone. It needs governments willing to keep paying through delays, and a public willing to accept that science often moves slowly.",
+          "ja": "それを支えた粘り強い資金にも功績がある。設計から到着まで20年を超える計画は、熱意だけでは生き残れない。遅れの間も支出を続ける政府と、科学はしばしばゆっくり進むと受け入れる世論が要る。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "redraw",
+          "m": "描き直す"
+        },
+        {
+          "w": "controller",
+          "m": "管制官"
+        },
+        {
+          "w": "deliver to",
+          "m": "〜に届ける"
+        },
+        {
+          "w": "adjustment",
+          "m": "調整"
+        },
+        {
+          "w": "release",
+          "m": "放出する"
+        },
+        {
+          "w": "ground station",
+          "m": "地上局"
+        },
+        {
+          "w": "reboot",
+          "m": "再起動"
+        },
+        {
+          "w": "healthy",
+          "m": "健全な"
+        },
+        {
+          "w": "discipline",
+          "m": "規律"
+        },
+        {
+          "w": "rehearse",
+          "m": "予行演習する"
+        },
+        {
+          "w": "credit to",
+          "m": "〜の功績とする"
+        },
+        {
+          "w": "enthusiasm",
+          "m": "熱意"
+        }
+      ]
+    },
+    {
+      "heading_en": "Two spacecraft, two questions",
+      "heading_ja": "二つの探査機、二つの問い",
+      "paragraphs": [
+        {
+          "en": "The two orbiters have different jobs. The European craft will fly low and map the surface, study its chemistry, and search for water ice hidden in polar craters that never see sunlight. It will also measure the planet's gravity to learn what lies deep inside.",
+          "ja": "二つの探査機は役割が異なる。欧州の機体は低く飛んで表面を地図にし、その化学組成を調べ、日光の届かない極地のクレーターに隠れた水の氷を探す。さらに重力を測り、内部に何があるかを探る。"
+        },
+        {
+          "en": "Mio will stay farther out and study the space around the planet. Mercury has a magnetic field, which is surprising for such a small world, and nobody fully understands why. Mio will watch how the solar wind shapes that field, and which gases escape from the planet.",
+          "ja": "みおはより遠くにとどまり、惑星の周囲の空間を調べる。水星には磁場があり、これほど小さな天体としては意外だが、その理由を完全に理解した者はいない。みおは太陽風が磁場をどう形づくるか、どんな気体が逃げ出すかを観察する。"
+        },
+        {
+          "en": "It will also be the first spacecraft at Mercury that spins to keep itself steady. That design is a Japanese specialty, and it reflects decades of experience in building sturdy, efficient probes. Few nations can claim to have sent a spacecraft this far into the inner solar system.",
+          "ja": "みおは、自ら回転して姿勢を保つ初の水星探査機にもなる。この設計は日本の得意分野であり、頑丈で効率の良い探査機を造ってきた数十年の経験を映している。太陽系内側のこれほど奥へ探査機を送れる国は多くない。"
+        },
+        {
+          "en": "Flying two craft together matters because one can compare what happens close to the planet with what happens farther away, at the same moment. That is like having one doctor listen to the heart while another watches the patient's whole body.",
+          "ja": "二機を一緒に飛ばす意味は、惑星の近くで起きることと遠くで起きることを同じ瞬間に比べられる点にある。一人の医師が心臓の音を聞き、別の医師が患者の全身を見守るようなものだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "map",
+          "m": "地図にする、測図する"
+        },
+        {
+          "w": "polar crater",
+          "m": "極地のクレーター"
+        },
+        {
+          "w": "gravity",
+          "m": "重力"
+        },
+        {
+          "w": "magnetic field",
+          "m": "磁場"
+        },
+        {
+          "w": "solar wind",
+          "m": "太陽風"
+        },
+        {
+          "w": "escape from",
+          "m": "〜から逃げ出す"
+        },
+        {
+          "w": "spin",
+          "m": "回転する"
+        },
+        {
+          "w": "steady",
+          "m": "安定した"
+        },
+        {
+          "w": "sturdy",
+          "m": "頑丈な"
+        },
+        {
+          "w": "inner solar system",
+          "m": "太陽系内側"
+        },
+        {
+          "w": "compare",
+          "m": "比較する"
+        },
+        {
+          "w": "surprising",
+          "m": "意外な"
+        }
+      ]
+    },
+    {
+      "heading_en": "What comes next, and why it matters",
+      "heading_ja": "これから何が起き、なぜ重要か",
+      "paragraphs": [
+        {
+          "en": "The work is not finished. On the sixteenth of December, the European orbiter is scheduled to throw away the sunshield that protected Mio during the journey. Then it will spend about three months lowering itself into its final orbit, due in March.",
+          "ja": "仕事はまだ終わっていない。12月16日には、欧州の探査機が、航行中みおを守ってきた日よけを切り離す予定だ。その後、約3か月かけて最終軌道へ降り、到達は3月の見込みである。"
+        },
+        {
+          "en": "Real science is expected to begin in April, and the planned mission will last a year, with an extension possible after that. The heat there is extreme, and the Sun is far stronger than at Earth. Every month in orbit will test the hardware to its limits.",
+          "ja": "本格的な観測は4月に始まる見通しで、計画された運用期間は1年、その後の延長もありうる。現地は灼熱で、太陽は地球よりはるかに強い。軌道上の一か月一か月が、機器を限界まで試すことになる。"
+        },
+        {
+          "en": "Why should anyone care about a planet so small and so hot? One reason is that Mercury is a record of how rocky worlds form near a star. The lessons may help explain not only our own solar system but also the thousands of planets that astronomers have found around other suns.",
+          "ja": "なぜ、これほど小さく熱い惑星を気にかけるべきなのか。一つには、水星が恒星の近くで岩石惑星がどう生まれるかの記録だからだ。その教訓は、私たちの太陽系だけでなく、天文学者が他の恒星の周りに見つけた数千の惑星を説明する助けにもなりうる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "throw away",
+          "m": "切り離して捨てる"
+        },
+        {
+          "w": "sunshield",
+          "m": "日よけ"
+        },
+        {
+          "w": "final orbit",
+          "m": "最終軌道"
+        },
+        {
+          "w": "extension",
+          "m": "延長"
+        },
+        {
+          "w": "extreme",
+          "m": "極端な"
+        },
+        {
+          "w": "to its limits",
+          "m": "限界まで"
+        },
+        {
+          "w": "rocky world",
+          "m": "岩石惑星"
+        },
+        {
+          "w": "near a star",
+          "m": "恒星の近くで"
+        },
+        {
+          "w": "astronomer",
+          "m": "天文学者"
+        },
+        {
+          "w": "hardware",
+          "m": "機器"
+        },
+        {
+          "w": "on schedule",
+          "m": "予定どおりに"
+        },
+        {
+          "w": "lesson",
+          "m": "教訓"
+        }
+      ]
+    }
+  ]
+}
