@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "series_en": "Society & Culture 5",
+    "series_ja": "社会・文化 5",
+    "track": "41",
+    "title_en": "Japan's foreign population hits a record, and a nation that needs newcomers should say so plainly",
+    "subtitle_en": "With births still falling, the coming basic policy on foreign residents must offer clear rules, fair work and real support for families",
+    "title_ja": "外国人住民が過去最多に。新たな住民を必要とする国は、そのことを率直に語るべきだ",
+    "subtitle_ja": "出生数の減少が続くなか、まもなくまとまる基本方針は、明確な規則、公正な労働、家族への確かな支援を示さねばならない",
+    "source_en": "Original text based on reports from Nikkei, Kyodo and Anadolu Agency, Dec. 2026",
+    "date_ja": "2026年12月18日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Japan has reached a quiet milestone that few people planned for. At the end of June, more than four million two hundred eighty thousand foreign nationals were living in the country, the largest number ever recorded. In just six months, the total grew by almost four percent.",
+          "ja": "日本は、ほとんど誰も計画していなかった静かな節目に達した。6月末時点で、428万人を超える外国人が国内に暮らしており、過去最多となった。わずか半年で、総数は4％近く増えたのである。"
+        },
+        {
+          "en": "Behind the number are ordinary lives. They are the nurses who care for elderly parents, the welders in small factories, and the students who work late at convenience stores. Many came to fill jobs that Japanese employers could not fill, and they have become part of daily life in towns across the country.",
+          "ja": "数字の背後にあるのは、ごく普通の暮らしである。高齢の親を世話する看護師、小さな工場の溶接工、コンビニで夜遅くまで働く留学生たちだ。多くは日本の雇用主が埋められなかった仕事を担うために来日し、今や全国各地の町の日常の一部となっている。"
+        },
+        {
+          "en": "The largest groups come from China and Vietnam, followed by South Korea, the Philippines and Nepal. Nearly one million residents now hold permanent status. Others arrive as students, trainees or skilled workers. The mix is changing quickly, and so is the age of the people who are arriving.",
+          "ja": "最も多いのは中国とベトナムの出身者で、韓国、フィリピン、ネパールが続く。永住の資格を持つ人は100万人近くに達した。ほかに留学生、実習生、技能労働者として来る人もいる。構成は急速に変わりつつあり、来日する人々の年齢層も変化している。"
+        },
+        {
+          "en": "The government once expected foreign residents to rise slowly, by roughly one hundred sixty-five thousand a year. Reality has moved much faster. Foreign nationals could now make up one tenth of the population well before the date that planners had imagined only a few years ago.",
+          "ja": "政府はかつて、外国人住民の増加を年16万5000人程度の緩やかなものと見込んでいた。現実ははるかに速く動いている。外国人が人口の10分の1を占める時期は、数年前に計画担当者が想定した年よりもかなり早まる可能性がある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "milestone",
+          "m": "節目、画期的な出来事"
+        },
+        {
+          "w": "foreign national",
+          "m": "外国籍の人"
+        },
+        {
+          "w": "record",
+          "m": "記録的な、過去最高の"
+        },
+        {
+          "w": "fill a job",
+          "m": "職を埋める"
+        },
+        {
+          "w": "welder",
+          "m": "溶接工"
+        },
+        {
+          "w": "permanent status",
+          "m": "永住資格"
+        },
+        {
+          "w": "skilled worker",
+          "m": "技能労働者"
+        },
+        {
+          "w": "roughly",
+          "m": "おおよそ、約"
+        },
+        {
+          "w": "make up",
+          "m": "～を占める、構成する"
+        },
+        {
+          "w": "planner",
+          "m": "計画立案者"
+        },
+        {
+          "w": "well before",
+          "m": "よりずっと前に"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Shrinking Nation Needs Hands",
+      "heading_ja": "縮む国は働き手を必要とする",
+      "paragraphs": [
+        {
+          "en": "The reason is not hard to find. Japan recorded fewer than six hundred seventy-two thousand births among its own citizens last year, the lowest figure since records began in 1899. The fertility rate slipped to one point one four, far below the level needed to keep a population stable.",
+          "ja": "理由は探すまでもない。昨年、日本国籍者の出生数は67万2000人を下回り、1899年に統計を取り始めて以来の最低となった。合計特殊出生率は1.14に下がり、人口を安定させるのに必要な水準をはるかに下回っている。"
+        },
+        {
+          "en": "There was a flicker of hope this autumn. Births to Japanese citizens rose slightly in the first half of this year, the first such increase in eleven years. Yet deaths outnumbered births by more than four hundred thousand, and the ministry itself would not predict how the year will end.",
+          "ja": "この秋には、かすかな希望の光もあった。今年上半期の日本国籍者の出生数はわずかに増え、上半期としては11年ぶりの増加となった。だが死亡数は出生数を40万人以上上回り、厚生労働省自身も通年の見通しは示していない。"
+        },
+        {
+          "en": "Such arithmetic leaves little room for argument. Factories, farms, hospitals and care homes are already short of workers, and the shortage will deepen as the baby boomers grow older. Without newcomers, many local services would simply close, and some villages would lose their last bus.",
+          "ja": "この算術は、議論の余地をほとんど残さない。工場、農場、病院、介護施設はすでに人手が足りず、団塊世代が高齢になるにつれ不足は深まる。新たな住民がいなければ、多くの地域サービスは閉じ、最後のバスを失う村も出るだろう。"
+        },
+        {
+          "en": "Foreign families are also changing the nation's nurseries and classrooms. The number of foreign children under fifteen has risen by more than a third in five years, to nearly three hundred thousand. In some areas, they are helping to keep schools open that would otherwise have been shut.",
+          "ja": "外国人家庭は、国内の保育所や教室の姿も変えている。15歳未満の外国籍の子どもは5年間で3分の1以上増え、30万人に迫った。地域によっては、彼らのおかげで閉校を免れている学校もある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fertility rate",
+          "m": "出生率"
+        },
+        {
+          "w": "slip to",
+          "m": "～へ下がる"
+        },
+        {
+          "w": "flicker of hope",
+          "m": "かすかな希望"
+        },
+        {
+          "w": "outnumber",
+          "m": "～より数が多い"
+        },
+        {
+          "w": "arithmetic",
+          "m": "算術、数の計算"
+        },
+        {
+          "w": "short of",
+          "m": "～が不足して"
+        },
+        {
+          "w": "deepen",
+          "m": "深まる、深刻化する"
+        },
+        {
+          "w": "baby boomer",
+          "m": "団塊世代"
+        },
+        {
+          "w": "newcomer",
+          "m": "新参者、新たな住民"
+        },
+        {
+          "w": "nursery",
+          "m": "保育所"
+        },
+        {
+          "w": "otherwise",
+          "m": "そうでなければ"
+        }
+      ]
+    },
+    {
+      "heading_en": "The Politics of Welcome",
+      "heading_ja": "受け入れをめぐる政治",
+      "paragraphs": [
+        {
+          "en": "Yet the public mood is divided. Some voters worry about crime, housing costs and pressure on public services, and a few political voices have turned that worry into suspicion. Social media has amplified every incident, while the quiet contribution of most residents rarely makes the evening news.",
+          "ja": "しかし世論は割れている。犯罪や住宅費、公共サービスへの負担を心配する有権者がおり、その不安を疑心へと変える政治的な声もある。SNSはあらゆる出来事を増幅する一方、大多数の住民の静かな貢献が夜のニュースで取り上げられることはまれだ。"
+        },
+        {
+          "en": "Prime Minister Sanae Takaichi has tried to walk a narrow path. She says her party is not pursuing an immigration policy, and she rejects hatred of foreigners. At the same time, she has promised a basic policy on accepting foreign residents by the end of the fiscal year in March.",
+          "ja": "高市早苗首相は、狭い道を歩もうとしてきた。自民党は移民政策を進めているわけではないと述べ、同時に外国人への憎悪は退けている。そのうえで、3月の年度末までに、外国人住民の受け入れに関する基本方針をまとめると約束した。"
+        },
+        {
+          "en": "That promise is welcome, but the phrase deserves scrutiny. A country that depends on foreign workers while refusing to call itself a destination invites confusion. Newcomers need clear rules about visas, family reunification and pathways to permanent status, and employers need to know what the government expects of them.",
+          "ja": "この約束は歓迎できるが、言葉遣いは吟味に値する。外国人労働者に頼りながら、自らを目的地と呼ぶことを拒む国は、混乱を招く。新たに来る人々には、ビザ、家族の呼び寄せ、永住への道筋に関する明確な規則が必要であり、雇用主も政府が何を求めるのかを知る必要がある。"
+        },
+        {
+          "en": "Some members of her party call for a cap on arrivals. A cap may sound firm, but it is a blunt tool. Labor needs differ by region and industry, and a single number set in Tokyo cannot tell a rural hospital how many nurses it will be allowed to hire.",
+          "ja": "党内には、入国者数に上限を設けるよう求める声もある。上限は毅然として聞こえるが、粗雑な道具である。労働力の需要は地域や産業によって異なり、東京で決めた一つの数字では、地方の病院が何人の看護師を雇えるのかを教えられない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "amplify",
+          "m": "増幅する"
+        },
+        {
+          "w": "suspicion",
+          "m": "疑い、疑心"
+        },
+        {
+          "w": "walk a narrow path",
+          "m": "難しい道を慎重に進む"
+        },
+        {
+          "w": "pursue",
+          "m": "追求する"
+        },
+        {
+          "w": "fiscal year",
+          "m": "会計年度"
+        },
+        {
+          "w": "scrutiny",
+          "m": "精査、吟味"
+        },
+        {
+          "w": "destination",
+          "m": "目的地"
+        },
+        {
+          "w": "invite confusion",
+          "m": "混乱を招く"
+        },
+        {
+          "w": "family reunification",
+          "m": "家族の呼び寄せ"
+        },
+        {
+          "w": "cap",
+          "m": "上限"
+        },
+        {
+          "w": "blunt",
+          "m": "粗雑な、鈍い"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Japan Should Do Next",
+      "heading_ja": "日本が次に取るべき道",
+      "paragraphs": [
+        {
+          "en": "The first priority should be language and education. Children who cannot follow their lessons fall behind, and adults who cannot read official notices cannot take part in their communities. Funding for Japanese classes, interpreters and school support is a modest investment compared with the cost of social division later.",
+          "ja": "第一の優先課題は、言葉と教育であるべきだ。授業についていけない子どもは遅れ、公的な通知を読めない大人は地域に参加できない。日本語教室、通訳、学校支援への資金は、後に生じる社会の分断の代償に比べれば、ささやかな投資である。"
+        },
+        {
+          "en": "The second priority is fairness at work. Technical trainee programs have long been criticized for trapping people with abusive employers, and the reformed system must let workers change jobs and report wrongdoing without fear. A reputation for exploitation will drive the best workers to other countries, such as South Korea or Australia.",
+          "ja": "第二の優先課題は、職場での公正さだ。技能実習制度は、虐待的な雇用主のもとに人を縛り付けるとして長く批判されてきた。改革後の制度では、労働者が転職でき、不正を恐れずに訴えられなければならない。搾取の評判は、最良の働き手を韓国やオーストラリアなどほかの国へ向かわせる。"
+        },
+        {
+          "en": "Japan does not have to choose between control and openness. It can set honest targets, enforce its laws evenly and still treat newcomers as neighbors. The coming basic policy is a chance to say plainly what kind of society Japan wants to be, and to say it before the numbers decide for it.",
+          "ja": "日本は、管理と開放のどちらかを選ぶ必要はない。誠実な目標を掲げ、法を公平に執行し、それでも新たな住民を隣人として遇することはできる。今度の基本方針は、日本がどんな社会でありたいかを率直に語る好機である。数字が代わりに決めてしまう前に、語るべきだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "priority",
+          "m": "優先事項"
+        },
+        {
+          "w": "fall behind",
+          "m": "遅れをとる"
+        },
+        {
+          "w": "official notice",
+          "m": "公的な通知"
+        },
+        {
+          "w": "modest",
+          "m": "ささやかな、控えめな"
+        },
+        {
+          "w": "division",
+          "m": "分断"
+        },
+        {
+          "w": "trainee",
+          "m": "実習生、研修生"
+        },
+        {
+          "w": "abusive",
+          "m": "虐待的な、ひどい扱いをする"
+        },
+        {
+          "w": "wrongdoing",
+          "m": "不正行為"
+        },
+        {
+          "w": "exploitation",
+          "m": "搾取"
+        },
+        {
+          "w": "drive to",
+          "m": "～へ向かわせる"
+        },
+        {
+          "w": "enforce",
+          "m": "執行する"
+        },
+        {
+          "w": "evenly",
+          "m": "平等に、均等に"
+        }
+      ]
+    }
+  ]
+}

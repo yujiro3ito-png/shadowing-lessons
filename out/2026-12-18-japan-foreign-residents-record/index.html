@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japan's foreign population hits a record, and a nation that needs newcomers should say so plainly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Society & Culture 5", "series_ja": "社会・文化 5", "track": "41", "title_en": "Japan's foreign population hits a record, and a nation that needs newcomers should say so plainly", "subtitle_en": "With births still falling, the coming basic policy on foreign residents must offer clear rules, fair work and real support for families", "title_ja": "外国人住民が過去最多に。新たな住民を必要とする国は、そのことを率直に語るべきだ", "subtitle_ja": "出生数の減少が続くなか、まもなくまとまる基本方針は、明確な規則、公正な労働、家族への確かな支援を示さねばならない", "source_en": "Original text based on reports from Nikkei, Kyodo and Anadolu Agency, Dec. 2026", "date_ja": "2026年12月18日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Japan has reached a quiet milestone that few people planned for. At the end of June, more than four million two hundred eighty thousand foreign nationals were living in the country, the largest number ever recorded. In just six months, the total grew by almost four percent.", "ja": "日本は、ほとんど誰も計画していなかった静かな節目に達した。6月末時点で、428万人を超える外国人が国内に暮らしており、過去最多となった。わずか半年で、総数は4％近く増えたのである。"}, {"en": "Behind the number are ordinary lives. They are the nurses who care for elderly parents, the welders in small factories, and the students who work late at convenience stores. Many came to fill jobs that Japanese employers could not fill, and they have become part of daily life in towns across the country.", "ja": "数字の背後にあるのは、ごく普通の暮らしである。高齢の親を世話する看護師、小さな工場の溶接工、コンビニで夜遅くまで働く留学生たちだ。多くは日本の雇用主が埋められなかった仕事を担うために来日し、今や全国各地の町の日常の一部となっている。"}, {"en": "The largest groups come from China and Vietnam, followed by South Korea, the Philippines and Nepal. Nearly one million residents now hold permanent status. Others arrive as students, trainees or skilled workers. The mix is changing quickly, and so is the age of the people who are arriving.", "ja": "最も多いのは中国とベトナムの出身者で、韓国、フィリピン、ネパールが続く。永住の資格を持つ人は100万人近くに達した。ほかに留学生、実習生、技能労働者として来る人もいる。構成は急速に変わりつつあり、来日する人々の年齢層も変化している。"}, {"en": "The government once expected foreign residents to rise slowly, by roughly one hundred sixty-five thousand a year. Reality has moved much faster. Foreign nationals could now make up one tenth of the population well before the date that planners had imagined only a few years ago.", "ja": "政府はかつて、外国人住民の増加を年16万5000人程度の緩やかなものと見込んでいた。現実ははるかに速く動いている。外国人が人口の10分の1を占める時期は、数年前に計画担当者が想定した年よりもかなり早まる可能性がある。"}], "vocab": [{"w": "milestone", "m": "節目、画期的な出来事"}, {"w": "foreign national", "m": "外国籍の人"}, {"w": "record", "m": "記録的な、過去最高の"}, {"w": "fill a job", "m": "職を埋める"}, {"w": "welder", "m": "溶接工"}, {"w": "permanent status", "m": "永住資格"}, {"w": "skilled worker", "m": "技能労働者"}, {"w": "roughly", "m": "おおよそ、約"}, {"w": "make up", "m": "～を占める、構成する"}, {"w": "planner", "m": "計画立案者"}, {"w": "well before", "m": "よりずっと前に"}]}, {"heading_en": "A Shrinking Nation Needs Hands", "heading_ja": "縮む国は働き手を必要とする", "paragraphs": [{"en": "The reason is not hard to find. Japan recorded fewer than six hundred seventy-two thousand births among its own citizens last year, the lowest figure since records began in 1899. The fertility rate slipped to one point one four, far below the level needed to keep a population stable.", "ja": "理由は探すまでもない。昨年、日本国籍者の出生数は67万2000人を下回り、1899年に統計を取り始めて以来の最低となった。合計特殊出生率は1.14に下がり、人口を安定させるのに必要な水準をはるかに下回っている。"}, {"en": "There was a flicker of hope this autumn. Births to Japanese citizens rose slightly in the first half of this year, the first such increase in eleven years. Yet deaths outnumbered births by more than four hundred thousand, and the ministry itself would not predict how the year will end.", "ja": "この秋には、かすかな希望の光もあった。今年上半期の日本国籍者の出生数はわずかに増え、上半期としては11年ぶりの増加となった。だが死亡数は出生数を40万人以上上回り、厚生労働省自身も通年の見通しは示していない。"}, {"en": "Such arithmetic leaves little room for argument. Factories, farms, hospitals and care homes are already short of workers, and the shortage will deepen as the baby boomers grow older. Without newcomers, many local services would simply close, and some villages would lose their last bus.", "ja": "この算術は、議論の余地をほとんど残さない。工場、農場、病院、介護施設はすでに人手が足りず、団塊世代が高齢になるにつれ不足は深まる。新たな住民がいなければ、多くの地域サービスは閉じ、最後のバスを失う村も出るだろう。"}, {"en": "Foreign families are also changing the nation's nurseries and classrooms. The number of foreign children under fifteen has risen by more than a third in five years, to nearly three hundred thousand. In some areas, they are helping to keep schools open that would otherwise have been shut.", "ja": "外国人家庭は、国内の保育所や教室の姿も変えている。15歳未満の外国籍の子どもは5年間で3分の1以上増え、30万人に迫った。地域によっては、彼らのおかげで閉校を免れている学校もある。"}], "vocab": [{"w": "fertility rate", "m": "出生率"}, {"w": "slip to", "m": "～へ下がる"}, {"w": "flicker of hope", "m": "かすかな希望"}, {"w": "outnumber", "m": "～より数が多い"}, {"w": "arithmetic", "m": "算術、数の計算"}, {"w": "short of", "m": "～が不足して"}, {"w": "deepen", "m": "深まる、深刻化する"}, {"w": "baby boomer", "m": "団塊世代"}, {"w": "newcomer", "m": "新参者、新たな住民"}, {"w": "nursery", "m": "保育所"}, {"w": "otherwise", "m": "そうでなければ"}]}, {"heading_en": "The Politics of Welcome", "heading_ja": "受け入れをめぐる政治", "paragraphs": [{"en": "Yet the public mood is divided. Some voters worry about crime, housing costs and pressure on public services, and a few political voices have turned that worry into suspicion. Social media has amplified every incident, while the quiet contribution of most residents rarely makes the evening news.", "ja": "しかし世論は割れている。犯罪や住宅費、公共サービスへの負担を心配する有権者がおり、その不安を疑心へと変える政治的な声もある。SNSはあらゆる出来事を増幅する一方、大多数の住民の静かな貢献が夜のニュースで取り上げられることはまれだ。"}, {"en": "Prime Minister Sanae Takaichi has tried to walk a narrow path. She says her party is not pursuing an immigration policy, and she rejects hatred of foreigners. At the same time, she has promised a basic policy on accepting foreign residents by the end of the fiscal year in March.", "ja": "高市早苗首相は、狭い道を歩もうとしてきた。自民党は移民政策を進めているわけではないと述べ、同時に外国人への憎悪は退けている。そのうえで、3月の年度末までに、外国人住民の受け入れに関する基本方針をまとめると約束した。"}, {"en": "That promise is welcome, but the phrase deserves scrutiny. A country that depends on foreign workers while refusing to call itself a destination invites confusion. Newcomers need clear rules about visas, family reunification and pathways to permanent status, and employers need to know what the government expects of them.", "ja": "この約束は歓迎できるが、言葉遣いは吟味に値する。外国人労働者に頼りながら、自らを目的地と呼ぶことを拒む国は、混乱を招く。新たに来る人々には、ビザ、家族の呼び寄せ、永住への道筋に関する明確な規則が必要であり、雇用主も政府が何を求めるのかを知る必要がある。"}, {"en": "Some members of her party call for a cap on arrivals. A cap may sound firm, but it is a blunt tool. Labor needs differ by region and industry, and a single number set in Tokyo cannot tell a rural hospital how many nurses it will be allowed to hire.", "ja": "党内には、入国者数に上限を設けるよう求める声もある。上限は毅然として聞こえるが、粗雑な道具である。労働力の需要は地域や産業によって異なり、東京で決めた一つの数字では、地方の病院が何人の看護師を雇えるのかを教えられない。"}], "vocab": [{"w": "amplify", "m": "増幅する"}, {"w": "suspicion", "m": "疑い、疑心"}, {"w": "walk a narrow path", "m": "難しい道を慎重に進む"}, {"w": "pursue", "m": "追求する"}, {"w": "fiscal year", "m": "会計年度"}, {"w": "scrutiny", "m": "精査、吟味"}, {"w": "destination", "m": "目的地"}, {"w": "invite confusion", "m": "混乱を招く"}, {"w": "family reunification", "m": "家族の呼び寄せ"}, {"w": "cap", "m": "上限"}, {"w": "blunt", "m": "粗雑な、鈍い"}]}, {"heading_en": "What Japan Should Do Next", "heading_ja": "日本が次に取るべき道", "paragraphs": [{"en": "The first priority should be language and education. Children who cannot follow their lessons fall behind, and adults who cannot read official notices cannot take part in their communities. Funding for Japanese classes, interpreters and school support is a modest investment compared with the cost of social division later.", "ja": "第一の優先課題は、言葉と教育であるべきだ。授業についていけない子どもは遅れ、公的な通知を読めない大人は地域に参加できない。日本語教室、通訳、学校支援への資金は、後に生じる社会の分断の代償に比べれば、ささやかな投資である。"}, {"en": "The second priority is fairness at work. Technical trainee programs have long been criticized for trapping people with abusive employers, and the reformed system must let workers change jobs and report wrongdoing without fear. A reputation for exploitation will drive the best workers to other countries, such as South Korea or Australia.", "ja": "第二の優先課題は、職場での公正さだ。技能実習制度は、虐待的な雇用主のもとに人を縛り付けるとして長く批判されてきた。改革後の制度では、労働者が転職でき、不正を恐れずに訴えられなければならない。搾取の評判は、最良の働き手を韓国やオーストラリアなどほかの国へ向かわせる。"}, {"en": "Japan does not have to choose between control and openness. It can set honest targets, enforce its laws evenly and still treat newcomers as neighbors. The coming basic policy is a chance to say plainly what kind of society Japan wants to be, and to say it before the numbers decide for it.", "ja": "日本は、管理と開放のどちらかを選ぶ必要はない。誠実な目標を掲げ、法を公平に執行し、それでも新たな住民を隣人として遇することはできる。今度の基本方針は、日本がどんな社会でありたいかを率直に語る好機である。数字が代わりに決めてしまう前に、語るべきだ。"}], "vocab": [{"w": "priority", "m": "優先事項"}, {"w": "fall behind", "m": "遅れをとる"}, {"w": "official notice", "m": "公的な通知"}, {"w": "modest", "m": "ささやかな、控えめな"}, {"w": "division", "m": "分断"}, {"w": "trainee", "m": "実習生、研修生"}, {"w": "abusive", "m": "虐待的な、ひどい扱いをする"}, {"w": "wrongdoing", "m": "不正行為"}, {"w": "exploitation", "m": "搾取"}, {"w": "drive to", "m": "～へ向かわせる"}, {"w": "enforce", "m": "執行する"}, {"w": "evenly", "m": "平等に、均等に"}]}], "timings": [[0.0, 17.21], [18.21, 36.16], [37.16, 55.93], [56.93, 73.85], [74.85, 92.3], [93.3, 110.26], [111.26, 127.87], [128.87, 145.58], [146.58, 165.3], [166.3, 183.6], [184.6, 204.76], [205.76, 222.08], [223.08, 241.54], [242.54, 262.29], [263.29, 281.46]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
