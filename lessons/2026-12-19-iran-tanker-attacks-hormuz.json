@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "series_en": "Weekly Focus 13",
+    "series_ja": "今週の焦点 13",
+    "track": "42",
+    "title_en": "Iran strikes eight tankers in a single day, and a strait open only by permission is not open at all",
+    "subtitle_en": "With Japan relying on Gulf crude, Tokyo should prepare its reserves and press quietly for talks before the next wave arrives",
+    "title_ja": "イランが一日で8隻のタンカーを攻撃。許可がなければ通れない海峡は、開かれた海峡ではない",
+    "subtitle_ja": "湾岸の原油に頼る日本は、次の波が来る前に備蓄の運用を固め、水面下で対話を促すべきだ",
+    "source_en": "Original text based on reports from Reuters, Al Jazeera and The National, Dec. 2026",
+    "date_ja": "2026年12月19日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "On Thursday, Iran hit at least eight oil tankers in a single day, according to maritime security sources. It was the largest wave of attacks since the war began in February. Six of the ships were carrying crude. The strikes reached from the Iraqi coast to the Gulf of Aden.",
+          "ja": "木曜日、イランは一日のうちに少なくとも8隻の石油タンカーを攻撃したと、海上安全保障の関係者は伝えた。2月に戦争が始まって以来、最大規模の攻撃である。6隻は原油を積んでいた。攻撃はイラクの沿岸からアデン湾にまで及んだ。"
+        },
+        {
+          "en": "Two tankers were struck by drones near Basra, and three more were hit off Fujairah in the United Arab Emirates. Off Saudi Arabia, a fire broke out in an engine room, and three sailors are missing. In the Gulf of Aden, a tanker sank, and seven crew members are unaccounted for.",
+          "ja": "バスラ沖では2隻のタンカーがドローンに攻撃され、アラブ首長国連邦のフジャイラ沖ではさらに3隻が被害を受けた。サウジアラビア沖では機関室で火災が起き、船員3人が行方不明だ。アデン湾ではタンカー1隻が沈没し、乗組員7人の安否が分かっていない。"
+        },
+        {
+          "en": "Iran has not explained the strikes. But shipping analysts say the pattern is clear. Tehran is targeting vessels that carry Gulf oil along the Omani side of the Strait of Hormuz, and it is doing so in answer to the American blockade of Iranian oil.",
+          "ja": "イランは攻撃について説明していない。だが海運の分析者は、狙いは明白だと見る。テヘランは、ホルムズ海峡のオマーン側を通ってペルシャ湾岸の石油を運ぶ船を標的にしており、それはイラン産原油に対するアメリカの封鎖への報復だというのだ。"
+        },
+        {
+          "en": "Markets reacted quickly. Brent crude rose above eighty-nine dollars a barrel and is on track for a weekly gain of more than five percent. That is far below this year's peak, but the direction matters. Traders had hoped that prices were settling.",
+          "ja": "市場の反応は素早かった。北海ブレント原油は1バレル89ドルを超え、週間で5パーセント超の上昇となる勢いだ。今年の最高値をはるかに下回るとはいえ、方向が重要である。取引業者は価格が落ち着くと期待していたのだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "maritime",
+          "m": "海上の"
+        },
+        {
+          "w": "crude",
+          "m": "原油"
+        },
+        {
+          "w": "wave of attacks",
+          "m": "一連の攻撃"
+        },
+        {
+          "w": "break out",
+          "m": "(火災などが)発生する"
+        },
+        {
+          "w": "unaccounted for",
+          "m": "所在不明の"
+        },
+        {
+          "w": "blockade",
+          "m": "封鎖"
+        },
+        {
+          "w": "on track for",
+          "m": "～の見込みで"
+        },
+        {
+          "w": "settle",
+          "m": "落ち着く"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Waterway Under New Rules",
+      "heading_ja": "新たな規則を課される海路",
+      "paragraphs": [
+        {
+          "en": "The Revolutionary Guards Navy has announced what it calls a new phase of management of the strait. In plain terms, Tehran claims that ships must seek Iranian military permission to pass. No such right exists. The strait is an international waterway, and passage through it is guaranteed by law.",
+          "ja": "革命防衛隊の海軍は、海峡の「新たな管理の段階」に入ったと宣言した。平たく言えば、通航する船はイラン軍の許可を得よという主張である。そのような権利は存在しない。海峡は国際水路であり、通航は法によって保障されているからだ。"
+        },
+        {
+          "en": "The danger is not only the missiles and drones. Tehran says two tankers struck mines while transferring cargo at sea. Whether that is true or not, the message to shipowners is unmistakable. Every anchorage, every transfer point and every shortcut around the strait is now a possible target.",
+          "ja": "危険はミサイルやドローンだけではない。イランは、2隻のタンカーが海上で積み荷を移し替えている最中に機雷に触れたと主張している。真偽はともかく、船主への警告は明白だ。あらゆる停泊地、あらゆる積み替え地点、そして海峡を迂回するあらゆる近道が、いまや標的になりうる。"
+        },
+        {
+          "en": "This matters because Gulf exporters had adapted. When the strait became risky, they moved crude by ship-to-ship transfer and used alternative routes. Those workarounds kept supply flowing. Now the attacks have reached the workarounds themselves, and the system that held the market together is starting to fray.",
+          "ja": "これが重大なのは、湾岸の輸出国が適応してきたからだ。海峡の危険が高まると、彼らは船から船への積み替えや代替ルートで原油を運んだ。そうした工夫が供給を保ってきた。今度は攻撃がその工夫そのものに及び、市場を支えてきた仕組みがほころび始めている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "revolutionary guards",
+          "m": "革命防衛隊"
+        },
+        {
+          "w": "passage",
+          "m": "通航"
+        },
+        {
+          "w": "mine",
+          "m": "機雷"
+        },
+        {
+          "w": "anchorage",
+          "m": "停泊地"
+        },
+        {
+          "w": "workaround",
+          "m": "代替策、回避策"
+        },
+        {
+          "w": "fray",
+          "m": "ほつれる、弱まる"
+        }
+      ]
+    },
+    {
+      "heading_en": "Why Japan Cannot Look Away",
+      "heading_ja": "日本が目をそらせない理由",
+      "paragraphs": [
+        {
+          "en": "For Japan, this is not a distant crisis. Our country imports nearly all of its crude oil, and most of it comes from the Middle East. A tanker that burns off Fujairah or sinks in the Gulf of Aden is, in a very real sense, a problem for factories and households in Japan.",
+          "ja": "日本にとって、これは遠い国の危機ではない。わが国は原油のほとんどを輸入に頼り、その大半は中東から来ている。フジャイラ沖で燃え、アデン湾で沈むタンカーは、まぎれもなく日本の工場と家庭の問題なのである。"
+        },
+        {
+          "en": "Last week this series noted that oil had fallen to a four-month low, and urged Tokyo to save the windfall. That advice stands. If prices climb again, the savings will be needed, whether for subsidies, for reserves or for helping small firms that cannot absorb higher fuel costs.",
+          "ja": "先週、本シリーズは原油が4か月ぶりの安値になったと指摘し、政府にその恩恵を貯めておくよう促した。その助言は今も変わらない。価格が再び上がれば、補助金にも、備蓄にも、燃料費の上昇を吸収できない中小企業の支援にも、その蓄えが必要になる。"
+        },
+        {
+          "en": "Japan also has real assets. It holds one of the largest strategic reserves in the world, and it has spent decades building ties with producers outside the Gulf. These are not abstract comforts. They are exactly the tools that a crisis like this is meant to test.",
+          "ja": "日本には確かな資産もある。世界有数の規模の戦略備蓄を持ち、数十年をかけて湾岸以外の産油国とのつながりも築いてきた。これらは抽象的な安心材料ではない。まさにこの種の危機が試すために存在する道具なのだ。"
+        },
+        {
+          "en": "Yet reserves buy time, not safety. A government that releases stockpiles without a plan only delays the pain. Tokyo should say clearly when it would draw on reserves, how it would protect vulnerable households, and which diplomatic channels it will use before the next wave arrives.",
+          "ja": "だが備蓄が買えるのは時間であって、安全ではない。計画なしに備蓄を放出する政府は、痛みを先送りするにすぎない。次の波が来る前に、いつ備蓄を取り崩すのか、弱い立場の家庭をどう守るのか、どの外交ルートを使うのかを、東京は明確に語るべきだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "distant",
+          "m": "遠く離れた"
+        },
+        {
+          "w": "burn",
+          "m": "燃える"
+        },
+        {
+          "w": "windfall",
+          "m": "思わぬ収益、恩恵"
+        },
+        {
+          "w": "absorb",
+          "m": "吸収する"
+        },
+        {
+          "w": "strategic reserve",
+          "m": "戦略備蓄"
+        },
+        {
+          "w": "stockpile",
+          "m": "備蓄"
+        },
+        {
+          "w": "draw on",
+          "m": "(蓄えなどを)取り崩す"
+        },
+        {
+          "w": "vulnerable",
+          "m": "弱い立場の"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Test of Restraint",
+      "heading_ja": "自制が試されるとき",
+      "paragraphs": [
+        {
+          "en": "The first duty of every government with influence here is to prevent a further spiral. An Iranian military analyst has hinted at preemptive operations against American ships enforcing the blockade. If that happens, a war of tankers could become a direct clash between navies, with consequences no one can control.",
+          "ja": "この海域に影響力を持つすべての政府の第一の責務は、さらなる悪循環を防ぐことだ。イランのある軍事分析者は、封鎖を執行するアメリカの艦船に対する先制的な作戦を示唆した。そうなれば、タンカーをめぐる戦いは海軍同士の直接衝突に発展し、誰にも制御できない結果を招きかねない。"
+        },
+        {
+          "en": "Washington must also ask honestly whether the blockade is achieving its aim. Pressure can force a rival to the table, but it can also push a cornered government to lash out. The recent record suggests that Tehran answers pressure with escalation, and merchant sailors pay the price.",
+          "ja": "ワシントンもまた、封鎖が目的を果たしているのかを率直に問わねばならない。圧力は相手を交渉の席に着かせることもあるが、追い詰められた政府を暴発させることもある。最近の経過は、テヘランが圧力に激化で応じ、民間の船員が代償を払っていることを示している。"
+        },
+        {
+          "en": "Japan has limited military options, but it is not powerless. It can press for talks through every available channel, join partners in protecting merchant shipping, and insist that international law applies in the strait. Quiet diplomacy with Gulf states and with Tehran itself is worth more than loud statements.",
+          "ja": "日本が取りうる軍事的な選択肢は限られるが、無力ではない。あらゆる経路を通じて対話を促し、パートナー国とともに商船の保護に加わり、海峡に国際法が適用されると主張し続けることができる。湾岸諸国やテヘランとの静かな外交は、大声の声明よりも価値がある。"
+        },
+        {
+          "en": "In the end, a strait that is open only by permission is not open at all. The sailors lost this week were not soldiers. Protecting the freedom to pass is a shared interest, and Japan, more than most countries, has reason to defend it with patience and with resolve.",
+          "ja": "結局のところ、許可がなければ通れない海峡は、開かれた海峡ではない。今週失われた船員たちは兵士ではなかった。航行の自由を守ることは共通の利益であり、日本には、他の多くの国にも増して、忍耐と決意をもってそれを守る理由がある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "spiral",
+          "m": "悪循環、急激な悪化"
+        },
+        {
+          "w": "preemptive",
+          "m": "先制の"
+        },
+        {
+          "w": "enforce",
+          "m": "執行する、徹底させる"
+        },
+        {
+          "w": "clash",
+          "m": "衝突"
+        },
+        {
+          "w": "cornered",
+          "m": "追い詰められた"
+        },
+        {
+          "w": "lash out",
+          "m": "暴発する、激しく非難する"
+        },
+        {
+          "w": "merchant shipping",
+          "m": "商船の航行"
+        },
+        {
+          "w": "resolve",
+          "m": "決意"
+        }
+      ]
+    }
+  ]
+}
