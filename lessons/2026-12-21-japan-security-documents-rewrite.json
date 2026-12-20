@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "series_en": "Politics & Diplomacy 7",
+    "series_ja": "政治・外交 7",
+    "track": "44",
+    "title_en": "Japan approves its biggest defense rewrite in years, and the line it kept matters as much as the money it raised",
+    "subtitle_en": "The cabinet holds to the three non-nuclear principles, yet a missing promise and a new submarine study demand clearer answers",
+    "title_ja": "日本が数年ぶりの大規模な防衛見直しを承認。増やした予算と同じくらい、守り抜いた一線が重要だ",
+    "subtitle_ja": "内閣は非核三原則を維持したが、消えた約束と新たな原子力潜水艦の検討には、より明確な説明が必要だ",
+    "source_en": "Original text based on reports from AP, SCMP and Anadolu Agency, Dec. 2026",
+    "date_ja": "2026年12月21日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "On Friday, Prime Minister Sanae Takaichi's cabinet approved a rewrite of the three documents that guide Japan's defense. She said the decision was made with a deep sense of crisis. The plan is the largest change in the country's security policy since 2022, and it will shape budgets for years.",
+          "ja": "金曜日、高市早苗首相の内閣は、日本の防衛の指針となる三つの文書の改定を承認した。首相は、強い危機感をもって決定したと述べた。2022年以来で最大の安全保障政策の見直しであり、今後何年にもわたって予算を左右することになる。"
+        },
+        {
+          "en": "The numbers are large. Over the next five years, Japan plans to spend more than sixty-six trillion yen on defense, about one and a half times the target set in the last revision. By the fiscal year 2031, annual spending is meant to reach roughly three percent of economic output.",
+          "ja": "数字は大きい。日本は今後5年間で66兆円超を防衛に投じる計画で、前回の改定で定めた目標の約1.5倍に当たる。2031年度には、年間の支出を経済規模の約3%にまで引き上げる方針だ。"
+        },
+        {
+          "en": "The strategy also calls China an unprecedented and the greatest strategic challenge. It points to growing missile and nuclear threats from North Korea, and to joint military drills by China and Russia near Japanese waters. Few in Tokyo would call that picture exaggerated, and the public has largely accepted it.",
+          "ja": "戦略は、中国を前例のない最大の戦略的挑戦と位置づけた。北朝鮮のミサイルと核の脅威の高まりや、日本近海での中ロの合同軍事演習にも言及している。この認識を誇張だと呼ぶ人は東京にほとんどおらず、国民の間でも大筋で受け入れられている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "approve",
+          "m": "承認する"
+        },
+        {
+          "w": "rewrite",
+          "m": "書き直し、改定"
+        },
+        {
+          "w": "guide",
+          "m": "指針となる"
+        },
+        {
+          "w": "a deep sense of crisis",
+          "m": "強い危機感"
+        },
+        {
+          "w": "shape",
+          "m": "形づくる、左右する"
+        },
+        {
+          "w": "economic output",
+          "m": "経済規模"
+        },
+        {
+          "w": "strategic challenge",
+          "m": "戦略的挑戦"
+        },
+        {
+          "w": "joint drills",
+          "m": "合同演習"
+        },
+        {
+          "w": "exaggerated",
+          "m": "誇張された"
+        },
+        {
+          "w": "trade-off",
+          "m": "トレードオフ、何かを得るために諦めるもの"
+        },
+        {
+          "w": "leave room for",
+          "m": "余地を残す"
+        }
+      ]
+    },
+    {
+      "heading_en": "A line that did not move",
+      "heading_ja": "動かなかった一線",
+      "paragraphs": [
+        {
+          "en": "The most closely watched question was not about money at all. In recent months, officials hinted that Japan might loosen its three non-nuclear principles, which forbid possessing, producing or allowing nuclear weapons on Japanese soil. Many feared the third principle, on introduction, could be weakened to ease the way for American deterrence.",
+          "ja": "最も注目された問いは、金のことではなかった。ここ数か月、政府関係者は、核を持たず、作らず、持ち込ませずという非核三原則を緩める可能性をほのめかしていた。特に、持ち込ませずの原則が、米国の抑止力を後押しするために弱められるのではないかと多くが懸念した。"
+        },
+        {
+          "en": "In the end, the cabinet kept all three principles and described Japan as a peace-loving nation. That is the right result, and the government deserves credit for it. A country that is the only one ever to suffer atomic bombings should not abandon its most important moral commitment under pressure.",
+          "ja": "結局、内閣は三原則をすべて維持し、日本を平和を愛する国と表現した。これは正しい結論であり、政府は評価されてよい。原子爆弾の被害を受けた唯一の国が、圧力のもとで最も重い道義的な約束を手放すべきではない。"
+        },
+        {
+          "en": "Yet critics noticed what was missing. The earlier documents promised that the policy would be maintained in the future, and that promise is now gone. The government says nothing has changed in practice, but a missing sentence can matter as much as a sentence that is written down.",
+          "ja": "それでも、批判的な人々は欠けている部分に気づいた。以前の文書には、この方針を将来も堅持するという約束があったが、今回はそれが消えている。政府は実際には何も変わらないと説明するが、書かれていない一文は、書かれた一文と同じくらい重みを持ちうる。"
+        },
+        {
+          "en": "The government should say plainly that it has no plan to revisit the principles. Without that, Beijing and some Japanese voters will read ambiguity as a signal. Clarity costs nothing, and it would protect the one commitment that gives Japan real authority when it speaks on disarmament.",
+          "ja": "政府は、三原則を見直す考えがないことを明確に述べるべきだ。それがなければ、北京も一部の日本の有権者も、あいまいさを一つのシグナルと受け取るだろう。明確にすることに費用はかからず、軍縮を語るときに日本に本当の説得力を与える唯一の約束を守ることにもなる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "hint",
+          "m": "ほのめかす"
+        },
+        {
+          "w": "loosen",
+          "m": "緩める"
+        },
+        {
+          "w": "soil",
+          "m": "国土、土地"
+        },
+        {
+          "w": "deterrence",
+          "m": "抑止力"
+        },
+        {
+          "w": "under pressure",
+          "m": "圧力のもとで"
+        },
+        {
+          "w": "moral commitment",
+          "m": "道義的な約束"
+        },
+        {
+          "w": "revisit",
+          "m": "見直す"
+        },
+        {
+          "w": "ambiguity",
+          "m": "あいまいさ"
+        },
+        {
+          "w": "disarmament",
+          "m": "軍縮"
+        },
+        {
+          "w": "credit",
+          "m": "評価、功績"
+        },
+        {
+          "w": "abandon",
+          "m": "放棄する"
+        }
+      ]
+    },
+    {
+      "heading_en": "Submarines, drones and exports",
+      "heading_ja": "潜水艦、ドローン、輸出",
+      "paragraphs": [
+        {
+          "en": "The documents also open new doors. The government will study whether Japan should build submarines powered by nuclear reactors and aims to reach a decision by March 2028. Such boats can stay submerged far longer than diesel ones, which matters in the wide waters of the Pacific.",
+          "ja": "文書は新たな扉も開いた。政府は原子力で動く潜水艦を日本が建造すべきかを検討し、2028年3月までに結論を出すことを目指す。こうした艦は通常動力の潜水艦よりはるかに長く潜航でき、広大な太平洋では大きな意味を持つ。"
+        },
+        {
+          "en": "The idea raises hard questions. Japan's atomic energy law limits nuclear power to peaceful uses, and many citizens will ask whether a reactor at sea fits that spirit. Training crews, finding safe ports and winning local consent will be slow work. A study is reasonable, but a rushed decision would not be.",
+          "ja": "この構想は難しい問いを投げかける。日本の原子力基本法は、原子力の利用を平和目的に限っており、海上の原子炉がその精神に合うのかと問う市民は多いだろう。乗組員の訓練、安全な寄港地の確保、地元の同意の取りつけには時間がかかる。検討は妥当だが、拙速な決定は許されない。"
+        },
+        {
+          "en": "The plan also puts weight on drones and artificial intelligence, and it aims to build up the domestic weapons industry. Officials want to produce most arms at home and to raise yearly exports to about one trillion yen by around 2035. Loans and subsidies for start-up firms are part of the package.",
+          "ja": "計画は、ドローンと人工知能にも重点を置き、国内の防衛産業を育てることを目指している。政府は、装備の大半を国内で生産し、2035年ごろまでに年間の輸出を約1兆円に伸ばしたい考えだ。新興企業への融資や補助金も、この枠組みに含まれる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "submerged",
+          "m": "潜航した、水中の"
+        },
+        {
+          "w": "reactor",
+          "m": "原子炉"
+        },
+        {
+          "w": "consent",
+          "m": "同意"
+        },
+        {
+          "w": "rushed",
+          "m": "性急な"
+        },
+        {
+          "w": "put weight on",
+          "m": "重点を置く"
+        },
+        {
+          "w": "domestic",
+          "m": "国内の"
+        },
+        {
+          "w": "subsidy",
+          "m": "補助金"
+        },
+        {
+          "w": "package",
+          "m": "一括した政策、枠組み"
+        },
+        {
+          "w": "start-up",
+          "m": "新興企業"
+        },
+        {
+          "w": "tie to",
+          "m": "〜に結びつける"
+        },
+        {
+          "w": "review",
+          "m": "審査する"
+        }
+      ]
+    },
+    {
+      "heading_en": "What neighbors and allies will hear",
+      "heading_ja": "近隣国と同盟国の受け止め",
+      "paragraphs": [
+        {
+          "en": "Beijing responded quickly. Chinese officials said they would watch Tokyo's next steps closely and warned that Japan's obligations on nuclear weapons cannot be sidestepped. Relations have been poor since Ms. Takaichi spoke last November about Taiwan, and this plan will give China new material for its criticism.",
+          "ja": "北京の反応は素早かった。中国の当局者は、東京の次の動きを注視すると述べ、核兵器に関する日本の義務は回避できないと警告した。高市首相が昨年11月に台湾について発言して以来、関係は冷え込んでおり、今回の計画は中国に新たな批判の材料を与える。"
+        },
+        {
+          "en": "Japan should answer calmly and keep the door to talks open. Strength and dialogue are not opposites. The new strategy is stronger when it comes with regular contact between ministers, military hotlines and open explanations of what Japan will and will not do.",
+          "ja": "日本は冷静に応じ、対話の扉を開けておくべきだ。力と対話は対立するものではない。新しい戦略は、閣僚間の定期的な接触、軍同士のホットライン、日本が何をし、何をしないかについての率直な説明を伴ってこそ、強みを増す。"
+        },
+        {
+          "en": "Washington is the other audience. President Trump has pressed allies to spend far more, and three percent falls short of what he has demanded. Tokyo chose a figure it believes it can finance. That was prudent, but officials should expect continued pressure, and they should prepare their arguments now.",
+          "ja": "もう一つの聞き手は米国だ。トランプ大統領は同盟国にはるかに多くの支出を迫っており、3%は大統領の求める水準に届かない。東京は、自らが賄えると考える数字を選んだ。それは慎重な判断だったが、圧力が続くことは覚悟し、今から説得の論理を整えておくべきだ。"
+        },
+        {
+          "en": "Japan's defense will finally be judged not by a figure in a document but by trust at home and abroad. Voters need honest accounts of costs and risks. Neighbors need reassurance. Allies need reliability. A government that delivers all three will make the country safer than any single budget line can.",
+          "ja": "日本の防衛は、結局のところ、文書に書かれた数字ではなく、国内外の信頼によって評価される。有権者には費用とリスクの率直な説明が要る。近隣国には安心が、同盟国には信頼性が要る。この三つを満たす政府こそが、どんな予算項目よりも日本を安全にするのだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "sidestep",
+          "m": "回避する"
+        },
+        {
+          "w": "obligation",
+          "m": "義務"
+        },
+        {
+          "w": "watch closely",
+          "m": "注視する"
+        },
+        {
+          "w": "material",
+          "m": "材料"
+        },
+        {
+          "w": "hotline",
+          "m": "ホットライン、直通回線"
+        },
+        {
+          "w": "press",
+          "m": "強く求める"
+        },
+        {
+          "w": "fall short of",
+          "m": "〜に届かない"
+        },
+        {
+          "w": "prudent",
+          "m": "慎重な"
+        },
+        {
+          "w": "finance",
+          "m": "資金を賄う"
+        },
+        {
+          "w": "reassurance",
+          "m": "安心させること"
+        },
+        {
+          "w": "reliability",
+          "m": "信頼性"
+        }
+      ]
+    }
+  ]
+}
