@@ -1,0 +1,277 @@
+{
+  "meta": {
+    "series_en": "Economy & Business 7",
+    "series_ja": "経済・ビジネス 7",
+    "track": "45",
+    "title_en": "The Bank of Japan lifts rates to a thirty-one-year high, and the road back to normal must stay narrow but open",
+    "subtitle_en": "A weak yen and stubborn prices forced the bank's hand, but a split board and strained borrowers show why patience and clear words matter",
+    "title_ja": "日銀が31年ぶりの高水準へ利上げ。正常化への道は狭くとも、開かれたままでなければならない",
+    "subtitle_ja": "円安と粘り強い物価が日銀に決断を迫ったが、割れた採決と苦しむ借り手は、忍耐と明確な言葉の大切さを物語る",
+    "source_en": "Original text based on reports from UPI, Market Business News and FXNX, Dec. 2026",
+    "date_ja": "2026年12月22日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "The Bank of Japan raised its policy interest rate to one and a half percent on Friday, the highest level in thirty-one years. The decision took effect on Monday. It was the third increase this year, and few investors were surprised, since the central bank had prepared the ground carefully.",
+          "ja": "日本銀行は金曜日、政策金利を1.5%に引き上げた。31年ぶりの高水準である。決定は月曜日に発効した。今年3回目の引き上げであり、日銀が入念に地ならしをしていたため、投資家の驚きは小さかった。"
+        },
+        {
+          "en": "Yet the vote was not unanimous. Seven of the nine board members backed the increase, while two asked for more time. Both dissenters were appointed under Prime Minister Sanae Takaichi, whose government has long worried that higher borrowing costs could choke off a fragile recovery.",
+          "ja": "だが採決は全会一致ではなかった。9人の政策委員のうち7人が引き上げを支持し、2人はさらなる時間を求めた。反対した2人はいずれも高市早苗首相の下で任命された委員であり、高市政権は借り入れコストの上昇が脆弱な景気回復を損なうことを長く懸念してきた。"
+        },
+        {
+          "en": "That split deserves attention. It shows that the debate inside the bank is no longer about whether Japan should leave the era of near zero rates, but about how fast it should go. A healthy board argues openly, and the public should welcome that.",
+          "ja": "この意見の割れは注目に値する。日銀内部の議論が、日本がゼロ金利に近い時代から抜け出すべきかどうかではなく、どれだけ速く進むべきかに移ったことを示している。健全な政策委員会は公然と議論するものであり、国民はそれを歓迎すべきだ。"
+        },
+        {
+          "en": "Governor Kazuo Ueda said the bank will keep raising rates if the economy and prices move as expected, but he avoided naming a date or a final destination. That caution is sensible. A central bank that promises too much can lose its freedom to respond to bad news.",
+          "ja": "植田和男総裁は、経済と物価が想定どおりに推移すれば利上げを続けると述べたが、時期や最終的な到達点には触れなかった。この慎重さは理にかなっている。約束しすぎる中央銀行は、悪い知らせに対応する自由を失いかねない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "raise rates",
+          "m": "利上げする"
+        },
+        {
+          "w": "take effect",
+          "m": "発効する"
+        },
+        {
+          "w": "prepare the ground",
+          "m": "地ならしをする"
+        },
+        {
+          "w": "unanimous",
+          "m": "全会一致の"
+        },
+        {
+          "w": "dissenter",
+          "m": "反対者"
+        },
+        {
+          "w": "choke off",
+          "m": "～を阻害する、息の根を止める"
+        },
+        {
+          "w": "fragile recovery",
+          "m": "脆弱な回復"
+        },
+        {
+          "w": "borrowing costs",
+          "m": "借り入れコスト"
+        },
+        {
+          "w": "destination",
+          "m": "到達点、行き先"
+        },
+        {
+          "w": "deserve attention",
+          "m": "注目に値する"
+        }
+      ]
+    },
+    {
+      "heading_en": "Why the bank moved",
+      "heading_ja": "なぜ日銀は動いたか",
+      "paragraphs": [
+        {
+          "en": "The main reason was the yen. In mid December the currency slid to about one hundred sixty-two per dollar, its weakest level in months. After the American central bank raised rates earlier this month, the gap between American and Japanese rates grew wider, and the pressure on the yen grew with it.",
+          "ja": "最大の理由は円だった。12月中旬、円は1ドル162円前後まで下落し、数か月ぶりの安値をつけた。今月初めに米国の中央銀行が利上げしたことで日米の金利差が広がり、円への圧力も強まった。"
+        },
+        {
+          "en": "A weak yen is not just a number on a screen. Japan buys nearly all its fuel and much of its food from abroad, so every drop in the currency pushes up import bills. Those costs travel quickly to factories, shops and, finally, to the family dinner table.",
+          "ja": "円安は画面上の数字にとどまらない。日本は燃料のほぼすべてと食料の多くを海外から買っており、通貨が下がるたびに輸入代金が膨らむ。そのコストは工場や商店へ、そして最後には家庭の食卓へと素早く伝わる。"
+        },
+        {
+          "en": "Inflation also gave the bank little room to wait. Prices have stayed at or above the two percent goal for a long time, and companies keep passing higher wages on to customers. Officials warned that delay could let price growth settle at an uncomfortable level.",
+          "ja": "物価の面でも、日銀に待つ余裕はほとんどなかった。物価は長期にわたり2%の目標かそれ以上で推移しており、企業は賃上げ分を顧客に転嫁し続けている。当局者は、対応が遅れれば物価上昇が望ましくない水準で定着しかねないと警告した。"
+        },
+        {
+          "en": "Oil adds another worry. Prices fell recently on hopes of peace in the Middle East, but the war with Iran is far from settled. Meanwhile, strong spending on artificial intelligence is keeping demand firm. The bank sees risks that point upward, and it acted accordingly.",
+          "ja": "原油も新たな懸念材料だ。最近は中東和平への期待で価格が下がったが、イランとの戦争は決着にはほど遠い。一方で、人工知能への旺盛な投資が需要を下支えしている。日銀は物価の上振れリスクを見ており、それに沿って行動した。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "slide",
+          "m": "下落する、滑り落ちる"
+        },
+        {
+          "w": "weakest level",
+          "m": "最安値"
+        },
+        {
+          "w": "widen",
+          "m": "広がる、拡大する"
+        },
+        {
+          "w": "import bill",
+          "m": "輸入代金"
+        },
+        {
+          "w": "pass on to",
+          "m": "～に転嫁する"
+        },
+        {
+          "w": "leave little room",
+          "m": "余地をほとんど残さない"
+        },
+        {
+          "w": "settle",
+          "m": "定着する、落ち着く"
+        },
+        {
+          "w": "far from settled",
+          "m": "決着にはほど遠い"
+        },
+        {
+          "w": "keep demand firm",
+          "m": "需要を堅調に保つ"
+        },
+        {
+          "w": "act accordingly",
+          "m": "それに応じて行動する"
+        }
+      ]
+    },
+    {
+      "heading_en": "Who pays and who gains",
+      "heading_ja": "誰が負担し、誰が得をするか",
+      "paragraphs": [
+        {
+          "en": "Higher rates create winners and losers. Savers will finally earn something on their deposits after decades of almost nothing. Banks should see wider lending margins. For retirees who live on interest, the change is long overdue, and it may slowly lift spending.",
+          "ja": "金利の上昇には勝者と敗者が生まれる。預金者は、何十年もほとんど何も得られなかった後で、ようやく利息を受け取れる。銀行は貸出の利ざやが広がるだろう。利息で暮らす退職者にとって、この変化はとうに待たれていたものであり、消費をゆっくり押し上げるかもしれない。"
+        },
+        {
+          "en": "The burden falls on borrowers. A quarter point on a floating rate mortgage may look small, but families already squeezed by food and energy bills will feel it. Small firms with variable rate loans face a similar squeeze. A loan of one hundred million yen costs about two hundred fifty thousand yen more each year.",
+          "ja": "負担は借り手にのしかかる。変動金利の住宅ローンの0.25ポイントは小さく見えるかもしれないが、食費やエネルギー代にすでに苦しむ家計には響く。変動金利で借りる中小企業も同じ圧迫に直面する。1億円の借り入れなら、年間の利払いが約25万円増える計算だ。"
+        },
+        {
+          "en": "The government must not look away. Targeted help for households with floating rate loans and for small companies in thin margin businesses would soften the blow. Such help should be temporary and precise, not a broad subsidy that fuels the very inflation the bank is trying to calm.",
+          "ja": "政府は目をそらしてはならない。変動金利で借りる家計や、利益率の薄い中小企業への的を絞った支援は、打撃を和らげるだろう。その支援は一時的で的確なものであるべきで、日銀が鎮めようとしているまさにその物価上昇をあおる幅広い補助金であってはならない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "winners and losers",
+          "m": "勝者と敗者"
+        },
+        {
+          "w": "long overdue",
+          "m": "とっくに実現すべき"
+        },
+        {
+          "w": "lending margin",
+          "m": "貸出の利ざや"
+        },
+        {
+          "w": "floating rate",
+          "m": "変動金利"
+        },
+        {
+          "w": "squeezed",
+          "m": "圧迫された、苦しい"
+        },
+        {
+          "w": "look away",
+          "m": "目をそらす"
+        },
+        {
+          "w": "soften the blow",
+          "m": "打撃を和らげる"
+        },
+        {
+          "w": "thin margin",
+          "m": "利益率が薄い"
+        },
+        {
+          "w": "fuel inflation",
+          "m": "物価上昇をあおる"
+        },
+        {
+          "w": "service debt",
+          "m": "債務の利払いをする"
+        }
+      ]
+    },
+    {
+      "heading_en": "The road ahead",
+      "heading_ja": "これからの道筋",
+      "paragraphs": [
+        {
+          "en": "Markets now expect another increase by spring and perhaps one more before the end of next year. The bank estimates that a neutral rate, which neither speeds up nor slows down the economy, lies somewhere between one point one and two point five percent. Today's level is nearing the middle.",
+          "ja": "市場は、春までにもう1回、来年末までにさらに1回の利上げを織り込み始めている。日銀は、景気を加速も減速もさせない中立金利が1.1%から2.5%のどこかにあると推計している。現在の水準はその中ほどに近づいている。"
+        },
+        {
+          "en": "That estimate is wide, and honesty about uncertainty is a virtue. The bank should explain each step in plain language, show the data behind it, and admit when the evidence is mixed. Clear communication lowers the risk of the sudden market swings that hurt ordinary savers.",
+          "ja": "その推計の幅は広いが、不確実性について率直であることは美徳である。日銀は一つひとつの判断を平易な言葉で説明し、その根拠となるデータを示し、証拠が割れているときはそう認めるべきだ。明確な発信は、一般の貯蓄者を苦しめる市場の急変動の危険を減らす。"
+        },
+        {
+          "en": "Political independence matters most of all. The two dissenters will be watched closely, and any hint that the government is leaning on the board would damage trust in both the bank and the yen. Prime Minister Takaichi should make clear that policy belongs to the bank.",
+          "ja": "とりわけ重要なのは政治からの独立である。反対した2人は厳しく注視されるだろうし、政府が政策委員会に圧力をかけているという気配が少しでもあれば、日銀と円の双方への信頼が傷つく。高市首相は、金融政策は日銀の仕事だと明確にすべきだ。"
+        },
+        {
+          "en": "Japan has waited a generation for normal interest rates. Reaching them without a crisis would be a real achievement. The path is narrow, and one more bad surprise from oil or from Washington could test it. Patience, openness and steady nerves will matter more than speed.",
+          "ja": "日本は一世代にわたり、正常な金利を待ち続けてきた。危機なくそこへ到達できれば、それは本物の成果である。道は狭く、原油やワシントンからのもう一つの悪い知らせが、それを試すかもしれない。速さよりも、忍耐と透明性、そして落ち着いた胆力のほうが重要になる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "neutral rate",
+          "m": "中立金利"
+        },
+        {
+          "w": "nearing the middle",
+          "m": "中ほどに近づく"
+        },
+        {
+          "w": "uncertainty",
+          "m": "不確実性"
+        },
+        {
+          "w": "in plain language",
+          "m": "平易な言葉で"
+        },
+        {
+          "w": "mixed evidence",
+          "m": "評価の割れる証拠"
+        },
+        {
+          "w": "market swing",
+          "m": "市場の急変動"
+        },
+        {
+          "w": "lean on",
+          "m": "～に圧力をかける"
+        },
+        {
+          "w": "independence",
+          "m": "独立性"
+        },
+        {
+          "w": "a generation",
+          "m": "一世代"
+        },
+        {
+          "w": "steady nerves",
+          "m": "落ち着いた胆力"
+        },
+        {
+          "w": "stormy",
+          "m": "荒れた"
+        }
+      ]
+    }
+  ]
+}

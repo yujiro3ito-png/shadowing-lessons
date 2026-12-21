@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bank of Japan lifts rates to a thirty-one-year high, and the road back to normal must stay narrow but open</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Economy & Business 7", "series_ja": "経済・ビジネス 7", "track": "45", "title_en": "The Bank of Japan lifts rates to a thirty-one-year high, and the road back to normal must stay narrow but open", "subtitle_en": "A weak yen and stubborn prices forced the bank's hand, but a split board and strained borrowers show why patience and clear words matter", "title_ja": "日銀が31年ぶりの高水準へ利上げ。正常化への道は狭くとも、開かれたままでなければならない", "subtitle_ja": "円安と粘り強い物価が日銀に決断を迫ったが、割れた採決と苦しむ借り手は、忍耐と明確な言葉の大切さを物語る", "source_en": "Original text based on reports from UPI, Market Business News and FXNX, Dec. 2026", "date_ja": "2026年12月22日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "The Bank of Japan raised its policy interest rate to one and a half percent on Friday, the highest level in thirty-one years. The decision took effect on Monday. It was the third increase this year, and few investors were surprised, since the central bank had prepared the ground carefully.", "ja": "日本銀行は金曜日、政策金利を1.5%に引き上げた。31年ぶりの高水準である。決定は月曜日に発効した。今年3回目の引き上げであり、日銀が入念に地ならしをしていたため、投資家の驚きは小さかった。"}, {"en": "Yet the vote was not unanimous. Seven of the nine board members backed the increase, while two asked for more time. Both dissenters were appointed under Prime Minister Sanae Takaichi, whose government has long worried that higher borrowing costs could choke off a fragile recovery.", "ja": "だが採決は全会一致ではなかった。9人の政策委員のうち7人が引き上げを支持し、2人はさらなる時間を求めた。反対した2人はいずれも高市早苗首相の下で任命された委員であり、高市政権は借り入れコストの上昇が脆弱な景気回復を損なうことを長く懸念してきた。"}, {"en": "That split deserves attention. It shows that the debate inside the bank is no longer about whether Japan should leave the era of near zero rates, but about how fast it should go. A healthy board argues openly, and the public should welcome that.", "ja": "この意見の割れは注目に値する。日銀内部の議論が、日本がゼロ金利に近い時代から抜け出すべきかどうかではなく、どれだけ速く進むべきかに移ったことを示している。健全な政策委員会は公然と議論するものであり、国民はそれを歓迎すべきだ。"}, {"en": "Governor Kazuo Ueda said the bank will keep raising rates if the economy and prices move as expected, but he avoided naming a date or a final destination. That caution is sensible. A central bank that promises too much can lose its freedom to respond to bad news.", "ja": "植田和男総裁は、経済と物価が想定どおりに推移すれば利上げを続けると述べたが、時期や最終的な到達点には触れなかった。この慎重さは理にかなっている。約束しすぎる中央銀行は、悪い知らせに対応する自由を失いかねない。"}], "vocab": [{"w": "raise rates", "m": "利上げする"}, {"w": "take effect", "m": "発効する"}, {"w": "prepare the ground", "m": "地ならしをする"}, {"w": "unanimous", "m": "全会一致の"}, {"w": "dissenter", "m": "反対者"}, {"w": "choke off", "m": "～を阻害する、息の根を止める"}, {"w": "fragile recovery", "m": "脆弱な回復"}, {"w": "borrowing costs", "m": "借り入れコスト"}, {"w": "destination", "m": "到達点、行き先"}, {"w": "deserve attention", "m": "注目に値する"}]}, {"heading_en": "Why the bank moved", "heading_ja": "なぜ日銀は動いたか", "paragraphs": [{"en": "The main reason was the yen. In mid December the currency slid to about one hundred sixty-two per dollar, its weakest level in months. After the American central bank raised rates earlier this month, the gap between American and Japanese rates grew wider, and the pressure on the yen grew with it.", "ja": "最大の理由は円だった。12月中旬、円は1ドル162円前後まで下落し、数か月ぶりの安値をつけた。今月初めに米国の中央銀行が利上げしたことで日米の金利差が広がり、円への圧力も強まった。"}, {"en": "A weak yen is not just a number on a screen. Japan buys nearly all its fuel and much of its food from abroad, so every drop in the currency pushes up import bills. Those costs travel quickly to factories, shops and, finally, to the family dinner table.", "ja": "円安は画面上の数字にとどまらない。日本は燃料のほぼすべてと食料の多くを海外から買っており、通貨が下がるたびに輸入代金が膨らむ。そのコストは工場や商店へ、そして最後には家庭の食卓へと素早く伝わる。"}, {"en": "Inflation also gave the bank little room to wait. Prices have stayed at or above the two percent goal for a long time, and companies keep passing higher wages on to customers. Officials warned that delay could let price growth settle at an uncomfortable level.", "ja": "物価の面でも、日銀に待つ余裕はほとんどなかった。物価は長期にわたり2%の目標かそれ以上で推移しており、企業は賃上げ分を顧客に転嫁し続けている。当局者は、対応が遅れれば物価上昇が望ましくない水準で定着しかねないと警告した。"}, {"en": "Oil adds another worry. Prices fell recently on hopes of peace in the Middle East, but the war with Iran is far from settled. Meanwhile, strong spending on artificial intelligence is keeping demand firm. The bank sees risks that point upward, and it acted accordingly.", "ja": "原油も新たな懸念材料だ。最近は中東和平への期待で価格が下がったが、イランとの戦争は決着にはほど遠い。一方で、人工知能への旺盛な投資が需要を下支えしている。日銀は物価の上振れリスクを見ており、それに沿って行動した。"}], "vocab": [{"w": "slide", "m": "下落する、滑り落ちる"}, {"w": "weakest level", "m": "最安値"}, {"w": "widen", "m": "広がる、拡大する"}, {"w": "import bill", "m": "輸入代金"}, {"w": "pass on to", "m": "～に転嫁する"}, {"w": "leave little room", "m": "余地をほとんど残さない"}, {"w": "settle", "m": "定着する、落ち着く"}, {"w": "far from settled", "m": "決着にはほど遠い"}, {"w": "keep demand firm", "m": "需要を堅調に保つ"}, {"w": "act accordingly", "m": "それに応じて行動する"}]}, {"heading_en": "Who pays and who gains", "heading_ja": "誰が負担し、誰が得をするか", "paragraphs": [{"en": "Higher rates create winners and losers. Savers will finally earn something on their deposits after decades of almost nothing. Banks should see wider lending margins. For retirees who live on interest, the change is long overdue, and it may slowly lift spending.", "ja": "金利の上昇には勝者と敗者が生まれる。預金者は、何十年もほとんど何も得られなかった後で、ようやく利息を受け取れる。銀行は貸出の利ざやが広がるだろう。利息で暮らす退職者にとって、この変化はとうに待たれていたものであり、消費をゆっくり押し上げるかもしれない。"}, {"en": "The burden falls on borrowers. A quarter point on a floating rate mortgage may look small, but families already squeezed by food and energy bills will feel it. Small firms with variable rate loans face a similar squeeze. A loan of one hundred million yen costs about two hundred fifty thousand yen more each year.", "ja": "負担は借り手にのしかかる。変動金利の住宅ローンの0.25ポイントは小さく見えるかもしれないが、食費やエネルギー代にすでに苦しむ家計には響く。変動金利で借りる中小企業も同じ圧迫に直面する。1億円の借り入れなら、年間の利払いが約25万円増える計算だ。"}, {"en": "The government must not look away. Targeted help for households with floating rate loans and for small companies in thin margin businesses would soften the blow. Such help should be temporary and precise, not a broad subsidy that fuels the very inflation the bank is trying to calm.", "ja": "政府は目をそらしてはならない。変動金利で借りる家計や、利益率の薄い中小企業への的を絞った支援は、打撃を和らげるだろう。その支援は一時的で的確なものであるべきで、日銀が鎮めようとしているまさにその物価上昇をあおる幅広い補助金であってはならない。"}], "vocab": [{"w": "winners and losers", "m": "勝者と敗者"}, {"w": "long overdue", "m": "とっくに実現すべき"}, {"w": "lending margin", "m": "貸出の利ざや"}, {"w": "floating rate", "m": "変動金利"}, {"w": "squeezed", "m": "圧迫された、苦しい"}, {"w": "look away", "m": "目をそらす"}, {"w": "soften the blow", "m": "打撃を和らげる"}, {"w": "thin margin", "m": "利益率が薄い"}, {"w": "fuel inflation", "m": "物価上昇をあおる"}, {"w": "service debt", "m": "債務の利払いをする"}]}, {"heading_en": "The road ahead", "heading_ja": "これからの道筋", "paragraphs": [{"en": "Markets now expect another increase by spring and perhaps one more before the end of next year. The bank estimates that a neutral rate, which neither speeds up nor slows down the economy, lies somewhere between one point one and two point five percent. Today's level is nearing the middle.", "ja": "市場は、春までにもう1回、来年末までにさらに1回の利上げを織り込み始めている。日銀は、景気を加速も減速もさせない中立金利が1.1%から2.5%のどこかにあると推計している。現在の水準はその中ほどに近づいている。"}, {"en": "That estimate is wide, and honesty about uncertainty is a virtue. The bank should explain each step in plain language, show the data behind it, and admit when the evidence is mixed. Clear communication lowers the risk of the sudden market swings that hurt ordinary savers.", "ja": "その推計の幅は広いが、不確実性について率直であることは美徳である。日銀は一つひとつの判断を平易な言葉で説明し、その根拠となるデータを示し、証拠が割れているときはそう認めるべきだ。明確な発信は、一般の貯蓄者を苦しめる市場の急変動の危険を減らす。"}, {"en": "Political independence matters most of all. The two dissenters will be watched closely, and any hint that the government is leaning on the board would damage trust in both the bank and the yen. Prime Minister Takaichi should make clear that policy belongs to the bank.", "ja": "とりわけ重要なのは政治からの独立である。反対した2人は厳しく注視されるだろうし、政府が政策委員会に圧力をかけているという気配が少しでもあれば、日銀と円の双方への信頼が傷つく。高市首相は、金融政策は日銀の仕事だと明確にすべきだ。"}, {"en": "Japan has waited a generation for normal interest rates. Reaching them without a crisis would be a real achievement. The path is narrow, and one more bad surprise from oil or from Washington could test it. Patience, openness and steady nerves will matter more than speed.", "ja": "日本は一世代にわたり、正常な金利を待ち続けてきた。危機なくそこへ到達できれば、それは本物の成果である。道は狭く、原油やワシントンからのもう一つの悪い知らせが、それを試すかもしれない。速さよりも、忍耐と透明性、そして落ち着いた胆力のほうが重要になる。"}], "vocab": [{"w": "neutral rate", "m": "中立金利"}, {"w": "nearing the middle", "m": "中ほどに近づく"}, {"w": "uncertainty", "m": "不確実性"}, {"w": "in plain language", "m": "平易な言葉で"}, {"w": "mixed evidence", "m": "評価の割れる証拠"}, {"w": "market swing", "m": "市場の急変動"}, {"w": "lean on", "m": "～に圧力をかける"}, {"w": "independence", "m": "独立性"}, {"w": "a generation", "m": "一世代"}, {"w": "steady nerves", "m": "落ち着いた胆力"}, {"w": "stormy", "m": "荒れた"}]}], "timings": [[0.0, 18.65], [19.65, 35.7], [36.7, 49.95], [50.95, 68.3], [69.3, 86.42], [87.42, 104.26], [105.26, 121.08], [122.08, 140.49], [141.49, 158.0], [159.0, 177.17], [178.17, 194.58], [195.58, 210.8], [211.8, 227.52], [228.52, 244.72], [245.72, 264.08]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
