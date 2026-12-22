@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "series_en": "Technology & AI 7",
+    "series_ja": "テクノロジー・AI 7",
+    "track": "46",
+    "title_en": "Rapidus delays its most advanced chips and turns to a digital twin, and public money deserves proof before more patience",
+    "subtitle_en": "Japan's chip champion has promised a virtual factory with Nvidia, but taxpayers need milestones, customers and plain talk about delays",
+    "title_ja": "ラピダスが先端半導体の量産を延期しデジタルツインに活路。公的資金にはさらなる忍耐の前に証拠が要る",
+    "subtitle_ja": "日本の半導体の旗手はエヌビディアと仮想工場を約束したが、納税者に必要なのは節目、顧客、そして遅れについての率直な説明だ",
+    "source_en": "Original text based on reports from Reuters, Bloomberg, Jiji and Nikkei Asia, Dec. 2026",
+    "date_ja": "2026年12月23日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "Rapidus, the Japanese chipmaker backed by the state, admitted early this month that it cannot deliver everything it promised on time. The company said it will postpone mass production of some of its most advanced chips, with certain products now expected in the year ending March 2029 or later.",
+          "ja": "国の支援を受ける日本の半導体メーカー、ラピダスは今月初め、約束したすべてを期限どおりには届けられないと認めた。同社は最先端チップの一部の量産を延期し、一部の製品は2029年3月期かそれ以降になる見通しだという。"
+        },
+        {
+          "en": "The firm had aimed to offer a single complete package for customers at once. It now plans a phased rollout instead, starting with simpler products. Executives blamed fast-rising customer demands, as artificial intelligence pushes chip designs to become more complex almost every season.",
+          "ja": "同社は顧客に完成した一式を一度に提供することを目指していた。しかし今は、より単純な製品から始める段階的な展開に切り替える。経営陣は、人工知能がほぼ毎シーズンのようにチップ設計を複雑にしているため、顧客の要求が急速に高まったことを理由に挙げた。"
+        },
+        {
+          "en": "Reports before the announcement told a harsher story. Bloomberg said the company had not yet produced working memory cells that were due by this summer, while Jiji reported trouble connecting transistors and raising the share of usable chips. Rapidus has not confirmed those details.",
+          "ja": "発表前の報道はもっと厳しい姿を伝えていた。ブルームバーグは、今夏までに完成するはずだった動作するメモリーセルをまだ作れていないと報じ、時事通信はトランジスタの接続や良品率の向上に問題があると伝えた。ラピダスはこうした詳細を認めていない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "deliver",
+          "m": "届ける、提供する"
+        },
+        {
+          "w": "mass production",
+          "m": "量産"
+        },
+        {
+          "w": "phased rollout",
+          "m": "段階的な展開"
+        },
+        {
+          "w": "blame A on B",
+          "m": "AをBのせいにする"
+        },
+        {
+          "w": "usable chips",
+          "m": "良品チップ"
+        },
+        {
+          "w": "customer demands",
+          "m": "顧客の要求"
+        },
+        {
+          "w": "state-backed",
+          "m": "国の支援を受けた"
+        },
+        {
+          "w": "admit",
+          "m": "認める"
+        }
+      ]
+    },
+    {
+      "heading_en": "A Software Copy of the Factory",
+      "heading_ja": "工場のソフトウェア上の複製",
+      "paragraphs": [
+        {
+          "en": "Six days later, the company tried to change the mood. At a trade show in Tokyo, it unveiled a plan to build a virtual replica of its new factory in Chitose, Hokkaido, and to run it together with Nvidia, the American maker of artificial intelligence processors.",
+          "ja": "6日後、同社は空気を変えようとした。東京の展示会で、北海道千歳市の新工場を仮想空間に複製し、米国のAI半導体大手エヌビディアと共同で運用する計画を公表したのである。"
+        },
+        {
+          "en": "The platform is called Rapidus Dream. Its idea is to test a customer's design and the manufacturing recipe on a computer first, then feed real data from the factory floor back into the model. The company says this will deliver the shortest time to market in the industry.",
+          "ja": "このプラットフォームはラピダス・ドリームと呼ばれる。顧客の設計と製造手順をまずコンピューター上で試し、その後、工場の現場から得た実データをモデルに戻すという発想だ。同社は、これが業界で最短の市場投入までの時間をもたらすと主張している。"
+        },
+        {
+          "en": "The idea is sensible. Simulation can catch mistakes before expensive wafers are wasted, and a young company without decades of experience needs every shortcut it can find. Rival giants have built their know-how slowly. Rapidus must borrow speed from software.",
+          "ja": "考え方は理にかなっている。シミュレーションは高価なウエハーが無駄になる前に誤りを見つけられるし、数十年の経験を持たない若い企業は、使えるあらゆる近道を必要とする。競合の巨大企業はノウハウをゆっくり積み上げてきた。ラピダスはソフトウェアから速さを借りねばならない。"
+        },
+        {
+          "en": "Even so, a digital twin is a tool, not a result. So far the company has named no customer who will be first to use it, and it has published no figures on yield or production time. Without such evidence, the announcement remains a promise wrapped in impressive vocabulary.",
+          "ja": "それでも、デジタルツインは道具であって成果ではない。これまでのところ、同社は最初に使う顧客の名前を挙げておらず、良品率や生産時間の数字も公表していない。そうした裏付けがなければ、この発表は立派な言葉に包まれた約束にとどまる。"
+        },
+        {
+          "en": "TSMC, the Taiwanese giant, began commercial output of two nanometer chips late last year. Every month of delay lets that lead grow, and it lets customers settle into other suppliers. A latecomer cannot assume that buyers will wait for it.",
+          "ja": "台湾の巨人TSMCは、昨年末に2ナノチップの商業生産を始めた。遅れが1か月続くごとにその差は広がり、顧客は他の供給元に落ち着いていく。後発の企業は、買い手が待ってくれると考えてはならない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "replica",
+          "m": "複製"
+        },
+        {
+          "w": "unveil",
+          "m": "公表する、披露する"
+        },
+        {
+          "w": "digital twin",
+          "m": "デジタルツイン"
+        },
+        {
+          "w": "time to market",
+          "m": "市場投入までの時間"
+        },
+        {
+          "w": "feed back into",
+          "m": "〜に戻す"
+        },
+        {
+          "w": "shortcut",
+          "m": "近道"
+        },
+        {
+          "w": "know-how",
+          "m": "ノウハウ"
+        },
+        {
+          "w": "sensible",
+          "m": "理にかなった"
+        }
+      ]
+    },
+    {
+      "heading_en": "Public Money, Public Patience",
+      "heading_ja": "公的資金と世論の忍耐",
+      "paragraphs": [
+        {
+          "en": "The stakes are high because the public is paying. Government subsidies to Rapidus have reached about one point seven two trillion yen, yet the company says it needs roughly five trillion yen in total. The gap must be filled by private investors, who are watching closely.",
+          "ja": "公的資金が投じられているだけに、事の重みは大きい。ラピダスへの政府補助金は約1.72兆円に達したが、同社は総額で約5兆円が必要だと説明している。その差額は民間の投資家が埋めねばならず、彼らは注意深く見守っている。"
+        },
+        {
+          "en": "A further tranche of one hundred fifty billion yen in state equity is expected to face review before April. That review will be the real test. Officials should ask hard questions about schedules, customers and technical progress, and they should publish honest answers for taxpayers.",
+          "ja": "さらに1500億円の政府出資は、4月までに審査を受ける見通しだ。この審査こそが本当の試金石になる。当局は日程、顧客、技術の進捗について厳しく問い、その誠実な答えを納税者に公表すべきである。"
+        },
+        {
+          "en": "Critics will say that the project should be stopped. That conclusion is too hasty. Advanced chips decide who leads in artificial intelligence, defense and manufacturing, and Japan lost its edge in this field long ago. Rebuilding it will take longer than one budget cycle.",
+          "ja": "批判する人々は、事業を打ち切るべきだと言うだろう。だがその結論は性急にすぎる。先端半導体は、人工知能、防衛、製造業で誰が先頭に立つかを左右するのであり、日本はこの分野での優位をとうの昔に失った。それを取り戻すには、一度の予算サイクルより長い時間がかかる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "subsidy",
+          "m": "補助金"
+        },
+        {
+          "w": "tranche",
+          "m": "(分割払いの)一回分"
+        },
+        {
+          "w": "state equity",
+          "m": "政府出資"
+        },
+        {
+          "w": "review",
+          "m": "審査"
+        },
+        {
+          "w": "taxpayer",
+          "m": "納税者"
+        },
+        {
+          "w": "hasty",
+          "m": "性急な"
+        },
+        {
+          "w": "edge",
+          "m": "優位"
+        },
+        {
+          "w": "budget cycle",
+          "m": "予算サイクル"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Japan Should Demand",
+      "heading_ja": "日本が求めるべきもの",
+      "paragraphs": [
+        {
+          "en": "Patience, however, must come with conditions. The government should set clear milestones for working test chips, yield rates and signed customers, and it should link each payment to them. Money that follows results protects both the company and the public.",
+          "ja": "ただし、忍耐には条件が伴わねばならない。政府は、動作する試作チップ、良品率、契約済みの顧客について明確な節目を定め、各回の支払いをそれに結びつけるべきだ。成果に連動する資金は、企業と国民の双方を守る。"
+        },
+        {
+          "en": "Transparency matters just as much. When a delay is likely, it is better to say so early than to let rumors reach the market first. Investors and partners forgive honest schedule changes far more easily than they forgive surprises that were hidden for months.",
+          "ja": "透明性も同じくらい重要である。遅れが避けられないなら、噂が先に市場へ届くより、早く自ら伝えるほうがよい。投資家や取引先は、数か月隠された驚きよりも、正直な日程変更のほうをはるかに容易に許す。"
+        },
+        {
+          "en": "Partnerships can also help. Working with Nvidia brings expertise and credibility, but Japan should avoid becoming dependent on a single foreign supplier of tools. Domestic equipment makers and universities deserve a larger role in this effort, so that skills stay at home.",
+          "ja": "提携も助けになる。エヌビディアとの協力は専門知識と信用をもたらすが、日本は道具の供給を単一の外国企業に頼る状態に陥ってはならない。技能が国内に残るよう、国内の装置メーカーや大学にも、この取り組みでより大きな役割を与えるべきだ。"
+        },
+        {
+          "en": "The lesson is larger than one company. Industrial policy works when ambition is matched by discipline. Rapidus has shown ambition and a clever plan. In the coming months it must show working chips, paying customers and the humility to report setbacks in plain language.",
+          "ja": "教訓は一企業にとどまらない。産業政策は、野心が規律と釣り合ったときに機能する。ラピダスは野心と巧みな計画を示した。これからの数か月で、動作するチップ、対価を払う顧客、そして挫折を平易な言葉で報告する謙虚さを示さねばならない。"
+        },
+        {
+          "en": "Citizens should also keep a sense of proportion. Building a leading factory from nothing is among the hardest tasks in modern industry, and setbacks are normal. The real danger lies not in a delay itself but in hiding it, or in spending without ever asking what was achieved.",
+          "ja": "国民は釣り合いの感覚も保つべきだ。何もないところから先端工場を築くのは現代産業で最も難しい仕事の一つであり、挫折は普通のことだ。本当の危険は遅れそのものではなく、それを隠すこと、あるいは何が達成されたかを問わずに支出を続けることにある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "milestone",
+          "m": "節目、達成目標"
+        },
+        {
+          "w": "link A to B",
+          "m": "AをBに結びつける"
+        },
+        {
+          "w": "transparency",
+          "m": "透明性"
+        },
+        {
+          "w": "rumor",
+          "m": "噂"
+        },
+        {
+          "w": "setback",
+          "m": "挫折、後退"
+        },
+        {
+          "w": "dependent on",
+          "m": "〜に依存した"
+        },
+        {
+          "w": "discipline",
+          "m": "規律"
+        },
+        {
+          "w": "humility",
+          "m": "謙虚さ"
+        }
+      ]
+    }
+  ]
+}
