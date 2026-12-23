@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Congress backs the Moon base and the station's extension, and Japan should turn its seat on Artemis into a written promise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Science & Environment 6", "series_ja": "科学・環境 6", "track": "47", "title_en": "Congress backs the Moon base and the station's extension, and Japan should turn its seat on Artemis into a written promise", "subtitle_en": "A bipartisan NASA law restores direction after months of doubt, but authorization is not funding, and the first landing has already slipped once", "title_ja": "米議会が月面基地と宇宙ステーション延長を後押し。日本は、アルテミス計画の搭乗枠を文書の約束に変えよ", "subtitle_ja": "超党派のNASA授権法は数か月の迷いに終止符を打つが、授権は予算ではなく、最初の着陸もすでに一度延びている", "source_en": "Original text based on reports from the U.S. Senate Commerce Committee, the House Science Committee and TASS, Dec. 2026", "date_ja": "2026年12月24日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "Congress has sent the White House a long-awaited bill that sets the course for American space policy. The NASA Authorization Act of 2026, approved in December, backs the Artemis program, authorizes a permanent base on the Moon, and extends the International Space Station through the year 2032.", "ja": "米議会は、米国の宇宙政策の針路を定める待望の法案をホワイトハウスに送った。12月に可決された2026年NASA授権法は、アルテミス計画を支持し、月面の恒久基地を認め、国際宇宙ステーションの運用を2032年まで延ばすものである。"}, {"en": "Such bills rarely make headlines, because they guide spending rather than provide it. Yet this one matters. It was negotiated by Republicans and Democrats from both chambers, and it arrives after months of doubt about whether the nation would keep its promise to return astronauts to the lunar surface.", "ja": "この種の法案は、予算を与えるのではなく方向を示すだけなので、あまり注目されない。だがこの法案は重要だ。上下両院の共和党と民主党が交渉してまとめたもので、宇宙飛行士を月面に戻すという約束を米国が守るのか、数か月にわたり疑問が出ていた中で成立した。"}, {"en": "The timing is no accident. The agency has already admitted that the third Artemis mission will no longer land on the Moon. It will instead test docking between the Orion capsule and commercial landers in Earth orbit, and the first landing now belongs to a later flight aimed at 2028.", "ja": "この時期の成立は偶然ではない。NASAはすでに、アルテミス計画の3回目の飛行では月面着陸を行わないと認めている。代わりに地球周回軌道で、オリオン宇宙船と民間の着陸船とのドッキングを試験し、最初の着陸はそれ以降の飛行で、2028年を目標とすることになった。"}, {"en": "Supporters in Congress say the bill restores certainty. Senator Ted Cruz called it a national security and economic imperative that America, not China, leads in the final frontier. That rivalry is the real engine behind the bipartisan deal.", "ja": "議会の支持者は、この法案が確実性を取り戻すと言う。テッド・クルーズ上院議員は、最後のフロンティアで主導するのは中国ではなく米国であるべきで、それは安全保障と経済の至上命題だと述べた。この競争意識こそが超党派合意の真の原動力である。"}], "vocab": [{"w": "long-awaited", "m": "待望の"}, {"w": "authorize", "m": "〜を認可する、正式に認める"}, {"w": "chamber", "m": "議院（上院・下院）"}, {"w": "lunar surface", "m": "月面"}, {"w": "negotiate", "m": "交渉してまとめる"}, {"w": "dock", "m": "ドッキングする"}, {"w": "bipartisan", "m": "超党派の"}, {"w": "imperative", "m": "至上命題、避けられない要請"}, {"w": "rivalry", "m": "競争関係、対抗意識"}]}, {"heading_en": "What the bill promises", "heading_ja": "法案が約束するもの", "paragraphs": [{"en": "The law directs the agency to keep the Space Launch System and Orion available so that astronauts can return to the lunar surface in 2028. It also encourages the use of commercial landers and lunar vehicles, so private companies will carry a growing share.", "ja": "法律は、2028年に宇宙飛行士が月面へ戻れるよう、大型ロケットのスペース・ローンチ・システムとオリオンを使える状態に保つようNASAに求めている。民間の着陸船や月面車両の活用も促しており、民間企業が担う仕事の割合は今後さらに増える。"}, {"en": "Most striking is the Moon base. The bill tells NASA to build an outpost on the lunar surface and to prioritize its first elements by the end of 2030. That goal is not easy, but it gives engineers a target and gives contractors a reason to plan.", "ja": "最も目を引くのは月面基地である。法案はNASAに月面の拠点を建設するよう命じ、最初の要素を2030年末までに優先して整えるとしている。この目標は容易ではないが、技術者には目標を、受注企業には計画を立てる根拠を与える。"}, {"en": "Other parts of the bill look quieter but may matter just as much. It asks the agency to study nuclear power and advanced propulsion for travel beyond Earth orbit, and it gives Johnson Space Center a leading role in low Earth orbit. It also proposes a Space Academy to train the next workforce.", "ja": "法案の他の部分は地味に見えるが、同じくらい重要かもしれない。地球周回軌道の外へ向かうための原子力と先進的な推進技術の研究をNASAに求め、低軌道の開発ではジョンソン宇宙センターに主導的な役割を与えている。次世代の人材を育てる宇宙アカデミーの構想も盛り込まれた。"}, {"en": "The space station decision deserves attention too. Extending its life to 2032 gives commercial stations more time to be built before the old laboratory is retired. Without that bridge, the United States could face a gap in orbit while China's station keeps flying.", "ja": "宇宙ステーションに関する判断にも注目すべきだ。運用を2032年まで延ばせば、古い実験施設を退役させるまでに、民間の宇宙ステーションを建設する時間が増える。この橋渡しがなければ、中国の宇宙ステーションが飛び続ける中、米国は軌道上に空白を抱えかねない。"}], "vocab": [{"w": "direct A to do", "m": "Aに〜するよう指示する"}, {"w": "commercial", "m": "民間の、商業の"}, {"w": "share of", "m": "〜の割合、分担"}, {"w": "outpost", "m": "拠点、前哨基地"}, {"w": "prioritize", "m": "優先する"}, {"w": "contractor", "m": "受注企業、請負業者"}, {"w": "propulsion", "m": "推進（技術）"}, {"w": "workforce", "m": "人材、労働力"}, {"w": "retire", "m": "退役させる"}, {"w": "bridge", "m": "橋渡し、つなぎ"}]}, {"heading_en": "A view from Japan", "heading_ja": "日本から見て", "paragraphs": [{"en": "For Japan, this is not a distant debate. Under an agreement signed in 2024, Japan will provide a pressurized rover for the Artemis program, and in return two Japanese astronauts are to walk on the Moon. Every delay in Washington therefore reaches the engineers who build that vehicle.", "ja": "日本にとって、これは遠い国の議論ではない。2024年に署名された合意に基づき、日本はアルテミス計画に与圧ローバーを提供し、見返りに二人の日本人宇宙飛行士が月面を歩くことになっている。ワシントンでの遅れは、この車両を造る技術者に直接響く。"}, {"en": "Tokyo has long treated the partnership as a bargain. It pays with technology and money, and it gains a place in the most visible human mission of the century. That bargain depends on American stability, and a clear law from Congress is more reassuring than any speech by an official.", "ja": "日本は長年、この協力を割のよい取引と見てきた。技術と資金を出す代わりに、今世紀で最も注目される有人計画の一角を得る。その取引は米国の安定に左右されるので、議会が定めた明確な法律は、どんな高官の演説よりも安心材料になる。"}, {"en": "Still, Japan should not assume that its seat is permanent. The first landing has slipped once and could slip again. The landers are still under development, the schedule is tight, and rivals are moving quickly. Tokyo should ask for firm dates and written commitments about the astronaut seats.", "ja": "それでも、日本は自国の席が永久に約束されたと考えるべきではない。最初の着陸はすでに一度延び、再び延びる可能性がある。着陸船はまだ開発の途上にあり、日程は厳しく、競争相手は急速に動いている。日本は確かな日程と、宇宙飛行士の搭乗枠に関する文書での確約を求めるべきだ。"}, {"en": "At the same time, Japan has strengths of its own. Its small lunar landers, its experience with sample return missions, and its record of reliable hardware make it a partner that others want. The country should use that leverage to shape the rules for the lunar surface rather than just follow them.", "ja": "同時に、日本には独自の強みがある。小型の月着陸機、サンプルを持ち帰る探査の経験、信頼性の高い機器という実績が、日本を各国が求めるパートナーにしている。この影響力を生かし、月面のルールに従うだけでなく、その形成にも関わるべきである。"}], "vocab": [{"w": "pressurized rover", "m": "与圧ローバー（宇宙服なしで乗れる月面車）"}, {"w": "in return", "m": "見返りに"}, {"w": "bargain", "m": "取引、掘り出し物"}, {"w": "reassuring", "m": "安心させる"}, {"w": "slip", "m": "（日程が）遅れる"}, {"w": "firm", "m": "確定した、確かな"}, {"w": "commitment", "m": "確約、約束"}, {"w": "leverage", "m": "影響力、てこ"}, {"w": "shape", "m": "形づくる"}, {"w": "sample return", "m": "試料回収"}]}, {"heading_en": "The cost of ambition", "heading_ja": "野心の代償", "paragraphs": [{"en": "The bill is not without weaknesses. An authorization sets a ceiling, not a payment, and the money must still come from separate budget votes. Many past plans in space policy collapsed because the funding never matched the words, and this one could suffer the same fate.", "ja": "法案には弱点もある。授権は支出の上限を定めるだけで支払いではなく、資金は別の予算採決で確保しなければならない。宇宙政策では、言葉に見合う資金が付かずに破綻した計画が過去に数多くあり、今回も同じ運命をたどりかねない。"}, {"en": "There is also a question of purpose. A race with China can unite Congress, but it can also push the agency toward flags and footprints at the expense of science. The lawmakers wisely wrote that future missions must carry scientific goals, and they should hold the agency to that promise.", "ja": "目的をめぐる問題もある。中国との競争は議会を団結させるが、科学を犠牲にして旗と足跡を競う方向へNASAを押しやる恐れもある。議員たちが、今後の飛行には科学的な目標を持たせると明記したのは賢明であり、その約束をNASAに守らせ続けるべきだ。"}, {"en": "The right response is cautious support. The bill gives American and allied space programs a rare period of political calm. Japan should welcome it, press for clear commitments, and prepare its own part of the mission, because the Moon will reward only those who arrive with both patience and hardware.", "ja": "適切な対応は、慎重な支持である。この法案は、米国と同盟国の宇宙計画に、まれな政治的安定の時期をもたらす。日本はこれを歓迎し、明確な約束を求め、自らの分担の準備を進めるべきだ。月は、忍耐と機器の両方を携えて到達した者にしか報いないからである。"}], "vocab": [{"w": "authorization", "m": "授権、認可"}, {"w": "ceiling", "m": "上限"}, {"w": "collapse", "m": "崩壊する"}, {"w": "fate", "m": "運命"}, {"w": "at the expense of", "m": "〜を犠牲にして"}, {"w": "hold A to B", "m": "AにBを守らせる"}, {"w": "scientific goal", "m": "科学的目標"}, {"w": "allied", "m": "同盟の"}, {"w": "rare", "m": "まれな"}, {"w": "patience", "m": "忍耐"}]}], "timings": [[0.0, 19.06], [20.06, 38.82], [39.82, 56.98], [57.98, 74.14], [75.14, 89.99], [90.99, 105.61], [106.61, 124.66], [125.66, 141.76], [142.76, 160.81], [161.81, 176.66], [177.66, 195.11], [196.11, 212.43], [213.43, 228.79], [229.79, 247.0], [248.0, 267.61]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
