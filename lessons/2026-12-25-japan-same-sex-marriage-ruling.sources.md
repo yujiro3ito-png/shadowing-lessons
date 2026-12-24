@@ -1,0 +1,4 @@
+- https://www.thestandard.com.hk/world/article/351422/Japan-city-appeals-landmark-ruling-recognising-overseas-same-sex-marriage
+- https://www.thestar.com.my/news/world/2026/12/15/japan-city-appeals-landmark-ruling-recognising-overseas-same-sex-marriage
+- https://www.thepinknews.com/2026/12/15/japan-overseas-same-sex-marriage-appeal/
+- https://www.khaosodenglish.com/news/international/2026/12/04/groundbreaking-japan-court-ruling-recognises-overseas-same-sex-marriage/amp/

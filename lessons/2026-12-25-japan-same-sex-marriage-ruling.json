@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "series_en": "Society & Culture 6",
+    "series_ja": "社会・文化 6",
+    "track": "48",
+    "title_en": "A Japanese court recognizes a marriage made abroad, and a city's appeal should not be allowed to stall the Diet",
+    "subtitle_en": "Amagasaki's challenge is legal and understandable, but five of six high courts have already called the ban unconstitutional, and the Supreme Court will hear the question in March",
+    "title_ja": "日本の裁判所が海外で成立した同性婚を認めた。尼崎市の控訴を、国会が動かない理由にしてはならない",
+    "subtitle_ja": "市の控訴は合法で理解もできるが、高裁6件中5件が同性婚の禁止を違憲と判断しており、最高裁は3月に審理する",
+    "source_en": "Original text based on reports from AFP, Kyodo, The Star and PinkNews, Dec. 2026",
+    "date_ja": "2026年12月25日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "A family court near Osaka has done something no Japanese court had done before. Early this month, it ruled that a marriage between two women, performed in France, is valid under Japanese law. The city of Amagasaki must therefore accept the couple's paperwork. Last week, the city announced that it would appeal.",
+          "ja": "大阪近郊の家庭裁判所が、日本の裁判所でこれまでになかった判断を下した。今月初め、フランスで成立した女性同士の婚姻は日本の法律でも有効だと認めたのである。このため尼崎市は夫婦の届け出を受理しなければならない。しかし市は先週、控訴する方針を明らかにした。"
+        },
+        {
+          "en": "The couple are Rei Watanabe-Prosper, a Japanese citizen, and her French partner, Coralie. They married in France in 2018 and still live there. When the city refused their notification, they sued in 2023. After three years of waiting, they finally heard a judge say what they had long believed.",
+          "ja": "原告は日本国籍のワタナベ・プロスペールさんと、フランス人のパートナーのコラリーさんである。2人は2018年にフランスで結婚し、今も同国で暮らしている。市が届け出を受け付けなかったため、2023年に提訴した。3年の待機を経て、長く信じてきたことをついに裁判官の口から聞いたのである。"
+        },
+        {
+          "en": "Legal experts believe this is the first Japanese ruling to recognize an overseas same-sex marriage under the family registration law. Its importance should not be exaggerated, however. A family court decision does not bind other judges, and it does not change the law. It simply shows that a different reading is possible.",
+          "ja": "専門家は、戸籍法の下で海外の同性婚を認めた日本初の判断だとみている。ただし、その意義を誇張すべきではない。家庭裁判所の決定は他の裁判官を拘束せず、法律を変えるものでもない。別の解釈が可能だと示したにすぎない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "family court",
+          "m": "家庭裁判所"
+        },
+        {
+          "w": "perform a marriage",
+          "m": "婚姻を成立させる"
+        },
+        {
+          "w": "valid",
+          "m": "有効な"
+        },
+        {
+          "w": "accept paperwork",
+          "m": "書類を受理する"
+        },
+        {
+          "w": "appeal",
+          "m": "控訴する、上訴する"
+        },
+        {
+          "w": "sue",
+          "m": "提訴する"
+        },
+        {
+          "w": "recognize",
+          "m": "承認する、認める"
+        },
+        {
+          "w": "family registration law",
+          "m": "戸籍法"
+        },
+        {
+          "w": "bind",
+          "m": "拘束する"
+        },
+        {
+          "w": "exaggerate",
+          "m": "誇張する"
+        }
+      ]
+    },
+    {
+      "heading_en": "A city caught in the middle",
+      "heading_ja": "市は板挟みになった",
+      "paragraphs": [
+        {
+          "en": "Why would a city appeal? Amagasaki's mayor said he consulted the national government first, and he pointed to the possible effect on the family registry system. That is an honest worry. Local clerks follow national rules, and no mayor wants to be the one who quietly rewrites them.",
+          "ja": "なぜ市は控訴するのか。尼崎市長は、まず国に相談したと述べ、戸籍制度への影響の可能性を挙げた。これは正直な懸念である。地方の窓口は国のルールに従っており、それを黙って書き換える役を担いたい首長はいない。"
+        },
+        {
+          "en": "But this explanation also reveals the real problem. A city should not have to choose between a couple's dignity and a central government's silence. When local officials are asked to decide a question of this size alone, they will naturally retreat into caution. The fault lies with those who have left the question unanswered.",
+          "ja": "だが、この説明は本当の問題も浮き彫りにしている。市が、夫婦の尊厳と国の沈黙のどちらかを選ばされてはならない。これほど大きな問いを地方の担当者だけで判断するよう求められれば、慎重論に退くのは当然である。責任は、問いを放置してきた側にある。"
+        },
+        {
+          "en": "The appeal is also a legal right, and the city is entitled to use it. A higher court may well clarify what this single decision cannot. Nobody should treat an appeal as an insult. What matters is whether the process leads to a clear answer, and how long the couple must wait for it.",
+          "ja": "控訴は法的な権利であり、市にはそれを行使する資格がある。上級審が、この1件の決定では示せないことを明確にする可能性も十分にある。控訴を侮辱と受け取るべきではない。大切なのは、手続きが明確な答えにたどり着くかどうか、そして夫婦がいつまで待たされるかである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "be caught in the middle",
+          "m": "板挟みになる"
+        },
+        {
+          "w": "consult",
+          "m": "相談する"
+        },
+        {
+          "w": "registry",
+          "m": "登録簿、戸籍"
+        },
+        {
+          "w": "clerk",
+          "m": "窓口担当者"
+        },
+        {
+          "w": "dignity",
+          "m": "尊厳"
+        },
+        {
+          "w": "retreat into",
+          "m": "～に逃げ込む"
+        },
+        {
+          "w": "be entitled to",
+          "m": "～する資格がある"
+        },
+        {
+          "w": "clarify",
+          "m": "明確にする"
+        },
+        {
+          "w": "insult",
+          "m": "侮辱"
+        }
+      ]
+    },
+    {
+      "heading_en": "The courts have already spoken",
+      "heading_ja": "司法はすでに語っている",
+      "paragraphs": [
+        {
+          "en": "This case does not stand alone. Five of the six high court rulings so far have found that excluding same-sex couples from marriage is unconstitutional. The one dissenting ruling is the exception. The weight of judicial opinion, across different regions and different judges, points steadily in a single direction.",
+          "ja": "この件は孤立した事例ではない。これまでの高等裁判所の判決6件のうち5件が、同性カップルを婚姻から除外することは憲法違反だと判断した。異なる判断を示した1件は例外である。地域も裁判官も異なるのに、司法の見方は一貫して同じ方向を向いている。"
+        },
+        {
+          "en": "The Supreme Court has now said it will hold hearings on the question on the twenty-fourth of March next year. That date matters. It means the highest court intends to settle what lower courts have debated for years, and it gives the public a clear moment to prepare for a decision.",
+          "ja": "最高裁は、この問題について来年3月24日に弁論を開くと発表した。この日付は重要である。下級審が長年議論してきた問題に、最高裁が決着をつける意思を示したことを意味し、国民にも判断に備える明確な節目を与える。"
+        },
+        {
+          "en": "Parliament should not wait for that day. When judges repeatedly say that a law may violate the constitution, legislators are expected to respond. Courts can interpret and, at most, order a remedy. Only the Diet can design a system that works for registries, schools, employers and families alike.",
+          "ja": "国会はその日を待つべきではない。裁判官が繰り返し、ある法律が憲法に反しうると述べているなら、立法府は応えることが期待される。裁判所にできるのは解釈と、せいぜい救済の命令までだ。戸籍、学校、企業、家族のすべてに機能する制度を設計できるのは、国会だけである。"
+        },
+        {
+          "en": "Public opinion has also moved. Opinion polls over the past several years have shown majority support for same-sex marriage, and the support is strongest among the young. Many companies already offer benefits to same-sex partners, and many local governments issue partnership certificates. Society is plainly ahead of the statute book.",
+          "ja": "世論も動いてきた。ここ数年の世論調査では、同性婚への支持が過半数を占め、若い世代ほど強い。すでに多くの企業が同性パートナーに福利厚生を提供し、多くの自治体がパートナーシップ証明書を発行している。社会は明らかに法律の先を行っている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "stand alone",
+          "m": "単独で存在する"
+        },
+        {
+          "w": "exclude",
+          "m": "除外する"
+        },
+        {
+          "w": "unconstitutional",
+          "m": "憲法違反の"
+        },
+        {
+          "w": "dissenting",
+          "m": "異議を唱える"
+        },
+        {
+          "w": "judicial",
+          "m": "司法の"
+        },
+        {
+          "w": "hold hearings",
+          "m": "弁論を開く"
+        },
+        {
+          "w": "settle",
+          "m": "決着をつける"
+        },
+        {
+          "w": "violate",
+          "m": "違反する"
+        },
+        {
+          "w": "legislator",
+          "m": "立法者、議員"
+        },
+        {
+          "w": "remedy",
+          "m": "救済措置"
+        },
+        {
+          "w": "partnership certificate",
+          "m": "パートナーシップ証明書"
+        },
+        {
+          "w": "statute book",
+          "m": "法令集、法律"
+        }
+      ]
+    },
+    {
+      "heading_en": "What a fair answer looks like",
+      "heading_ja": "公正な答えとは",
+      "paragraphs": [
+        {
+          "en": "Critics say that changing marriage law would damage traditional family values. That argument deserves a hearing, but it needs evidence. No one has shown how a neighbor's marriage weakens another household. Countries that have opened marriage to same-sex couples, including every other member of the Group of Seven, still have families.",
+          "ja": "批判する人々は、婚姻法の変更は伝統的な家族観を損なうと主張する。この主張には耳を傾ける価値があるが、根拠が要る。隣人の結婚が別の家庭をどう弱めるのかを示した人はいない。同性カップルに婚姻を開いた国々は、他の主要7か国のすべてを含め、今も家族に満ちている。"
+        },
+        {
+          "en": "A fair answer need not be rushed or reckless. Lawmakers could start by recognizing marriages performed abroad, which is exactly what this family court did. That step would resolve the painful cases first and give officials time to debate the larger design of a domestic system.",
+          "ja": "公正な答えは、拙速でも無謀でもある必要はない。議員は、まず海外で成立した婚姻を認めることから始められる。今回の家庭裁判所がまさにそうした。この一歩で、最も痛みの大きい事例を先に解決し、国内制度の全体像を議論する時間も確保できる。"
+        },
+        {
+          "en": "The government, for its part, should stop treating the courts as a shield. Telling a city to wait for a judge is not leadership. The prime minister has spoken often about a society in which everyone can take part. This is a chance to show what that phrase means in practice.",
+          "ja": "政府の側も、裁判所を盾にするのをやめるべきである。市に判決を待てと告げるのは、指導力ではない。首相は、誰もが参加できる社会について何度も語ってきた。この言葉が実際に何を意味するのかを示す好機である。"
+        },
+        {
+          "en": "In the end, this story is about two women who want their marriage to be real in the country where one of them was born. The appeal will take months, and the Supreme Court's hearing will take longer. The Diet, however, can act at any time, and it should.",
+          "ja": "結局のところ、この物語は、自分たちの結婚を、一方が生まれた国でも現実のものにしたいと願う2人の女性の話である。控訴審には数か月、最高裁の審理にはさらに時間がかかるだろう。しかし国会は、いつでも動くことができる。そして動くべきである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "family values",
+          "m": "家族観"
+        },
+        {
+          "w": "deserve a hearing",
+          "m": "聞く価値がある"
+        },
+        {
+          "w": "evidence",
+          "m": "根拠、証拠"
+        },
+        {
+          "w": "reckless",
+          "m": "無謀な"
+        },
+        {
+          "w": "lawmaker",
+          "m": "議員"
+        },
+        {
+          "w": "domestic",
+          "m": "国内の"
+        },
+        {
+          "w": "painful",
+          "m": "つらい、痛みを伴う"
+        },
+        {
+          "w": "shield",
+          "m": "盾"
+        },
+        {
+          "w": "leadership",
+          "m": "指導力"
+        },
+        {
+          "w": "in practice",
+          "m": "実際には"
+        },
+        {
+          "w": "in the end",
+          "m": "結局のところ"
+        },
+        {
+          "w": "take part",
+          "m": "参加する"
+        }
+      ]
+    }
+  ]
+}
