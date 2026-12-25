@@ -1,0 +1,5 @@
+- https://www.rescue.org/press-release/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households
+- https://www.healio.com/news/infectious-disease/20261202/vaccine-targeting-rare-ebola-virus-joins-trial-in-drc-as-deaths-top-6k
+- https://nairametrics.com/2026/12/11/gavi-commits-another-50-million-to-congo-ebola-fight-as-vaccine-funding-rebounds/
+- https://www.aljazeera.com/news/2026/9/16/ebola-fight-in-drc-far-from-over-warns-who-chief
+- https://www.worldbank.org/en/news/press-release/2026/10/13/world-bank-group-expands-ongoing-support-for-ebola-response-in-drc-and-the-region

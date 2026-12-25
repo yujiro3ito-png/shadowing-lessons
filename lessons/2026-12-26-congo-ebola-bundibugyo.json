@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "series_en": "Weekly Focus 15",
+    "series_ja": "今週の焦点 15",
+    "track": "49",
+    "title_en": "Congo's Ebola outbreak passes thirteen thousand cases, and the world cannot treat a second-largest epidemic as a local story",
+    "subtitle_en": "With no approved vaccine for the Bundibugyo strain, trials are racing ahead, but fear, conflict and aid cuts are what truly decide how long this lasts",
+    "title_ja": "コンゴのエボラ感染が1万3000人を超えた。史上2番目の規模の流行を、現地だけの問題にしてはならない",
+    "subtitle_ja": "ブンディブギョ株には承認ワクチンがなく、試験は急ピッチで進むが、流行の長さを決めるのは恐れと紛争と援助削減である",
+    "source_en": "Original text based on reports from the International Rescue Committee, Healio, Gavi and Nairametrics, Dec. 2026",
+    "date_ja": "2026年12月26日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "The Democratic Republic of Congo is fighting the largest Ebola outbreak in its history, and the world has been slow to notice. Since May, the Bundibugyo strain has infected more than thirteen thousand people and killed more than six thousand. It is the second largest ever recorded.",
+          "ja": "コンゴ民主共和国は同国史上最大のエボラ出血熱の流行と闘っているが、世界の注目は鈍かった。5月以降、ブンディブギョ株は1万3000人超に感染し、6000人超の命を奪った。記録上で2番目の規模であり、これまで以上の関心を集めて当然である。"
+        },
+        {
+          "en": "The outbreak began in Ituri Province and has since reached eight provinces. Its center has shifted to Beni, in North Kivu, where more new cases have appeared since early November than in any other health zone. Cases have also been confirmed in Uganda and several other countries, which shows how easily a regional crisis can cross borders.",
+          "ja": "流行はイトゥリ州で始まり、その後8つの州に広がった。中心は北キブ州のベニに移り、11月初め以降、国内のどの保健区よりも多くの新規感染が出ている。ウガンダなど他国でも感染が確認されており、地域の危機が国境を越えやすいことを物語る。"
+        },
+        {
+          "en": "The speed is alarming. According to the International Rescue Committee, deaths reached one thousand in under ten weeks. In West Africa in 2014, the same toll took eight months. A disease left alone moves faster than any budget meeting or committee.",
+          "ja": "流行の速さは深刻だ。国際救援委員会によれば、死者は10週間足らずで1000人に達した。2014年の西アフリカでは同じ数に8か月かかった。放置された病気は、予算会議や委員会よりも速く進む。"
+        },
+        {
+          "en": "The central difficulty is medical. The Bundibugyo strain has no approved vaccine and no approved treatment. The vaccines that saved lives in earlier outbreaks were designed for a different strain of the virus. Doctors on the ground are therefore left with basic care, isolation and the slow work of tracing every contact.",
+          "ja": "最大の困難は医療面にある。ブンディブギョ株には承認されたワクチンも治療薬もない。過去の流行で命を救ったワクチンは、別の株を想定して作られたものだった。このため現場の医師は、基本的なケアと隔離、そして接触者を一人ずつ追う地道な作業に頼るしかない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "largest on record",
+          "m": "記録上最大の"
+        },
+        {
+          "w": "strain",
+          "m": "（ウイルスの）株"
+        },
+        {
+          "w": "infect",
+          "m": "感染させる"
+        },
+        {
+          "w": "toll",
+          "m": "犠牲者数"
+        },
+        {
+          "w": "epicenter",
+          "m": "中心地"
+        },
+        {
+          "w": "cross borders",
+          "m": "国境を越える"
+        },
+        {
+          "w": "alarming",
+          "m": "深刻な、警戒すべき"
+        },
+        {
+          "w": "approved",
+          "m": "承認された"
+        },
+        {
+          "w": "isolation",
+          "m": "隔離"
+        },
+        {
+          "w": "trace contacts",
+          "m": "接触者を追跡する"
+        }
+      ]
+    },
+    {
+      "heading_en": "A race between science and the virus",
+      "heading_ja": "科学とウイルスの競走",
+      "paragraphs": [
+        {
+          "en": "Scientists are not standing still. A vaccine candidate developed at the University of Oxford with the Serum Institute of India moved from a first human trial in July to testing in Uganda in October. It has now joined a large trial in Bunia, in Ituri Province, a remarkable pace for medicine.",
+          "ja": "科学者たちも手をこまねいてはいない。オックスフォード大学とインドのセラム研究所が開発したワクチン候補は、7月の初の人への試験から、10月のウガンダでの試験へと進んだ。現在はイトゥリ州ブニアでの大規模試験に加わっており、医学としては驚くべき速さである。"
+        },
+        {
+          "en": "The Tumaini trial tests three vaccines against the same strain. They include the Oxford candidate, a licensed vaccine made by Merck, and an experimental product from Moderna. Volunteers are chosen through ring vaccination, which means that contacts of confirmed patients, and the contacts of those contacts, are offered a shot first.",
+          "ja": "トゥマイニ試験は、同じ株に対して3種類のワクチンを試す。オックスフォードの候補、メルク社の承認済みワクチン、そしてモデルナの試験的製品である。被験者はリング接種で選ばれ、確定患者の接触者と、その接触者の接触者が優先して接種を受ける。"
+        },
+        {
+          "en": "Money is moving as well. Last week, the vaccine alliance Gavi pledged another fifty million dollars, bringing its total for Congo this year to one hundred million. The World Bank has also added new financing. Donors can act quickly when the danger becomes impossible to ignore.",
+          "ja": "資金も動き出している。先週、ワクチン同盟のGaviは新たに5000万ドルの拠出を決め、今年のコンゴ向けの総額は1億ドルに達した。世界銀行も新たな融資を加えた。危険が無視できなくなれば、支援国は素早く動けるのである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "candidate",
+          "m": "候補（ワクチン候補）"
+        },
+        {
+          "w": "by the standards of",
+          "m": "～の基準では"
+        },
+        {
+          "w": "remarkable",
+          "m": "目覚ましい"
+        },
+        {
+          "w": "licensed",
+          "m": "認可された"
+        },
+        {
+          "w": "experimental",
+          "m": "試験的な"
+        },
+        {
+          "w": "volunteer",
+          "m": "被験者、志願者"
+        },
+        {
+          "w": "ring vaccination",
+          "m": "リング接種"
+        },
+        {
+          "w": "pledge",
+          "m": "拠出を約束する"
+        },
+        {
+          "w": "financing",
+          "m": "資金提供、融資"
+        },
+        {
+          "w": "impossible to ignore",
+          "m": "無視できない"
+        }
+      ]
+    },
+    {
+      "heading_en": "Fear, conflict and funding gaps",
+      "heading_ja": "恐怖、紛争、資金不足",
+      "paragraphs": [
+        {
+          "en": "Yet science alone cannot end an outbreak. A household survey in Beni, taken in late November, found that nearly forty-five percent of families had delayed or avoided medical care out of fear of Ebola. Many people believe that entering a treatment center means never coming home. Officials must answer that fear with respect.",
+          "ja": "しかし科学だけでは流行は終わらない。11月下旬にベニで行われた世帯調査では、家族の約45パーセントが、エボラへの恐れから受診を遅らせたり避けたりしていた。治療施設に入れば二度と家に帰れないと信じる人も多い。当局はその恐れに敬意をもって応えなければならない。"
+        },
+        {
+          "en": "Insecurity makes everything harder. Armed groups operate across the east, and more than one million seven hundred thousand people were displaced there early this year. Aid workers have faced hundreds of attacks and threats. A vaccination team that cannot reach a village is no better than having no vaccine at all.",
+          "ja": "治安の悪さがあらゆる活動を難しくしている。東部では武装勢力が活動し、今年初めだけで170万人超が避難を強いられた。援助関係者は脅迫から襲撃まで数百件の事案に直面している。村にたどり着けない接種チームは、ワクチンがないのと変わらない。"
+        },
+        {
+          "en": "Funding gaps also played a part. The rescue committee says two years of aid cuts have reduced response capacity in Congo by more than thirty percent, and that weakened surveillance may have delayed detection of the first cases. This year's humanitarian appeal is only half funded. Savings made in one budget year can become a very expensive bill the next.",
+          "ja": "資金不足も一因となった。国際救援委員会は、2年間の援助削減でコンゴの対応能力が3割以上落ち、監視体制の弱まりが最初の感染の発見を遅らせた可能性があると指摘する。今年の人道支援の要請は半分しか満たされていない。ある年度の節約が、翌年には極めて高い請求書になりうる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "household survey",
+          "m": "世帯調査"
+        },
+        {
+          "w": "delay",
+          "m": "遅らせる"
+        },
+        {
+          "w": "rational",
+          "m": "理にかなった"
+        },
+        {
+          "w": "insecurity",
+          "m": "治安の悪さ"
+        },
+        {
+          "w": "armed group",
+          "m": "武装勢力"
+        },
+        {
+          "w": "displace",
+          "m": "避難させる"
+        },
+        {
+          "w": "aid worker",
+          "m": "援助関係者"
+        },
+        {
+          "w": "funding gap",
+          "m": "資金不足"
+        },
+        {
+          "w": "surveillance",
+          "m": "監視体制"
+        },
+        {
+          "w": "appeal",
+          "m": "（支援の）呼びかけ"
+        }
+      ]
+    },
+    {
+      "heading_en": "What Japan and the world should do",
+      "heading_ja": "日本と世界がすべきこと",
+      "paragraphs": [
+        {
+          "en": "Japan should not see this as a distant story. It is a major donor to global health, and Japanese researchers and manufacturers have the skills to help with diagnostics, protective equipment and vaccine production. Tokyo can also use its voice in the Group of Seven to keep the outbreak on the agenda.",
+          "ja": "日本はこれを遠い国の話と見るべきではない。日本は世界の保健分野で主要な拠出国であり、日本の研究者や企業には、診断、防護具、ワクチン製造で貢献できる力がある。東京は主要7か国の場でも、この流行を議題に残し続けることができる。"
+        },
+        {
+          "en": "Countries should fund surveillance before an outbreak, not after it. Trials should start quickly and share their results openly. Local leaders, churches and community groups should be partners from the first day, because trust cannot be flown in with the supplies. Security for health workers must be treated as a medical priority.",
+          "ja": "各国は流行の後ではなく前に監視体制へ資金を出すべきだ。試験は迅速に始め、結果を公開して共有すべきだ。信頼は物資と一緒に空輸できないので、地元の指導者、教会、住民組織は初日から協力者にすべきである。医療従事者の安全確保も医療上の優先課題と位置づけなければならない。"
+        },
+        {
+          "en": "A pandemic taught the world that no country is safe while another is struggling. The lesson is easy to praise and hard to practice. Congo does not need pity. It needs vaccines, safe roads, steady funding and honest partners who will stay until the last case is gone.",
+          "ja": "パンデミックは、他国が苦しんでいる間は、どの国も安全ではないと世界に教えた。この教訓は称賛しやすく、実行は難しい。コンゴに必要なのは同情ではない。ワクチンと安全な道路、安定した資金、そして最後の患者がいなくなるまで残る誠実なパートナーである。"
+        },
+        {
+          "en": "The outbreak will not end with a single announcement. It will end when the last contact is traced and the last survivor is welcomed home. Until then, the world should keep its attention, its money and its promises where they belong, in Congo, and in the villages that are still waiting.",
+          "ja": "この流行は、一度の発表で終わるわけではない。最後の接触者が追跡され、最後の生存者が故郷に迎えられたときに終わる。それまで世界は、注目も資金も約束も、あるべき場所、つまりコンゴと、今も待ち続ける村々に向け続けるべきである。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "donor",
+          "m": "拠出国、支援者"
+        },
+        {
+          "w": "diagnostics",
+          "m": "診断"
+        },
+        {
+          "w": "protective equipment",
+          "m": "防護具"
+        },
+        {
+          "w": "on the agenda",
+          "m": "議題に載って"
+        },
+        {
+          "w": "practical",
+          "m": "実践的な"
+        },
+        {
+          "w": "share results",
+          "m": "結果を共有する"
+        },
+        {
+          "w": "partner",
+          "m": "協力者"
+        },
+        {
+          "w": "priority",
+          "m": "優先事項"
+        },
+        {
+          "w": "pity",
+          "m": "同情"
+        },
+        {
+          "w": "survivor",
+          "m": "生存者"
+        }
+      ]
+    }
+  ]
+}
