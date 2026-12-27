@@ -1,0 +1,6 @@
+- https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba
+- https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba
+- https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far
+- https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569
+- https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/
+- https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986

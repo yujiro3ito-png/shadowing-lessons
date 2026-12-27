@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Congress warns Trump against striking Cuba, and a president who keeps every option open should first name his goal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Politics & Diplomacy 8", "series_ja": "政治・外交 8", "track": "51", "title_en": "Congress warns Trump against striking Cuba, and a president who keeps every option open should first name his goal", "subtitle_en": "Lawmakers of both parties are right to demand a debate before any order is given, and Japan should quietly urge patience, law and talks", "title_ja": "議会がキューバ攻撃に警告。あらゆる選択肢を残す大統領は、まず目標を示すべきだ", "subtitle_ja": "命令の前に議論を求める超党派の議員は正しい。日本は静かに、忍耐と法と対話を促すべきだ", "source_en": "Original text based on reports from Al Jazeera, NBC News, CBS News and ABC News, Dec. 2026", "date_ja": "2026年12月28日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "A quiet warning has turned loud in Washington. Over the Christmas week, lawmakers from both parties urged President Donald Trump not to use force against Cuba without the approval of Congress. They argue that the island poses no imminent threat, and that a decision this grave belongs to the people's representatives.", "ja": "ワシントンで静かな警告が大きな声に変わった。クリスマス週、与野党の議員たちが、議会の承認なしにキューバへ武力を行使しないようトランプ大統領に求めた。島に差し迫った脅威はなく、これほど重大な決定は国民の代表が担うべきだというのが理由だ。"}, {"en": "The warnings follow visible signs of preparation. A navy ship was seen off the Cuban coast on Christmas Eve, and at least twenty-two refueling aircraft reportedly moved to bases in Florida within a day. The Pentagon calls this routine training, but the timing leaves little room for such comfort.", "ja": "警告は、目に見える準備の動きを受けたものだ。クリスマスイブにはキューバ沖で米海軍の艦船が目撃され、給油機少なくとも22機が1日のうちにフロリダの基地へ移動したと伝えられた。国防総省は通常の訓練だと説明するが、この時期では安心材料にはなりにくい。"}, {"en": "Mr. Trump has said he will decide within a couple of weeks whether military action is necessary. He has not said what he wants to achieve, or whether he seeks a change of government in Havana. A leader who keeps every option open without naming a goal makes friends and rivals alike uneasy.", "ja": "トランプ氏は、軍事行動が必要かどうかを数週間以内に判断すると述べた。何を達成したいのか、ハバナの政権交代を求めるのかは明らかにしていない。目標を示さずにあらゆる選択肢を残す指導者は、味方にも相手にも不安を与える。"}, {"en": "The reaction has also crossed party lines in a way that is rare in today's capital. Democrats called a strike illegal. Republican senators such as Bill Cassidy and Rand Paul asked why no one had made the case that Cuba threatens America. When critics sit on both sides of the aisle, the White House should listen.", "ja": "反応は、今のワシントンでは珍しく党派を越えた。民主党議員は攻撃を違法だと断じた。共和党のビル・キャシディ、ランド・ポール両上院議員も、キューバが米国の脅威だと誰も説明していないと疑問を呈した。批判が両党から出ている以上、ホワイトハウスは耳を傾けるべきだ。"}], "vocab": [{"w": "imminent threat", "m": "差し迫った脅威"}, {"w": "approval", "m": "承認、認可"}, {"w": "refueling aircraft", "m": "空中給油機"}, {"w": "routine", "m": "通常の、定例の"}, {"w": "leave little room for", "m": "〜の余地をほとんど残さない"}, {"w": "keep options open", "m": "選択肢を残す"}, {"w": "regime change", "m": "政権交代、体制転換"}, {"w": "cross party lines", "m": "党派を越える"}, {"w": "aisle", "m": "（議会の）党派間の通路"}, {"w": "grave", "m": "重大な、深刻な"}]}, {"heading_en": "The law and the lesson", "heading_ja": "法と教訓", "paragraphs": [{"en": "The legal question is simple. Under the American constitution, the power to declare war rests with Congress. Presidents have stretched that rule for decades, usually citing urgent danger. Here, officials themselves admit that no immediate crisis exists, which makes any claim of emergency authority hard to defend.", "ja": "法的な問いは単純だ。米国憲法の下では、戦争を宣言する権限は議会にある。歴代大統領は急迫した危険を理由にこの規則を拡大解釈してきた。だが今回は、政権自身が差し迫った危機はないと認めており、緊急権限を主張するのは難しい。"}, {"en": "Congress has also begun to move. Senator Ruben Gallego has introduced a resolution to bar hostilities without authorization. Gregory Meeks, who will lead the House foreign affairs committee, promises a bill in January to cut off funds for an illegal war. These steps may fail, but they put the debate where it belongs.", "ja": "議会も動き始めた。ルベン・ガジェゴ上院議員は、承認のない戦闘行為を禁じる決議案を提出した。来年、下院外交委員長に就くグレゴリー・ミークス氏は、違法な戦争への資金を断つ法案を1月に出すと約束している。成立は難しいかもしれないが、議論をあるべき場所に引き戻す。"}, {"en": "There is a deeper lesson in recent history. Washington removed the Venezuelan leader earlier this year, and many Americans still cannot say what that operation achieved. Cheering a quick victory is easy. Governing the aftermath is not, as the long wars of the past generation have shown.", "ja": "近年の歴史には、より深い教訓がある。米国は今年初めにベネズエラの指導者を排除したが、その作戦が何を達成したのか、多くの米国民はいまだに説明できない。短期的な勝利を喜ぶのは簡単だ。戦後の統治が難しいことは、この20年余りの長い戦争が示している。"}], "vocab": [{"w": "declare war", "m": "宣戦布告する"}, {"w": "rest with", "m": "〜にある、〜が持つ"}, {"w": "stretch a rule", "m": "規則を拡大解釈する"}, {"w": "emergency authority", "m": "緊急権限"}, {"w": "introduce a resolution", "m": "決議案を提出する"}, {"w": "bar", "m": "禁じる、阻む"}, {"w": "cut off funds", "m": "資金を断つ"}, {"w": "hostilities", "m": "戦闘行為"}, {"w": "aftermath", "m": "余波、戦後"}, {"w": "put the debate where it belongs", "m": "議論をあるべき場所に置く"}]}, {"heading_en": "Pressure without a plan", "heading_ja": "計画なき圧力", "paragraphs": [{"en": "None of this means that Cuba's government deserves sympathy. It rules without free elections, jails critics and has failed its people for many years. But the case against Havana is a case for patient pressure and honest diplomacy, not for a sudden strike that no one has explained.", "ja": "これはキューバ政府に同情すべきだという意味ではない。同政府は自由選挙なしに統治し、批判者を投獄し、長年にわたり国民の期待に応えてこなかった。だが、ハバナに対する批判が求めるのは、粘り強い圧力と誠実な外交であり、誰も説明していない突然の攻撃ではない。"}, {"en": "The human cost is already severe. Since the United States cut off fuel shipments in January, blackouts have spread. A United Nations official reports shortages of about three quarters of essential medicines, and water cuts lasting more than two weeks for over two million people. Hardship of this kind rarely topples a government. It mostly hurts the poor.", "ja": "人道上の代償はすでに深刻だ。米国が1月に燃料の供給を断って以来、停電が広がった。国連の担当官は、必須医薬品の約4分の3が不足し、230万人超が2週間以上の断水に直面していると報告する。この種の苦難が政権を倒すことはまれで、苦しむのは主に貧しい人々だ。"}, {"en": "Cuba's president says his country will not surrender and has strengthened its defenses. Neighboring Caribbean states have offered to mediate, and Havana says it is ready for talks among equals. An offer like that should be tested before any ship fires a shot.", "ja": "キューバの大統領は、降伏はしないと述べ、防衛体制を強めている。近隣のカリブ海諸国は仲介を申し出ており、ハバナも対等な立場での対話には応じる構えだ。そうした申し出は、艦船が1発でも撃つ前に試されるべきである。"}, {"en": "Reports say the secretary of state has been in contact with Havana. That is the right instinct. If those channels are real, they deserve patience, a clear list of demands and a deadline that leaves room for both sides to step back.", "ja": "国務長官がハバナと接触しているとの報道がある。それは正しい発想だ。もしその回路が本物なら、忍耐と、明確な要求項目、そして双方が引き下がる余地を残した期限をもって臨むべきである。"}], "vocab": [{"w": "deserve sympathy", "m": "同情に値する"}, {"w": "jail", "m": "投獄する"}, {"w": "patient pressure", "m": "粘り強い圧力"}, {"w": "human cost", "m": "人的被害、人道上の代償"}, {"w": "blackout", "m": "停電"}, {"w": "shortage", "m": "不足"}, {"w": "topple", "m": "倒す、打倒する"}, {"w": "hardship", "m": "苦難"}, {"w": "surrender", "m": "降伏する"}, {"w": "mediate", "m": "仲介する"}, {"w": "among equals", "m": "対等な立場で"}, {"w": "step back", "m": "一歩引く"}]}, {"heading_en": "Why Japan should care", "heading_ja": "日本が無関心でいられない理由", "paragraphs": [{"en": "Japan has a stake in this dispute, even from far away. Tokyo depends on a rules-based order that restrains the strong, and it asks others to respect that order when they face Beijing or Moscow. It cannot easily ask for restraint elsewhere if it stays silent when an ally tests the same rules.", "ja": "日本は遠く離れていても、この争いに利害を持つ。東京は、強者を抑える規則に基づく秩序に頼り、北京やモスクワに向き合う場面では他国にその尊重を求める。同盟国が同じ規則を試すときに沈黙していては、他の地域で自制を求めることは難しくなる。"}, {"en": "That does not mean public rebuke. Prime Minister Takaichi has just met Mr. Trump in Miami, and the alliance matters too much for loud lectures. But quiet counsel is part of friendship. Japan can urge respect for international law, support humanitarian relief and encourage talks, without choosing sides.", "ja": "それは公然とした非難を意味しない。高市首相はマイアミでトランプ氏と会談したばかりで、同盟は大声で説教するには重すぎる。だが、静かな助言も友情の一部だ。日本は、国際法の尊重を促し、人道支援を支え、対話を後押しできる。どちらかに肩入れする必要はない。"}, {"en": "The weeks ahead will test American restraint. A strike would bring chaos to a region already strained, and a refugee surge toward Florida would follow. Patience would cost far less. Mr. Trump should name his goal, seek the consent of Congress and give diplomacy its chance before he gives any order.", "ja": "今後数週間は、米国の自制が試される。攻撃すれば、すでに緊張した地域に混乱が広がり、フロリダへの難民の急増も起きるだろう。忍耐のほうがはるかに安くつく。トランプ氏は、命令を下す前に、目標を明らかにし、議会の同意を求め、外交に機会を与えるべきだ。"}], "vocab": [{"w": "have a stake in", "m": "〜に利害関係がある"}, {"w": "rules-based order", "m": "ルールに基づく秩序"}, {"w": "restrain", "m": "抑制する"}, {"w": "restraint", "m": "自制"}, {"w": "rebuke", "m": "非難、叱責"}, {"w": "counsel", "m": "助言"}, {"w": "take sides", "m": "どちらかに肩入れする"}, {"w": "strained", "m": "緊張した"}, {"w": "surge", "m": "急増"}, {"w": "consent", "m": "同意"}, {"w": "give diplomacy its chance", "m": "外交に機会を与える"}]}], "timings": [[0.0, 20.45], [21.45, 39.26], [40.26, 57.06], [58.06, 75.96], [76.96, 96.71], [97.71, 116.82], [117.82, 137.18], [138.18, 154.89], [155.89, 177.1], [178.1, 192.12], [193.12, 207.74], [208.74, 226.04], [227.04, 245.45], [246.45, 264.76]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
