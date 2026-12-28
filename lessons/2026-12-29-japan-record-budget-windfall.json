@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "series_en": "Economy & Business 8",
+    "series_ja": "経済・ビジネス 8",
+    "track": "52",
+    "title_en": "Japan approves its largest budget ever, and a government that is lucky with revenue should not call luck a plan",
+    "subtitle_en": "Record tax receipts have paid for record spending, but rising interest costs and a weak yen show why a windfall belongs in a cushion, not a celebration",
+    "title_ja": "日本が過去最大の予算案を決定。税収に恵まれた政府は、幸運を計画と呼ぶべきではない",
+    "subtitle_ja": "過去最高の税収が過去最大の歳出を支えたが、膨らむ利払いと円安は、思わぬ収入が祝宴ではなく備えに回されるべき理由を示している",
+    "source_en": "Original text based on reports from Reuters, Anadolu Agency and Kyodo News, Dec. 2026",
+    "date_ja": "2026年12月29日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "On Christmas Day, the Japanese cabinet approved the largest budget in the nation's history. The plan for the next fiscal year totals about one hundred fifty-one point seven trillion yen, or roughly nine hundred thirty-seven billion dollars. That is nearly thirty trillion yen more than this year's initial plan.",
+          "ja": "クリスマスの日、日本の内閣は史上最大の予算案を閣議決定した。来年度の計画は総額約151兆7000億円、ドルにして約9370億ドルである。今年度の当初予算より3兆円近く多い。"
+        },
+        {
+          "en": "The government has a story to tell. Prime Minister Sanae Takaichi promised to spend more on public investment and defense, and to give families some relief from rising prices. Finance Minister Satsuki Katayama said the numbers would never have been possible under an approach driven by austerity.",
+          "ja": "政府には語るべき物語がある。高市早苗首相は、公共投資と防衛への支出を増やし、物価高に苦しむ家庭を支援すると約束した。片山さつき財務相は、緊縮的な発想ではこの数字は決して実現しなかったと述べた。"
+        },
+        {
+          "en": "Part of that argument is fair. After years of weak growth, a government that refuses to spend can leave workers and companies behind. Japan also faces real needs, from aging communities to a harsher security environment. Nobody serious believes the budget should simply be cut.",
+          "ja": "この主張には一理ある。長年の低成長を経て、政府が支出を拒めば、働く人も企業も取り残されかねない。高齢化する地域から厳しさを増す安全保障環境まで、日本には切実な需要がある。予算をただ削ればよいと考える真剣な論者はいない。"
+        },
+        {
+          "en": "Yet size is not the only question to ask. What matters is how the money is paid for, and whether the plan still works when conditions change. A budget built on good luck is a weak foundation, and this one leans heavily on exactly that.",
+          "ja": "だが問題は規模だけではない。大切なのは、財源をどう賄うか、そして状況が変わっても計画が機能するかどうかだ。幸運の上に築いた予算は土台として脆く、今回の予算はまさにその幸運に大きく寄りかかっている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fiscal year",
+          "m": "会計年度"
+        },
+        {
+          "w": "initial plan",
+          "m": "当初予算"
+        },
+        {
+          "w": "cabinet approval",
+          "m": "閣議決定"
+        },
+        {
+          "w": "public investment",
+          "m": "公共投資"
+        },
+        {
+          "w": "austerity",
+          "m": "緊縮、倹約"
+        },
+        {
+          "w": "relief",
+          "m": "支援、軽減"
+        },
+        {
+          "w": "security environment",
+          "m": "安全保障環境"
+        },
+        {
+          "w": "foundation",
+          "m": "土台、基礎"
+        }
+      ]
+    },
+    {
+      "heading_en": "Where the money comes from",
+      "heading_ja": "財源はどこから来るのか",
+      "paragraphs": [
+        {
+          "en": "The key number is tax revenue, which the government expects to reach a record ninety-nine point eight trillion yen. This year's estimate is ninety-four point one trillion. Inflation, higher corporate profits and strong gains in the stock market have all pushed receipts steadily upward this year.",
+          "ja": "鍵を握るのは税収で、政府は過去最高の99兆8000億円を見込む。今年度の見積もりは94兆1000億円である。物価上昇、企業収益の拡大、株高が、いずれも税収を押し上げた。"
+        },
+        {
+          "en": "New bond issuance is capped at thirty-nine point five trillion yen, in line with the prime minister's pledge to keep borrowing near forty trillion. On paper, that looks fairly restrained. Officials describe themselves as fortunate, because revenue arrived before the bills did.",
+          "ja": "新規国債の発行額は39兆5000億円に抑えられ、借り入れを40兆円前後にとどめるという首相の公約に沿っている。数字の上では抑制的に見える。当局者は、請求書より先に税収が入ったので幸運だと語る。"
+        },
+        {
+          "en": "But some of that luck came from inflation, which the same families are struggling to pay for. A senior economist at a major brokerage called the revenue forecast considerably bullish. If share prices fall or growth stalls, the gap between plans and reality could open quickly.",
+          "ja": "しかしその幸運の一部は、まさに家計が支払いに苦しんでいる物価上昇から生まれた。大手証券のシニアエコノミストは、この税収見通しをかなり強気だと評した。株価が下がったり成長が止まったりすれば、計画と現実の差は一気に開きかねない。"
+        },
+        {
+          "en": "Some officials even admit that the government could have borrowed less once the surge in revenue became clear. That is an honest comment, and it deserves real attention. A windfall is the best moment to rebuild a cushion, not the moment to spend it all.",
+          "ja": "税収の急増が明らかになった時点で、国債発行をもっと減らせたはずだと認める当局者さえいる。率直な発言であり、注目に値する。思わぬ収入は、余裕を取り戻す最良の機会であって、使い切る機会ではない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "tax revenue",
+          "m": "税収"
+        },
+        {
+          "w": "receipts",
+          "m": "収入、受領額"
+        },
+        {
+          "w": "cap",
+          "m": "上限を設ける"
+        },
+        {
+          "w": "in line with",
+          "m": "～に沿って"
+        },
+        {
+          "w": "pledge",
+          "m": "公約、誓約"
+        },
+        {
+          "w": "bullish",
+          "m": "強気な"
+        },
+        {
+          "w": "windfall",
+          "m": "思わぬ収入"
+        },
+        {
+          "w": "cushion",
+          "m": "余裕、緩衝材"
+        }
+      ]
+    },
+    {
+      "heading_en": "The bill for borrowing",
+      "heading_ja": "借金の請求書",
+      "paragraphs": [
+        {
+          "en": "The clearest warning sits in the line for debt service. The government expects to spend a record thirty-four point seven trillion yen next year on interest and repayment, up from thirty-one point three trillion this year. That is money that buys no school, no bridge and no missile.",
+          "ja": "最も明確な警告は国債費の項目にある。政府は来年度、利払いと償還に過去最大の34兆7000億円を充てると見込み、今年度の31兆3000億円から増える。この金では学校も橋もミサイルも買えない。"
+        },
+        {
+          "en": "The calculation assumes an interest rate of three point nine percent, compared with three percent before. That change reflects a new world. The Bank of Japan has raised rates to a thirty-one-year high, and investors now demand more to lend to Tokyo for long periods.",
+          "ja": "この計算は金利を3.9%と想定しており、以前の3%から引き上げられた。この変更は新しい世界を映している。日銀は金利を31年ぶりの高水準に引き上げ、投資家は日本政府に長期で貸すのにより高い見返りを求めている。"
+        },
+        {
+          "en": "The pain will grow with time. Bonds sold when rates were close to zero must be replaced with new ones that cost much more. The finance ministry estimated earlier this year that annual debt costs could climb to forty-one point three trillion yen by fiscal 2029.",
+          "ja": "痛みは時とともに大きくなる。金利がゼロに近かった時代に売られた国債は、はるかに高くつく新しい国債に置き換えなければならない。財務省は今年初め、年間の国債費が2029年度までに41兆3000億円に達しうると試算した。"
+        },
+        {
+          "en": "That is why the weak yen matters here too. The budget assumes about one hundred sixty-two yen to the dollar, a level that makes imports costly and unsettles markets. A government that borrows heavily and a currency that keeps sliding can feed each other's weakness.",
+          "ja": "だからこそ円安もここでは重要になる。予算は1ドル162円前後を前提としており、この水準は輸入を高くつかせ、市場を不安にさせる。巨額の借り入れを続ける政府と下がり続ける通貨は、互いの弱さを増幅させかねない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "debt service",
+          "m": "国債費、債務返済"
+        },
+        {
+          "w": "interest and repayment",
+          "m": "利払いと償還"
+        },
+        {
+          "w": "assume",
+          "m": "想定する"
+        },
+        {
+          "w": "thirty-one-year high",
+          "m": "31年ぶりの高水準"
+        },
+        {
+          "w": "refinance",
+          "m": "借り換える"
+        },
+        {
+          "w": "climb to",
+          "m": "～に上昇する"
+        },
+        {
+          "w": "unsettle",
+          "m": "動揺させる"
+        },
+        {
+          "w": "feed on",
+          "m": "互いに助長する"
+        }
+      ]
+    },
+    {
+      "heading_en": "What a responsible path looks like",
+      "heading_ja": "責任ある道とは",
+      "paragraphs": [
+        {
+          "en": "Relief for households is understandable. A two-year cut in the consumption tax rate on food will begin next April, and many families will welcome it. But a temporary cut is easy to start and very hard to end, and voters will remember who promised it.",
+          "ja": "家計への支援は理解できる。食料品の消費税率を2年間引き下げる措置が来年4月に始まり、多くの家庭が歓迎するだろう。だが一時的な減税は始めるのは簡単でも、終えるのは極めて難しく、有権者は誰が約束したかを覚えている。"
+        },
+        {
+          "en": "The Diet should therefore use its coming debate for more than routine approval. Lawmakers can ask for a clear statement of how the cut will be paid for, what happens if revenue falls short, and when the tax rate returns to normal. Those are basic questions.",
+          "ja": "したがって国会は、これから始まる審議を単なる形式的な承認で終わらせてはならない。議員は、減税の財源をどうするのか、税収が不足したらどうなるのか、税率はいつ元に戻るのかを明確に示すよう求められる。いずれも基本的な問いである。"
+        },
+        {
+          "en": "The government should also write down a rule for windfall revenue. For example, it could commit to using a fixed share of any surprise gain to reduce borrowing. A simple promise made in advance is far more convincing than good intentions offered after markets have turned.",
+          "ja": "政府は、思わぬ税収増への扱いも明文化すべきだ。たとえば、予想外の増収の一定割合を借り入れの削減に充てると約束することもできる。事前に交わした単純な約束は、市場が反転した後に示される善意よりはるかに説得力がある。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "consumption tax",
+          "m": "消費税"
+        },
+        {
+          "w": "temporary",
+          "m": "一時的な"
+        },
+        {
+          "w": "fall short",
+          "m": "不足する"
+        },
+        {
+          "w": "routine approval",
+          "m": "形式的な承認"
+        },
+        {
+          "w": "revenue",
+          "m": "歳入"
+        },
+        {
+          "w": "in advance",
+          "m": "事前に"
+        },
+        {
+          "w": "good intentions",
+          "m": "善意"
+        },
+        {
+          "w": "turn",
+          "m": "反転する"
+        }
+      ]
+    }
+  ]
+}

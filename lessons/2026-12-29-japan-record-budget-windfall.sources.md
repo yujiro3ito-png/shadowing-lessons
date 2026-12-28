@@ -1,0 +1,4 @@
+- https://www.zawya.com/en/world/global/japans-record-budget-rides-tax-windfall-but-long-term-fiscal-risks-loom-3229350
+- https://www.zawya.com/en/economy/japans-cabinet-approves-record-budget-raising-sustainability-questions-3229309
+- https://aa.com.tr/en/asia-pacific/japan-approves-record-936b-budget-boosts-defense-spending-by-nearly-50-/4170538
+- https://www.businesstoday.com.my/2026/12/25/japan-approves-record-us937-billion-budget-amid-debt-concerns/
