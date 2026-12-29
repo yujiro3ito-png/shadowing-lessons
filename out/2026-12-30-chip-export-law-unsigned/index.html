@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trump lets the chip export law stand without his signature, and a rule only works if every port enforces it</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Technology & AI 8", "series_ja": "テクノロジー・AI 8", "track": "53", "title_en": "Trump lets the chip export law stand without his signature, and a rule only works if every port enforces it", "subtitle_en": "Congress spoke with one voice on advanced chips for China, and a case in Singapore shows why enforcement matters more than declarations", "title_ja": "トランプ氏、半導体輸出法に署名せず成立を容認。規制は、すべての港が執行してこそ意味を持つ", "subtitle_ja": "議会は対中先端半導体で一つの声を上げた。シンガポールの事件は、宣言よりも執行が重要であることを示している", "source_en": "Original text based on reports from CNBC, NPR and Quartz, Dec. 2026", "date_ja": "2026年12月30日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "President Donald Trump has decided to let a new law on advanced computer chips take effect without his signature. On Sunday he said the bill was unnecessary and could harm relations with China. Only days earlier, he had said he would sign it. The reversal tells us a great deal.", "ja": "ドナルド・トランプ大統領は、先端半導体に関する新法を、署名しないまま発効させると決めた。日曜日、大統領は法案は不要で対中関係を損ないかねないと述べた。ところがその数日前には署名すると語っていた。この方針転換は多くを物語っている。"}, {"en": "The Export Controls Modernization Act passed the House by three hundred thirty-one votes to zero, and the Senate approved it without objection. Such unity is rare in Washington. It shows how deeply lawmakers worry that the most powerful artificial intelligence chips could end up helping a strategic rival.", "ja": "輸出管理近代化法は下院で三百三十一対ゼロで可決され、上院も異議なく承認した。これほどの一致はワシントンでは珍しい。最も強力なAI用半導体が戦略上の競争相手を利することになりかねないと、議員たちが深く憂慮していることがわかる。"}, {"en": "The law bans sales of the most advanced chips to China for at least eighteen months and requires makers to verify where their products end up. It also raises penalties for violations and limits the administration's freedom to approve exceptions. Under the Constitution, it should become law in early January.", "ja": "この法律は、最先端の半導体の中国向け販売を少なくとも十八か月間禁じ、メーカーに製品の最終的な行き先の確認を義務づける。違反への罰則も強め、政権が例外を認める裁量にも制限をかける。憲法の規定により、法律は一月上旬に成立する見通しである。"}, {"en": "The bill grew out of an uncomfortable scandal. Prosecutors in the United States have accused smugglers of moving servers packed with Nvidia chips to China despite existing rules. Lawmakers concluded that good intentions on paper were not enough, and that the government needed a way to see where the chips actually go.", "ja": "法案の背景には、不名誉な不正事件がある。米国の検察は、密輸業者が既存の規則を無視し、エヌビディアの半導体を積んだサーバーを中国へ運んだと訴えている。議員たちは、紙の上の善意では足りず、半導体が実際にどこへ行くのかを把握する仕組みが政府に必要だと結論づけた。"}], "vocab": [{"w": "take effect", "m": "発効する"}, {"w": "reversal", "m": "方針転換、逆転"}, {"w": "without objection", "m": "異議なく"}, {"w": "strategic rival", "m": "戦略上の競争相手"}, {"w": "end up", "m": "最終的に行き着く"}, {"w": "verify", "m": "確認する、検証する"}, {"w": "penalty", "m": "罰則"}, {"w": "grow out of", "m": "〜から生じる"}, {"w": "smuggler", "m": "密輸業者"}, {"w": "packed with", "m": "〜が詰まった"}, {"w": "lawmaker", "m": "議員、立法者"}]}, {"heading_en": "A Case in Singapore", "heading_ja": "シンガポールでの事件", "paragraphs": [{"en": "That concern gained weight on Monday, when Singapore charged a company called Megaspeed International over servers worth about one hundred sixty-two million dollars. Prosecutors say the firm conspired to move five hundred seventy-six servers containing Nvidia chips to another company in Singapore. It is the seventh company charged in a wider investigation.", "ja": "その懸念は月曜日、いっそう重みを増した。シンガポールが、約一億六千二百万ドル相当のサーバーをめぐり、メガスピード・インターナショナルという企業を起訴したのである。検察によれば、同社はエヌビディアの半導体を載せた五百七十六台のサーバーを、国内の別企業へ移す共謀をした。より広い捜査で起訴された七社目である。"}, {"en": "Megaspeed denies any wrongdoing, and it is important to say so plainly. Officials have not said whether the servers ever reached China. The charges were brought under a law on the proceeds of crime, not under American export rules. The facts are still emerging, and judgment should wait for a court.", "ja": "メガスピードは不正を否定しており、そのことははっきり記しておく必要がある。当局は、サーバーが実際に中国へ届いたかどうかを明らかにしていない。起訴は米国の輸出規則ではなく、犯罪収益に関するシンガポールの法律に基づく。事実はなお明らかになりつつあり、判断は裁判所に委ねるべきである。"}, {"en": "Even so, the case illustrates the problem. Advanced chips are small, valuable and easy to ship through third countries. A rule that stops at a national border can be bypassed by a cargo that makes one stop along the way. Enforcement, not declarations, decides whether a control means anything.", "ja": "それでも、この事件は問題の本質を示している。先端半導体は小さく、高価で、第三国経由で運びやすい。国境で止まる規則は、途中で一度寄港する貨物にかわされてしまう。規制に意味があるかどうかを決めるのは、宣言ではなく執行である。"}, {"en": "Singapore deserves credit for acting. As a trading hub, it has every commercial reason to look away, yet it chose to prosecute. Other transit economies should take note. A control that only one country enforces will simply push illicit trade toward whichever port asks the fewest questions.", "ja": "行動したシンガポールは評価に値する。貿易の拠点として、見て見ぬふりをする商業的理由は十分にあるのに、同国は訴追を選んだ。他の中継経済圏も心に留めるべきだ。一国だけが執行する規制は、不正な取引を、最も詮索の少ない港へ追いやるだけである。"}], "vocab": [{"w": "gain weight", "m": "重みを増す"}, {"w": "conspire", "m": "共謀する"}, {"w": "wrongdoing", "m": "不正行為"}, {"w": "proceeds of crime", "m": "犯罪収益"}, {"w": "emerge", "m": "明らかになる、浮上する"}, {"w": "illustrate", "m": "例証する、示す"}, {"w": "bypass", "m": "迂回する、すり抜ける"}, {"w": "enforcement", "m": "執行"}, {"w": "deserve credit", "m": "評価に値する"}, {"w": "look away", "m": "見て見ぬふりをする"}, {"w": "illicit", "m": "違法な、不正な"}, {"w": "transit", "m": "中継、通過"}]}, {"heading_en": "Why the President Hesitated", "heading_ja": "大統領がためらった理由", "paragraphs": [{"en": "Mr. Trump's objections should not be dismissed. He argues that existing law already allows his administration to protect the chips. He also prefers to keep room for bargaining with Beijing, where trade peace remains fragile. Presidents usually dislike laws that tie their hands in the middle of a negotiation.", "ja": "トランプ氏の異議を退けるべきではない。大統領は、既存の法律でも政権は半導体を守れると主張する。貿易の平和がなお脆い北京との間で、交渉の余地を残しておきたいとも考えている。交渉のさなかに手足を縛る法律を、大統領は通常好まない。"}, {"en": "Yet bargaining power is not the same as clarity. Companies that build chips must plan factories and contracts years ahead. When rules depend on one leader's mood, they cannot plan. A law passed by every member of Congress offers something an executive promise cannot: stability that survives a change of mind.", "ja": "だが、交渉力と明確さは同じではない。半導体を作る企業は、工場や契約を何年も先まで計画しなければならない。規則が一人の指導者の気分に左右されるなら、計画は立てられない。議会が全会一致で成立させた法律は、行政の約束にはないものを与える。心変わりを生き延びる安定性である。"}, {"en": "Beijing has already warned of countermeasures. That is a real risk, because China controls materials and markets that American and Japanese companies depend on. Washington should expect retaliation and prepare for it, rather than pretend that a tough law will cost nothing. Firm policy always has a price.", "ja": "北京はすでに対抗措置を警告している。中国は日米の企業が頼る素材と市場を握っており、これは現実の危険である。ワシントンは、厳しい法律に代償はないと装うのではなく、報復を予期して備えるべきだ。断固とした政策には、常に代価が伴う。"}, {"en": "Nvidia faces its own dilemma. China was once a huge market for its products, and the company wants to keep selling there. Shareholders will count the lost revenue. But a company that sells the engine of modern intelligence cannot treat national security as someone else's responsibility.", "ja": "エヌビディア自身も板挟みに直面している。中国はかつて同社製品の巨大な市場であり、同社は売り続けたい。株主は失われた収益を数えるだろう。しかし、現代の知能の原動力を売る企業が、国家安全保障を他人の責任とみなすことは許されない。"}], "vocab": [{"w": "dismiss", "m": "退ける、却下する"}, {"w": "bargaining", "m": "交渉、取引"}, {"w": "fragile", "m": "脆い、壊れやすい"}, {"w": "tie one's hands", "m": "手足を縛る"}, {"w": "in the middle of", "m": "〜のさなかに"}, {"w": "executive", "m": "行政の、行政府の"}, {"w": "countermeasure", "m": "対抗措置"}, {"w": "retaliation", "m": "報復"}, {"w": "depend on", "m": "〜に依存する"}, {"w": "firm", "m": "断固とした"}, {"w": "dilemma", "m": "板挟み、ジレンマ"}, {"w": "shareholder", "m": "株主"}]}, {"heading_en": "What Japan Should Do", "heading_ja": "日本が取るべき道", "paragraphs": [{"en": "Japan should read this moment carefully. Reports say that allies such as Japan and the Netherlands have not yet adopted matching controls. Those countries make the machines and materials without which advanced chips cannot be built. If Washington tightens its rules alone, the gap may be filled by others.", "ja": "日本はこの局面を注意深く読み取るべきだ。報道によれば、日本やオランダといった同盟国は、まだ同様の規制を導入していない。これらの国は、先端半導体の製造に欠かせない装置と素材を作っている。ワシントンだけが規則を強めても、その穴は他国に埋められかねない。"}, {"en": "Tokyo should therefore begin talks with Washington and The Hague now, aiming for common standards on chip tracking and cloud access. It should also strengthen its own customs checks and information sharing with Singapore and other hubs. Quiet coordination now is better than hurried reaction after a scandal.", "ja": "したがって東京は、半導体の追跡とクラウド利用について共通の基準を目指し、ワシントンやハーグとの協議を今から始めるべきだ。税関の検査や、シンガポールなど各拠点との情報共有も強化せねばならない。不祥事の後に慌てて対応するより、今、静かに調整するほうがよい。"}, {"en": "The Commerce Department still has to write the detailed rules, and that is where this law will be won or lost. Congress has spoken with one voice. The administration should now enforce it faithfully, so that a signature withheld does not become a law ignored.", "ja": "詳細な規則は商務省がなお策定せねばならず、この法律の成否はそこで決まる。議会は一つの声で語った。政権は今、これを誠実に執行し、署名の拒否が法の無視につながらないようにすべきである。"}], "vocab": [{"w": "match", "m": "匹敵する、同等の"}, {"w": "tighten", "m": "強化する、引き締める"}, {"w": "fill the gap", "m": "穴を埋める"}, {"w": "tracking", "m": "追跡"}, {"w": "customs", "m": "税関"}, {"w": "coordination", "m": "調整、連携"}, {"w": "hurried", "m": "性急な、慌てた"}, {"w": "detailed", "m": "詳細な"}, {"w": "win or lose", "m": "成否が決まる"}, {"w": "with one voice", "m": "一致して"}, {"w": "faithfully", "m": "誠実に、忠実に"}, {"w": "withhold", "m": "差し控える、保留する"}]}], "timings": [[0.0, 18.26], [19.26, 37.77], [38.77, 56.53], [57.53, 75.38], [76.38, 95.99], [96.99, 113.19], [114.19, 133.01], [134.01, 151.67], [152.67, 171.18], [172.18, 193.34], [194.34, 211.79], [212.79, 229.45], [230.45, 249.05], [250.05, 268.0], [269.0, 283.9]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>
