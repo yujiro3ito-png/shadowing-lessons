@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The strongest El Niño on record nears its peak, and Japan should treat a mild winter as a warning, not a gift</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#e9e6df; --paper:#fbfaf6; --ink:#1d1d1b; --muted:#6b6a65; --rule:#2b2b2b;
+  --band:#8a8a88; --band-ink:#fff; --hl:#fff2b3; --hl-line:#e0b400; --gutter:rgba(0,0,0,.10);
+  --bar:#1f1f1e; --bar-ink:#f4f3ef; --accent:#c8a200;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+    --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+    --bar:#0d0d0c; --bar-ink:#f4f3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --desk:#151514; --paper:#22221f; --ink:#e9e7e1; --muted:#a3a19a; --rule:#cfcdc6;
+  --band:#5c5c59; --band-ink:#fff; --hl:#4a4120; --hl-line:#d8b42a; --gutter:rgba(0,0,0,.45);
+  --bar:#0d0d0c; --bar-ink:#f4f3ef;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;padding:24px 16px 120px}
+.spread{max-width:1240px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);
+  box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 30px rgba(0,0,0,.10);border-radius:4px;position:relative}
+.spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:36px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,var(--gutter) 50%,transparent);pointer-events:none}
+.page{padding:44px 52px 56px;position:relative;min-height:640px;display:flex;flex-direction:column}
+.runhead{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.02em;color:var(--ink);margin-bottom:28px}
+.runhead::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.page.ja .runhead{flex-direction:row-reverse}
+.track{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+.track i{width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-style:normal;font-size:9px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+h2.sub{font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 14px;font-weight:700}
+.page.ja h1{font-family:"Noto Serif JP",serif;font-size:24px;line-height:1.45;font-weight:700;margin-bottom:2px}
+.page.ja h2.sub{font-family:"Noto Serif JP",serif;font-size:18px;font-weight:700}
+.source{text-align:right;font-size:12px;color:var(--muted);margin:0 0 22px}
+.source::before{content:"● "}
+h3{font-family:"Source Serif 4",Georgia,serif;font-size:17px;margin:4px 0 8px;font-weight:700}
+.page.ja h3{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.en p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.72;margin:0;text-indent:1.4em;text-align:justify;hyphens:auto}
+.ja p{font-family:"Noto Serif JP",serif;font-size:15px;line-height:2.0;margin:0;text-indent:1em;text-align:justify}
+.para{cursor:pointer;border-radius:3px;transition:background .2s;padding:1px 4px;margin:0 -4px}
+.para:hover{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.para.on{background:var(--hl);box-shadow:inset 3px 0 0 var(--hl-line)}
+body.hide-en .en .body{filter:blur(6px);user-select:none}
+body.hide-en .en .para.on{filter:none}
+body.hide-ja .ja .body{filter:blur(5px)}
+.words{margin-top:auto;padding-top:28px}
+.words .band{background:var(--band);color:var(--band-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px 999px 0 0;width:92%}
+.words ul{list-style:none;margin:0;padding:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:4px 14px;font-size:13px}
+.words li{display:flex;gap:6px;align-items:baseline}
+.words label{display:block;cursor:pointer;padding-left:20px;text-indent:-20px;line-height:1.5}
+.words input{margin:0 6px 0 0;vertical-align:-1px;accent-color:var(--accent)}
+.words b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:14px;margin-right:6px}
+.words span{color:var(--muted)}
+.folio{position:absolute;bottom:18px;font-size:13px;color:var(--muted)}
+.en .folio{left:52px}.ja .folio{right:52px}
+/* player */
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--bar-ink);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:10}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.bar button,.bar select{font:inherit;font-size:13px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#111}
+.bar .play{width:44px;height:36px;font-size:16px}
+.seek{flex:1;min-width:160px;display:flex;align-items:center;gap:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.seek input{flex:1;accent-color:var(--accent)}
+@media (max-width:860px){
+  .spread{grid-template-columns:1fr}
+  .spread::after{display:none}
+  .page{padding:28px 18px 48px;min-height:0}
+  .page.ja{border-top:1px dashed var(--gutter)}
+  h1{font-size:25px}
+  .en p{font-size:17px}
+  .folio{display:none}
+  body{padding:12px 0 150px}
+  .spread{border-radius:0}
+}
+@media print{
+  body{background:#fff;padding:0}
+  .bar{display:none}
+  .spread{box-shadow:none;break-after:page;margin:0;max-width:none}
+  .para.on{background:none;box-shadow:none}
+  body.hide-en .en .body,body.hide-ja .ja .body{filter:none}
+  @page{size:A4 landscape;margin:10mm}
+}
+</style>
+</head>
+<body>
+<main id="book"></main>
+<audio id="au" preload="auto"></audio>
+<div class="bar"><div class="in">
+  <button class="play" id="play" aria-label="再生">▶</button>
+  <button id="prev" aria-label="前の段落">⏮</button>
+  <button id="next" aria-label="次の段落">⏭</button>
+  <div class="seek"><span id="cur">0:00</span><input type="range" id="pos" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+  <select id="rate" aria-label="速度">
+    <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option>
+    <option value="1" selected>1.0×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option>
+  </select>
+  <button id="loop" title="今の段落をくり返す">段落リピート</button>
+  <button id="hideEn" title="英文をぼかす（音だけでシャドーイング）">英文を隠す</button>
+  <button id="hideJa">訳を隠す</button>
+</div></div>
+<script>
+const D = {"meta": {"series_en": "Science & Environment 7", "series_ja": "科学・環境 7", "track": "54", "title_en": "The strongest El Niño on record nears its peak, and Japan should treat a mild winter as a warning, not a gift", "subtitle_en": "Floods, fevers and failed harvests are already spreading across the Pacific, and the heat is forecast to deepen in 2027", "title_ja": "観測史上最強のエルニーニョが最盛期へ。日本は暖冬を恵みではなく警告と受け止めよ", "subtitle_ja": "太平洋の周辺ではすでに洪水、感染症、不作が広がっており、2027年はさらに暑くなると予測されている", "source_en": "Original text based on reports from the World Meteorological Organization, the Japan Meteorological Agency, NHK and Jiji Press, Dec. 2026", "date_ja": "2026年12月31日作成", "start_page": 14, "voice": "Samantha", "rate": 145, "pause_sec": 1.0, "engine": "openai", "openai_voice": "cedar"}, "sections": [{"heading_en": "", "heading_ja": "", "paragraphs": [{"en": "The world is living through the strongest El Niño since modern records began in 1950. The World Meteorological Organization said this month that the event is exceptional, that it will peak around January, and that its effects will last well beyond the moment when the Pacific begins to cool.", "ja": "世界は、1950年に近代的な観測が始まって以来で最も強いエルニーニョ現象のさなかにある。世界気象機関は今月、この現象が例外的な規模であり、1月ごろに最盛期を迎え、太平洋が冷え始めた後も長く影響が残ると発表した。"}, {"en": "The numbers are striking. In November, sea surface temperatures in the central Pacific ran more than three degrees Celsius above average. Forecasters expect the gap to widen to about three point seven degrees in January before easing toward March. Japan's weather agency also calls this the largest event in its records.", "ja": "数字は衝撃的だ。11月、太平洋中部の海面水温は平年を3度以上上回った。予報機関は、この差が1月には約3.7度まで広がり、その後3月にかけて縮小するとみている。日本の気象庁も、観測史上最大の規模だとしている。"}, {"en": "An El Niño begins when the trade winds weaken and warm water spreads eastward across the tropical Pacific. Within months, rainfall and heat shift around the globe. The mechanism is well understood, but the strength of this event has surprised many, and it leaves governments less time to prepare than they would like.", "ja": "エルニーニョは、貿易風が弱まり、暖かい海水が熱帯太平洋を東へ広がることで始まる。数か月のうちに、世界各地の降雨と気温の分布が変わる。仕組みはよく知られているが、今回の強さは多くの人を驚かせており、各国政府の準備期間は望むほど長くない。"}, {"en": "This editorial argues that the event should be treated as a planning problem rather than a curiosity of the weather. Its damage is already visible abroad, and Japan, an importer of food and energy with a long Pacific coast, cannot assume that distant disasters will stay distant.", "ja": "本稿は、この現象を気象上の珍しい出来事ではなく、備えるべき課題として扱うべきだと主張する。被害はすでに海外で表れている。食料とエネルギーを輸入に頼り、太平洋に長い海岸線を持つ日本が、遠い災害を他人事と考えることはできない。"}], "vocab": [{"w": "strongest on record", "m": "観測史上最強"}, {"w": "exceptional", "m": "例外的な、並外れた"}, {"w": "peak", "m": "最盛期を迎える、ピーク"}, {"w": "sea surface temperature", "m": "海面水温"}, {"w": "above average", "m": "平年を上回る"}, {"w": "ease", "m": "和らぐ、緩む"}, {"w": "trade winds", "m": "貿易風"}, {"w": "tropical", "m": "熱帯の"}, {"w": "mechanism", "m": "仕組み"}, {"w": "surprise", "m": "驚かせる"}, {"w": "editorial", "m": "社説"}, {"w": "coastline", "m": "海岸線"}]}, {"heading_en": "Damage Already Visible", "heading_ja": "すでに表れた被害", "paragraphs": [{"en": "Ecuador declared a national emergency on December 13 after coastal flooding that killed more than sixty people and affected over one hundred thousand. Peru declared a health emergency the same day, as dengue cases passed one hundred fifty thousand, more than four times the level of a year earlier.", "ja": "エクアドルは12月13日、沿岸部の洪水で60人以上が死亡し、10万人超が被災したことを受け、国家非常事態を宣言した。ペルーも同日、デング熱の症例が15万件を超え、前年同時期の4倍以上になったとして、保健非常事態を宣言した。"}, {"en": "Paraguay has declared emergencies as its main river rises toward a record set in 1983. In the Pacific, Fiji and Tonga declared emergencies in November, and the Maldives was struck by its first cyclone in nearly one hundred fifty years. The weather is no longer following the usual script.", "ja": "パラグアイでは、主要河川の水位が1983年の記録に迫り、非常事態が宣言された。太平洋ではフィジーとトンガが11月に非常事態を宣言し、モルディブはほぼ150年ぶりにサイクロンの直撃を受けた。天候はもはや通常の筋書きに従っていない。"}, {"en": "Parts of Asia face the opposite problem. About one hundred nine cities and municipalities in the Philippines have declared a state of calamity, and roughly four point six million farmers and fishing families are expected to suffer. Southeast Asia is forecast to stay drier than normal into the new year.", "ja": "アジアの一部は逆の問題に直面している。フィリピンでは約109の市町村が災害状態を宣言し、約460万人の農家や漁業者が影響を受ける見通しだ。東南アジアは、年明けも平年より乾燥した状態が続くと予測されている。"}], "vocab": [{"w": "declare an emergency", "m": "非常事態を宣言する"}, {"w": "coastal", "m": "沿岸の"}, {"w": "dengue", "m": "デング熱"}, {"w": "cyclone", "m": "サイクロン"}, {"w": "state of calamity", "m": "災害状態"}, {"w": "fishing families", "m": "漁業者の家庭"}, {"w": "drier than normal", "m": "平年より乾燥した"}, {"w": "on the opposite side", "m": "逆の"}, {"w": "suffer", "m": "被害を受ける"}, {"w": "script", "m": "筋書き"}, {"w": "record", "m": "記録"}]}, {"heading_en": "What It Means for Japan", "heading_ja": "日本にとっての意味", "paragraphs": [{"en": "For Japan, the most immediate effect is a mild winter. The Japan Meteorological Agency expects temperatures above average from Tohoku to Kyushu and Okinawa, with less snow along the Sea of Japan coast. Households will welcome lower heating bills, while ski resorts and shops that sell winter goods will worry.", "ja": "日本にとって最も直接的な影響は暖冬である。気象庁は、東北から九州・沖縄にかけて平年より気温が高く、日本海側の雪は少なめになると予想している。家庭は暖房費の減少を歓迎するだろうが、スキー場や冬物商品を扱う店は不安を抱えるはずだ。"}, {"en": "Yet a warm winter is not a safe winter. Forecasters warn that brief, intense cold snaps can still bring heavy snow, as happened during the last great El Niño, when Amami Oshima saw snow for the first time in one hundred fifteen years. Mild averages can hide dangerous extremes.", "ja": "しかし、暖冬は安全な冬を意味しない。予報官は、短期間の強い寒波が大雪をもたらしうると警告している。前回の大規模なエルニーニョの際には、奄美大島で115年ぶりに雪が観測された。穏やかな平均値は、危険な極端現象を覆い隠すことがある。"}, {"en": "The larger risk lies in the year ahead. The World Meteorological Organization notes that El Niño usually adds most to global temperatures in the year after it develops, and it expects 2027 to be even warmer than 2026. Japan should plan for another summer of dangerous heat rather than hope against it.", "ja": "より大きな危険は来年にある。世界気象機関は、エルニーニョが世界の気温を最も押し上げるのは通常、発生の翌年だと指摘し、2027年は2026年よりさらに暖かくなると予想している。日本は、再び危険な猛暑の夏が来ることを想定して備えるべきで、それを避けられると願うだけでは足りない。"}, {"en": "Food and energy are the quieter exposures. Droughts and floods in producing regions can lift the prices of rice, wheat, palm oil, and fertilizer, and Japan imports much of what it eats. Ministries should review stockpiles and supplier diversification now, before a poor harvest abroad turns into higher bills at home.", "ja": "食料とエネルギーは、目立たないが無視できない弱点である。生産地の干ばつや洪水は、コメ、小麦、パーム油、肥料の価格を押し上げうる。日本は食料の多くを輸入している。省庁は、海外の不作が国内の負担増につながる前に、備蓄と調達先の分散を今のうちに点検すべきだ。"}], "vocab": [{"w": "immediate", "m": "直接的な、即時の"}, {"w": "mild winter", "m": "暖冬"}, {"w": "heating bill", "m": "暖房費"}, {"w": "cold snap", "m": "寒波"}, {"w": "extremes", "m": "極端な現象"}, {"w": "the year ahead", "m": "来年、今後1年"}, {"w": "develop", "m": "発生する、発達する"}, {"w": "hope against", "m": "〜を避けたいと願う"}, {"w": "exposure", "m": "影響を受けやすい点"}, {"w": "drought", "m": "干ばつ"}, {"w": "fertilizer", "m": "肥料"}, {"w": "stockpile", "m": "備蓄"}]}, {"heading_en": "Preparing Before the Peak Passes", "heading_ja": "最盛期が過ぎる前に備えを", "paragraphs": [{"en": "Early warning is the area where science has done its part. Forecasters saw this event coming months ahead, and the emergencies in Ecuador and Peru show what follows when warning is not matched by action. Cheap measures, such as clearing drains, stocking medicine, and moving families from floodplains, work best when carried out early.", "ja": "早期警戒は、科学が役割を果たした分野である。予報官は数か月前からこの現象を予見していた。エクアドルとペルーの非常事態は、警告に行動が伴わなかったときに何が起きるかを示している。排水路の清掃、医薬品の備蓄、氾濫原からの住民移転といった低コストの対策は、早く実施するほど効果が高い。"}, {"en": "Japan can help. Its meteorological agency, research institutions, and aid agencies have long experience in ocean monitoring and disaster response. Offering satellite data, technical staff, and funding for health and flood protection in affected countries would serve humanitarian goals and Japan's own interest in stable regions and steady supply routes.", "ja": "日本は支援できる。気象庁、研究機関、援助機関には、海洋観測と災害対応の長い経験がある。被災国に衛星データ、技術者、保健や洪水対策の資金を提供することは、人道的な目的にかなうと同時に、地域の安定と供給路の確保という日本自身の利益にもなる。"}, {"en": "El Niño is a natural cycle, but it now unfolds on top of a warming planet, which pushes records higher. Scientists still debate how warming changes the cycle itself, yet the extra heat is not in doubt. This winter should serve as a rehearsal, and governments should use it to fix what fails.", "ja": "エルニーニョは自然の周期現象だが、いまは温暖化する地球の上で起きており、記録を押し上げている。温暖化がこの周期自体をどう変えるかについては科学者の間で議論が続くが、追加される熱の存在は疑いようがない。この冬を予行演習と位置づけ、うまくいかない点を改める機会にすべきだ。"}], "vocab": [{"w": "early warning", "m": "早期警戒"}, {"w": "match", "m": "釣り合う、伴う"}, {"w": "drain", "m": "排水路"}, {"w": "floodplain", "m": "氾濫原"}, {"w": "carry out", "m": "実施する"}, {"w": "aid agency", "m": "援助機関"}, {"w": "humanitarian", "m": "人道的な"}, {"w": "steady", "m": "安定した"}, {"w": "unfold", "m": "展開する"}, {"w": "on top of", "m": "〜に加えて"}, {"w": "rehearsal", "m": "予行演習"}, {"w": "in doubt", "m": "疑わしい"}]}], "timings": [[0.0, 16.01], [17.01, 36.98], [37.98, 57.54], [58.54, 75.98], [76.98, 95.2], [96.2, 115.11], [116.11, 134.11], [135.11, 155.18], [156.18, 174.34], [175.34, 194.35], [195.35, 213.76], [214.76, 235.88], [236.88, 259.49], [260.49, 278.25]], "audio": "audio.m4a"};
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = { get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}} };
+const KEY = 'shadow:' + D.meta.title_en;
+const checked = store.get(KEY) || {};
+const m = D.meta;
+let pi = 0, page = m.start_page || 1, html = '';
+D.sections.forEach((s, si) => {
+  const first = si === 0;
+  const enP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.en)}</p>`).join('');
+  pi -= s.paragraphs.length;
+  const jaP = s.paragraphs.map(p => `<p class="para" data-i="${pi++}">${esc(p.ja)}</p>`).join('');
+  const vocab = s.vocab.map((v, vi) => { const id = `v${si}-${vi}`;
+    return `<li><label><input type="checkbox" data-k="${id}" ${checked[id]?'checked':''}><b>${esc(v.w)}</b><span>${esc(v.m)}</span></label></li>`; }).join('');
+  html += `<section class="spread">
+    <div class="page en">
+      <div class="runhead">${esc(m.series_en)} <button class="track" data-s="${si}"><i>▶</i>Track ${esc(m.track)}</button></div>
+      ${first ? `<h1>${esc(m.title_en)}</h1><h2 class="sub">${esc(m.subtitle_en)}</h2><p class="source">${esc(m.source_en)}</p>` : ''}
+      ${s.heading_en ? `<h3>${esc(s.heading_en)}</h3>` : ''}
+      <div class="body">${enP}</div>
+      <span class="folio">${page}</span>
+    </div>
+    <div class="page ja">
+      <div class="runhead">${esc(m.series_ja)}</div>
+      ${first ? `<h1>${esc(m.title_ja)}</h1><h2 class="sub">${esc(m.subtitle_ja)}</h2><p class="source">${esc(m.date_ja)}</p>` : ''}
+      ${s.heading_ja ? `<h3>${esc(s.heading_ja)}</h3>` : ''}
+      <div class="body">${jaP}</div>
+      <div class="words"><div class="band">Words and Phrases</div><ul>${vocab}</ul></div>
+      <span class="folio">${page + 1}</span>
+    </div></section>`;
+  page += 2;
+});
+$('#book').innerHTML = html;
+
+const au = $('#au');
+// 音声を丸ごと読み込んでから再生する（Range 非対応のサーバーでもシークできるように）
+fetch(D.audio).then(r => { if (!r.ok) throw 0; return r.blob(); })
+  .then(b => au.src = URL.createObjectURL(b)).catch(() => au.src = D.audio);
+const T = D.timings, fmt = t => `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')}`;
+let loop = false, cur = -1;
+const idxAt = t => { for (let i = T.length - 1; i >= 0; i--) if (t >= T[i][0] - 0.05) return i; return 0; };
+const seekTo = i => { i = Math.max(0, Math.min(T.length - 1, i)); au.currentTime = T[i][0]; mark(i); au.play(); };
+function mark(i){
+  if (i === cur) return; cur = i;
+  document.querySelectorAll('.para.on').forEach(e => e.classList.remove('on'));
+  document.querySelectorAll(`.para[data-i="${i}"]`).forEach(e => e.classList.add('on'));
+  const el = document.querySelector(`.en .para[data-i="${i}"]`);
+  if (el && !au.paused) { const r = el.getBoundingClientRect(); if (r.top < 60 || r.bottom > innerHeight - 110) el.scrollIntoView({behavior:'smooth', block:'center'}); }
+}
+au.addEventListener('loadedmetadata', () => $('#dur').textContent = fmt(au.duration));
+au.addEventListener('timeupdate', () => {
+  const t = au.currentTime;
+  if (loop && cur >= 0 && t >= T[cur][1] + 0.4) { au.currentTime = T[cur][0]; return; }
+  mark(idxAt(t));
+  $('#cur').textContent = fmt(t);
+  if (au.duration) $('#pos').value = t / au.duration * 1000;
+});
+au.addEventListener('play', () => $('#play').textContent = '❚❚');
+au.addEventListener('pause', () => $('#play').textContent = '▶');
+$('#play').onclick = () => au.paused ? au.play() : au.pause();
+$('#prev').onclick = () => seekTo((cur < 0 ? 0 : cur) - 1);
+$('#next').onclick = () => seekTo(cur + 1);
+$('#pos').oninput = e => { if (au.duration) au.currentTime = e.target.value / 1000 * au.duration; };
+$('#rate').onchange = e => au.playbackRate = +e.target.value;
+const tog = (id, fn) => $(id).onclick = e => { e.currentTarget.classList.toggle('on'); fn(e.currentTarget.classList.contains('on')); };
+tog('#loop', v => loop = v);
+tog('#hideEn', v => document.body.classList.toggle('hide-en', v));
+tog('#hideJa', v => document.body.classList.toggle('hide-ja', v));
+document.addEventListener('click', e => {
+  const p = e.target.closest('.para'); if (p) return seekTo(+p.dataset.i);
+  const t = e.target.closest('.track'); if (t) { const s = +t.dataset.s; let i = 0; for (let k = 0; k < s; k++) i += D.sections[k].paragraphs.length; seekTo(i); }
+});
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (k) { checked[k] = e.target.checked; store.set(KEY, checked); } });
+document.addEventListener('keydown', e => { if (e.target.tagName === 'INPUT' && e.target.type !== 'range') return;
+  if (e.code === 'Space') { e.preventDefault(); $('#play').click(); }
+  if (e.code === 'ArrowRight') seekTo(cur + 1); if (e.code === 'ArrowLeft') seekTo(cur - 1); });
+</script>
+</body>
+</html>

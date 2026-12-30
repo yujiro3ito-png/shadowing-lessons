@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "series_en": "Science & Environment 7",
+    "series_ja": "科学・環境 7",
+    "track": "54",
+    "title_en": "The strongest El Niño on record nears its peak, and Japan should treat a mild winter as a warning, not a gift",
+    "subtitle_en": "Floods, fevers and failed harvests are already spreading across the Pacific, and the heat is forecast to deepen in 2027",
+    "title_ja": "観測史上最強のエルニーニョが最盛期へ。日本は暖冬を恵みではなく警告と受け止めよ",
+    "subtitle_ja": "太平洋の周辺ではすでに洪水、感染症、不作が広がっており、2027年はさらに暑くなると予測されている",
+    "source_en": "Original text based on reports from the World Meteorological Organization, the Japan Meteorological Agency, NHK and Jiji Press, Dec. 2026",
+    "date_ja": "2026年12月31日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "The world is living through the strongest El Niño since modern records began in 1950. The World Meteorological Organization said this month that the event is exceptional, that it will peak around January, and that its effects will last well beyond the moment when the Pacific begins to cool.",
+          "ja": "世界は、1950年に近代的な観測が始まって以来で最も強いエルニーニョ現象のさなかにある。世界気象機関は今月、この現象が例外的な規模であり、1月ごろに最盛期を迎え、太平洋が冷え始めた後も長く影響が残ると発表した。"
+        },
+        {
+          "en": "The numbers are striking. In November, sea surface temperatures in the central Pacific ran more than three degrees Celsius above average. Forecasters expect the gap to widen to about three point seven degrees in January before easing toward March. Japan's weather agency also calls this the largest event in its records.",
+          "ja": "数字は衝撃的だ。11月、太平洋中部の海面水温は平年を3度以上上回った。予報機関は、この差が1月には約3.7度まで広がり、その後3月にかけて縮小するとみている。日本の気象庁も、観測史上最大の規模だとしている。"
+        },
+        {
+          "en": "An El Niño begins when the trade winds weaken and warm water spreads eastward across the tropical Pacific. Within months, rainfall and heat shift around the globe. The mechanism is well understood, but the strength of this event has surprised many, and it leaves governments less time to prepare than they would like.",
+          "ja": "エルニーニョは、貿易風が弱まり、暖かい海水が熱帯太平洋を東へ広がることで始まる。数か月のうちに、世界各地の降雨と気温の分布が変わる。仕組みはよく知られているが、今回の強さは多くの人を驚かせており、各国政府の準備期間は望むほど長くない。"
+        },
+        {
+          "en": "This editorial argues that the event should be treated as a planning problem rather than a curiosity of the weather. Its damage is already visible abroad, and Japan, an importer of food and energy with a long Pacific coast, cannot assume that distant disasters will stay distant.",
+          "ja": "本稿は、この現象を気象上の珍しい出来事ではなく、備えるべき課題として扱うべきだと主張する。被害はすでに海外で表れている。食料とエネルギーを輸入に頼り、太平洋に長い海岸線を持つ日本が、遠い災害を他人事と考えることはできない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "strongest on record",
+          "m": "観測史上最強"
+        },
+        {
+          "w": "exceptional",
+          "m": "例外的な、並外れた"
+        },
+        {
+          "w": "peak",
+          "m": "最盛期を迎える、ピーク"
+        },
+        {
+          "w": "sea surface temperature",
+          "m": "海面水温"
+        },
+        {
+          "w": "above average",
+          "m": "平年を上回る"
+        },
+        {
+          "w": "ease",
+          "m": "和らぐ、緩む"
+        },
+        {
+          "w": "trade winds",
+          "m": "貿易風"
+        },
+        {
+          "w": "tropical",
+          "m": "熱帯の"
+        },
+        {
+          "w": "mechanism",
+          "m": "仕組み"
+        },
+        {
+          "w": "surprise",
+          "m": "驚かせる"
+        },
+        {
+          "w": "editorial",
+          "m": "社説"
+        },
+        {
+          "w": "coastline",
+          "m": "海岸線"
+        }
+      ]
+    },
+    {
+      "heading_en": "Damage Already Visible",
+      "heading_ja": "すでに表れた被害",
+      "paragraphs": [
+        {
+          "en": "Ecuador declared a national emergency on December 13 after coastal flooding that killed more than sixty people and affected over one hundred thousand. Peru declared a health emergency the same day, as dengue cases passed one hundred fifty thousand, more than four times the level of a year earlier.",
+          "ja": "エクアドルは12月13日、沿岸部の洪水で60人以上が死亡し、10万人超が被災したことを受け、国家非常事態を宣言した。ペルーも同日、デング熱の症例が15万件を超え、前年同時期の4倍以上になったとして、保健非常事態を宣言した。"
+        },
+        {
+          "en": "Paraguay has declared emergencies as its main river rises toward a record set in 1983. In the Pacific, Fiji and Tonga declared emergencies in November, and the Maldives was struck by its first cyclone in nearly one hundred fifty years. The weather is no longer following the usual script.",
+          "ja": "パラグアイでは、主要河川の水位が1983年の記録に迫り、非常事態が宣言された。太平洋ではフィジーとトンガが11月に非常事態を宣言し、モルディブはほぼ150年ぶりにサイクロンの直撃を受けた。天候はもはや通常の筋書きに従っていない。"
+        },
+        {
+          "en": "Parts of Asia face the opposite problem. About one hundred nine cities and municipalities in the Philippines have declared a state of calamity, and roughly four point six million farmers and fishing families are expected to suffer. Southeast Asia is forecast to stay drier than normal into the new year.",
+          "ja": "アジアの一部は逆の問題に直面している。フィリピンでは約109の市町村が災害状態を宣言し、約460万人の農家や漁業者が影響を受ける見通しだ。東南アジアは、年明けも平年より乾燥した状態が続くと予測されている。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "declare an emergency",
+          "m": "非常事態を宣言する"
+        },
+        {
+          "w": "coastal",
+          "m": "沿岸の"
+        },
+        {
+          "w": "dengue",
+          "m": "デング熱"
+        },
+        {
+          "w": "cyclone",
+          "m": "サイクロン"
+        },
+        {
+          "w": "state of calamity",
+          "m": "災害状態"
+        },
+        {
+          "w": "fishing families",
+          "m": "漁業者の家庭"
+        },
+        {
+          "w": "drier than normal",
+          "m": "平年より乾燥した"
+        },
+        {
+          "w": "on the opposite side",
+          "m": "逆の"
+        },
+        {
+          "w": "suffer",
+          "m": "被害を受ける"
+        },
+        {
+          "w": "script",
+          "m": "筋書き"
+        },
+        {
+          "w": "record",
+          "m": "記録"
+        }
+      ]
+    },
+    {
+      "heading_en": "What It Means for Japan",
+      "heading_ja": "日本にとっての意味",
+      "paragraphs": [
+        {
+          "en": "For Japan, the most immediate effect is a mild winter. The Japan Meteorological Agency expects temperatures above average from Tohoku to Kyushu and Okinawa, with less snow along the Sea of Japan coast. Households will welcome lower heating bills, while ski resorts and shops that sell winter goods will worry.",
+          "ja": "日本にとって最も直接的な影響は暖冬である。気象庁は、東北から九州・沖縄にかけて平年より気温が高く、日本海側の雪は少なめになると予想している。家庭は暖房費の減少を歓迎するだろうが、スキー場や冬物商品を扱う店は不安を抱えるはずだ。"
+        },
+        {
+          "en": "Yet a warm winter is not a safe winter. Forecasters warn that brief, intense cold snaps can still bring heavy snow, as happened during the last great El Niño, when Amami Oshima saw snow for the first time in one hundred fifteen years. Mild averages can hide dangerous extremes.",
+          "ja": "しかし、暖冬は安全な冬を意味しない。予報官は、短期間の強い寒波が大雪をもたらしうると警告している。前回の大規模なエルニーニョの際には、奄美大島で115年ぶりに雪が観測された。穏やかな平均値は、危険な極端現象を覆い隠すことがある。"
+        },
+        {
+          "en": "The larger risk lies in the year ahead. The World Meteorological Organization notes that El Niño usually adds most to global temperatures in the year after it develops, and it expects 2027 to be even warmer than 2026. Japan should plan for another summer of dangerous heat rather than hope against it.",
+          "ja": "より大きな危険は来年にある。世界気象機関は、エルニーニョが世界の気温を最も押し上げるのは通常、発生の翌年だと指摘し、2027年は2026年よりさらに暖かくなると予想している。日本は、再び危険な猛暑の夏が来ることを想定して備えるべきで、それを避けられると願うだけでは足りない。"
+        },
+        {
+          "en": "Food and energy are the quieter exposures. Droughts and floods in producing regions can lift the prices of rice, wheat, palm oil, and fertilizer, and Japan imports much of what it eats. Ministries should review stockpiles and supplier diversification now, before a poor harvest abroad turns into higher bills at home.",
+          "ja": "食料とエネルギーは、目立たないが無視できない弱点である。生産地の干ばつや洪水は、コメ、小麦、パーム油、肥料の価格を押し上げうる。日本は食料の多くを輸入している。省庁は、海外の不作が国内の負担増につながる前に、備蓄と調達先の分散を今のうちに点検すべきだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "immediate",
+          "m": "直接的な、即時の"
+        },
+        {
+          "w": "mild winter",
+          "m": "暖冬"
+        },
+        {
+          "w": "heating bill",
+          "m": "暖房費"
+        },
+        {
+          "w": "cold snap",
+          "m": "寒波"
+        },
+        {
+          "w": "extremes",
+          "m": "極端な現象"
+        },
+        {
+          "w": "the year ahead",
+          "m": "来年、今後1年"
+        },
+        {
+          "w": "develop",
+          "m": "発生する、発達する"
+        },
+        {
+          "w": "hope against",
+          "m": "〜を避けたいと願う"
+        },
+        {
+          "w": "exposure",
+          "m": "影響を受けやすい点"
+        },
+        {
+          "w": "drought",
+          "m": "干ばつ"
+        },
+        {
+          "w": "fertilizer",
+          "m": "肥料"
+        },
+        {
+          "w": "stockpile",
+          "m": "備蓄"
+        }
+      ]
+    },
+    {
+      "heading_en": "Preparing Before the Peak Passes",
+      "heading_ja": "最盛期が過ぎる前に備えを",
+      "paragraphs": [
+        {
+          "en": "Early warning is the area where science has done its part. Forecasters saw this event coming months ahead, and the emergencies in Ecuador and Peru show what follows when warning is not matched by action. Cheap measures, such as clearing drains, stocking medicine, and moving families from floodplains, work best when carried out early.",
+          "ja": "早期警戒は、科学が役割を果たした分野である。予報官は数か月前からこの現象を予見していた。エクアドルとペルーの非常事態は、警告に行動が伴わなかったときに何が起きるかを示している。排水路の清掃、医薬品の備蓄、氾濫原からの住民移転といった低コストの対策は、早く実施するほど効果が高い。"
+        },
+        {
+          "en": "Japan can help. Its meteorological agency, research institutions, and aid agencies have long experience in ocean monitoring and disaster response. Offering satellite data, technical staff, and funding for health and flood protection in affected countries would serve humanitarian goals and Japan's own interest in stable regions and steady supply routes.",
+          "ja": "日本は支援できる。気象庁、研究機関、援助機関には、海洋観測と災害対応の長い経験がある。被災国に衛星データ、技術者、保健や洪水対策の資金を提供することは、人道的な目的にかなうと同時に、地域の安定と供給路の確保という日本自身の利益にもなる。"
+        },
+        {
+          "en": "El Niño is a natural cycle, but it now unfolds on top of a warming planet, which pushes records higher. Scientists still debate how warming changes the cycle itself, yet the extra heat is not in doubt. This winter should serve as a rehearsal, and governments should use it to fix what fails.",
+          "ja": "エルニーニョは自然の周期現象だが、いまは温暖化する地球の上で起きており、記録を押し上げている。温暖化がこの周期自体をどう変えるかについては科学者の間で議論が続くが、追加される熱の存在は疑いようがない。この冬を予行演習と位置づけ、うまくいかない点を改める機会にすべきだ。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "early warning",
+          "m": "早期警戒"
+        },
+        {
+          "w": "match",
+          "m": "釣り合う、伴う"
+        },
+        {
+          "w": "drain",
+          "m": "排水路"
+        },
+        {
+          "w": "floodplain",
+          "m": "氾濫原"
+        },
+        {
+          "w": "carry out",
+          "m": "実施する"
+        },
+        {
+          "w": "aid agency",
+          "m": "援助機関"
+        },
+        {
+          "w": "humanitarian",
+          "m": "人道的な"
+        },
+        {
+          "w": "steady",
+          "m": "安定した"
+        },
+        {
+          "w": "unfold",
+          "m": "展開する"
+        },
+        {
+          "w": "on top of",
+          "m": "〜に加えて"
+        },
+        {
+          "w": "rehearsal",
+          "m": "予行演習"
+        },
+        {
+          "w": "in doubt",
+          "m": "疑わしい"
+        }
+      ]
+    }
+  ]
+}
