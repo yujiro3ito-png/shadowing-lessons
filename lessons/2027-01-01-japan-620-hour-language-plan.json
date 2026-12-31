@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "series_en": "Society & Culture 7",
+    "series_ja": "社会・文化 7",
+    "track": "55",
+    "title_en": "Japan floats up to 620 hours of study for those who want to stay, and a promise of integration must come with the means to keep it",
+    "subtitle_en": "A working group wants language and daily life lessons for permanent residents, but business, towns and migrants ask who will teach, who will pay and what happens to those who fall short",
+    "title_ja": "永住希望者に最長620時間の学習案。統合の約束には、それを果たす手立てが伴わねばならない",
+    "subtitle_ja": "有識者会議は永住希望者への日本語・生活学習を提案したが、経済界も自治体も移民支援団体も、誰が教え、誰が払い、修了できなかった人はどうなるのかを問うている",
+    "source_en": "Original text based on reports from Mainichi Shimbun, South China Morning Post and Matrix News, Dec. 2026",
+    "date_ja": "2027年1月1日作成",
+    "start_page": 14,
+    "voice": "Samantha",
+    "rate": 145,
+    "pause_sec": 1.0,
+    "engine": "openai",
+    "openai_voice": "cedar"
+  },
+  "sections": [
+    {
+      "heading_en": "",
+      "heading_ja": "",
+      "paragraphs": [
+        {
+          "en": "A government expert panel has proposed that foreigners who hope to settle in Japan for good should complete up to six hundred and twenty hours of language and daily life study. The report, released on December twenty-fifth, is only a draft, but it points toward the most ambitious integration policy the country has ever considered.",
+          "ja": "政府の有識者会議は、日本への永住を望む外国人に対し、最長620時間の日本語と生活の学習を修了させるべきだと提案した。12月25日に公表された報告書はまだ案にすぎないが、日本がこれまで検討した中で最も野心的な社会統合策を示している。"
+        },
+        {
+          "en": "Under the outline, the study would begin before arrival, with online lessons in basic Japanese and everyday rules. Newcomers would be checked again when they renew their first period of stay, and a more advanced course would follow. Those seeking permanent residence or citizenship would face the full program and a test of understanding.",
+          "ja": "案によれば、学習は来日前からオンラインで始まり、基礎的な日本語と日常のルールを学ぶ。新たに来た人は最初の在留期間の更新時に再び確認を受け、その後により高度な課程が続く。永住や帰化を望む人は全課程を受け、理解度の確認も受ける。"
+        },
+        {
+          "en": "The content would go beyond grammar. Learners would study taxes, pensions, traffic rules and disaster preparedness, the kind of knowledge that decides whether a family can live safely. The panel hopes to start a trial in fiscal year 2028, and it wants employers to encourage workers and their families to take part.",
+          "ja": "内容は文法にとどまらない。税、年金、交通ルール、防災など、家族が安全に暮らせるかどうかを左右する知識を学ぶ。有識者会議は2028年度の試行開始を目指しており、企業にも従業員や家族の受講を促してもらいたい考えだ。"
+        },
+        {
+          "en": "The timing is hardly an accident. Japan now counts more than four million foreign residents, and a new training system for foreign workers is due to begin in April. The government is racing to build rules for a society that is already more diverse than its laws were written to handle.",
+          "ja": "時期は偶然ではない。日本の外国人住民は今や400万人を超え、外国人労働者向けの新しい育成制度も4月に始まる予定だ。政府は、法律が想定したよりすでに多様になった社会のための仕組みづくりを急いでいる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "expert panel",
+          "m": "有識者会議"
+        },
+        {
+          "w": "settle for good",
+          "m": "永住する"
+        },
+        {
+          "w": "integration",
+          "m": "社会統合"
+        },
+        {
+          "w": "draft",
+          "m": "草案、案"
+        },
+        {
+          "w": "outline",
+          "m": "概要、骨子"
+        },
+        {
+          "w": "renew",
+          "m": "更新する"
+        },
+        {
+          "w": "citizenship",
+          "m": "市民権、国籍"
+        },
+        {
+          "w": "go beyond",
+          "m": "〜にとどまらない"
+        },
+        {
+          "w": "preparedness",
+          "m": "備え、準備"
+        },
+        {
+          "w": "trial",
+          "m": "試行、試験運用"
+        },
+        {
+          "w": "employer",
+          "m": "雇用主"
+        },
+        {
+          "w": "diverse",
+          "m": "多様な"
+        }
+      ]
+    },
+    {
+      "heading_en": "Why the plan has merit",
+      "heading_ja": "この案に意義がある理由",
+      "paragraphs": [
+        {
+          "en": "This editorial supports the principle behind the plan. A newcomer who cannot read a city notice, a school letter or a hospital form is not free, however many years he or she has lived here. Language is the key that opens every other door, and offering it early is an act of respect.",
+          "ja": "本稿は、この案の根底にある原則を支持する。市の通知や学校の手紙、病院の書類が読めない人は、何年暮らしていても自由とは言えない。言葉はあらゆる扉を開く鍵であり、それを早い段階で提供することは敬意の表れである。"
+        },
+        {
+          "en": "The need is not abstract. Children who arrive without Japanese often fall behind at school, and parents who miss warnings during a typhoon or an earthquake can be put in real danger. Local governments have long struggled to fill these gaps with volunteers and small budgets, and the strain shows.",
+          "ja": "必要性は抽象的ではない。日本語を話せないまま来た子どもは学校で遅れがちになり、台風や地震の警報を聞き逃した親は命の危険にさらされかねない。自治体は長年、ボランティアと乏しい予算でこうした穴を埋めようとしてきたが、疲弊は明らかだ。"
+        },
+        {
+          "en": "Other countries have walked this road before. Germany, Canada and Australia all link settlement to language study, and many of their programs are paid for or supported by the state. Japan has been unusual in asking so little of newcomers while also offering them so little help.",
+          "ja": "他国はすでにこの道を歩んできた。ドイツ、カナダ、オーストラリアはいずれも定住を語学学習と結びつけており、その多くは国が費用を負担または支援している。日本は、新来者にほとんど何も求めない一方で、ほとんど何も支援してこなかったという点で異例だった。"
+        },
+        {
+          "en": "A clear path can also protect foreign residents from suspicion. When expectations are written down and the support is real, people can plan their lives with confidence. Vague demands, by contrast, invite the kind of resentment that politicians find easy to use and communities find hard to repair.",
+          "ja": "明確な道筋は、外国人住民を疑いの目から守ることにもなる。期待されることが明文化され、支援が実質を伴えば、人々は自信をもって人生設計を立てられる。曖昧な要求は逆に、政治家が利用しやすく、地域が修復しにくい反感を招く。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "principle",
+          "m": "原則"
+        },
+        {
+          "w": "newcomer",
+          "m": "新来者"
+        },
+        {
+          "w": "fall behind",
+          "m": "遅れをとる"
+        },
+        {
+          "w": "abstract",
+          "m": "抽象的な"
+        },
+        {
+          "w": "struggle to",
+          "m": "〜するのに苦労する"
+        },
+        {
+          "w": "strain",
+          "m": "負担、緊張"
+        },
+        {
+          "w": "link A to B",
+          "m": "AをBと結びつける"
+        },
+        {
+          "w": "settlement",
+          "m": "定住"
+        },
+        {
+          "w": "path",
+          "m": "道筋"
+        },
+        {
+          "w": "expectation",
+          "m": "期待、要求水準"
+        },
+        {
+          "w": "resentment",
+          "m": "反感、恨み"
+        },
+        {
+          "w": "repair",
+          "m": "修復する"
+        }
+      ]
+    },
+    {
+      "heading_en": "The risks in the details",
+      "heading_ja": "細部に潜むリスク",
+      "paragraphs": [
+        {
+          "en": "Yet the proposal has serious weaknesses. Six hundred and twenty hours is roughly the length of a full university course taken three times over. For a night shift worker or a single parent, that is not a minor obligation, and a rule that looks reasonable on paper may be impossible in practice.",
+          "ja": "しかし、この提案には重大な弱点がある。620時間は、大学の通年講義を三回受けるほどの長さだ。夜勤の労働者やひとり親にとって、それは軽い義務ではなく、書面では妥当に見える規則が現実には不可能になりうる。"
+        },
+        {
+          "en": "Business groups warn that a uniform requirement could discourage skilled professionals who may stay only a few years. Local governments say they lack the teachers, classrooms and money to deliver the lessons, and they want the national government to take the lead. Those are not minor objections.",
+          "ja": "経済団体は、数年しか滞在しないかもしれない高度人材を、画一的な要件が遠ざけかねないと警告している。自治体は、授業を提供するための教員も教室も予算も足りないと述べ、国が主導するよう求めている。これらは軽い異議ではない。"
+        },
+        {
+          "en": "The biggest unanswered question is who pays. If the bill falls on individuals, a program meant to open doors could become a toll gate that only the well off can pass. If employers must pay, small firms in rural areas, which depend most on foreign workers, may be hit hardest.",
+          "ja": "最大の未解決の問いは、誰が費用を負担するのかだ。費用が個人にのしかかれば、扉を開くはずの制度が、裕福な人だけが通れる料金所になりかねない。雇用主が負担するなら、外国人労働者に最も頼る地方の中小企業が最も打撃を受けるかもしれない。"
+        },
+        {
+          "en": "There is also a question of purpose. Study that helps people live well is welcome, but study used as a hurdle to keep people out is something else. The government must say plainly which of these it intends, because the same program can serve either goal depending on how it is run.",
+          "ja": "目的をめぐる問いもある。人々がよりよく暮らすための学習は歓迎されるが、人を締め出す関門として使われる学習は別物だ。同じ制度でも運用次第でどちらの目的にも使えるので、政府はどちらを意図しているのかをはっきり述べなければならない。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "weakness",
+          "m": "弱点"
+        },
+        {
+          "w": "obligation",
+          "m": "義務"
+        },
+        {
+          "w": "on paper",
+          "m": "書面上は"
+        },
+        {
+          "w": "in practice",
+          "m": "実際には"
+        },
+        {
+          "w": "uniform",
+          "m": "画一的な"
+        },
+        {
+          "w": "discourage",
+          "m": "思いとどまらせる"
+        },
+        {
+          "w": "take the lead",
+          "m": "主導する"
+        },
+        {
+          "w": "objection",
+          "m": "異議"
+        },
+        {
+          "w": "unanswered",
+          "m": "未解決の"
+        },
+        {
+          "w": "toll gate",
+          "m": "料金所"
+        },
+        {
+          "w": "well off",
+          "m": "裕福な"
+        },
+        {
+          "w": "hurdle",
+          "m": "障壁、関門"
+        }
+      ]
+    },
+    {
+      "heading_en": "What the government should do",
+      "heading_ja": "政府がなすべきこと",
+      "paragraphs": [
+        {
+          "en": "First, the state should fund the program and guarantee its quality. Classes should be offered in the evening, on weekends and online, with childcare where needed. A requirement that people cannot realistically meet is not a standard but a trap, and it will damage the credibility of the whole effort.",
+          "ja": "第一に、国が制度を財政的に支え、その質を保証すべきだ。授業は夜間、週末、オンラインで提供し、必要なら託児も用意する。人々が現実に満たせない要件は基準ではなく罠であり、取り組み全体の信頼を損なう。"
+        },
+        {
+          "en": "Finally, the rules should be flexible. Credit should be given for exams, prior study and years of work and tax payment. Failing to finish a course should lead to help and a second chance rather than to the loss of a visa, as business leaders and migrant groups have rightly urged. Only then will the promise of integration be kept.",
+          "ja": "最後に、規則は柔軟であるべきだ。試験、既習の学習、勤務や納税の年数は単位として認めるべきである。課程を修了できなかった場合は、在留資格の喪失ではなく、支援と再挑戦の機会につなげるべきだ。経済界や移民支援団体が求めてきたとおりである。そうして初めて、統合の約束は守られる。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fund",
+          "m": "資金を出す"
+        },
+        {
+          "w": "guarantee",
+          "m": "保証する"
+        },
+        {
+          "w": "childcare",
+          "m": "託児、保育"
+        },
+        {
+          "w": "realistically",
+          "m": "現実的に"
+        },
+        {
+          "w": "credibility",
+          "m": "信頼性"
+        },
+        {
+          "w": "flexible",
+          "m": "柔軟な"
+        },
+        {
+          "w": "credit",
+          "m": "単位、評価"
+        },
+        {
+          "w": "prior study",
+          "m": "既習の学習"
+        },
+        {
+          "w": "rightly",
+          "m": "当然のことながら"
+        },
+        {
+          "w": "urge",
+          "m": "強く促す"
+        },
+        {
+          "w": "miss",
+          "m": "見落とす"
+        },
+        {
+          "w": "bury",
+          "m": "葬る、埋もれさせる"
+        }
+      ]
+    }
+  ]
+}
